@@ -35,10 +35,13 @@ const clean = s => unent(String(s || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, 
 const tag = (x, t) => { const m = x.match(new RegExp(`<${t}(?:\\s[^>]*)?>([\\s\\S]*?)</${t}>`, 'i')); return m ? m[1] : ''; };
 const okUrl = u => { try { const p = new URL(u); return p.protocol === 'https:' && !p.username && u.length <= 300 ? p.href : ''; } catch (e) { return ''; } };
 
+// UOL writes its dates in Portuguese ("Qui, 03 Dez 2026 19:42:45 -0300"): English names, so Date.parse reads them
+const PT_MO = { jan: 'Jan', fev: 'Feb', mar: 'Mar', abr: 'Apr', mai: 'May', jun: 'Jun', jul: 'Jul', ago: 'Aug', set: 'Sep', out: 'Oct', nov: 'Nov', dez: 'Dec' };
+const ptDate = v => v.replace(/^[A-Za-zÀ-ú]{3},\s*/, '').replace(/\b([A-Za-z]{3})\b/g, (m, k) => PT_MO[k.toLowerCase()] || m);
 function parseRss(xml) {
   return (xml.match(/<item[\s>][\s\S]*?<\/item>/gi) || []).map(it => {
     const t = clean(tag(it, 'title')), link = okUrl(clean(tag(it, 'link')) || clean(tag(it, 'guid')).replace(/^http:/, 'https:'));
-    const d = Date.parse(clean(tag(it, 'pubDate')) || clean(tag(it, 'dc:date')));
+    const d = Date.parse(ptDate(clean(tag(it, 'pubDate')) || clean(tag(it, 'dc:date'))));
     const img = (it.match(/<media:content[^>]+url=["']([^"']+)["']/i) || it.match(/<media:thumbnail[^>]+url=["']([^"']+)["']/i) || it.match(/<enclosure[^>]+url=["']([^"']+\.(?:jpe?g|png|webp)[^"']*)["']/i)
       || unent(it).match(/<img[^>]+src=["']([^"']+)["']/i) || [])[1];
     return { t, url: link, time: isNaN(d) ? null : new Date(d).toISOString(), img: img ? okUrl(unent(img).replace(/^http:/, 'https:')) : '' };
