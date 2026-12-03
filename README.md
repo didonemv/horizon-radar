@@ -11,3 +11,10 @@ O **Radar de ideias** do Horizon TV (tema Metro): casos reais de gente que const
 
 Este repositório é **público**. Ele guarda só fatos públicos sobre casos públicos, cada um com link da fonte.
 Nunca entra aqui: nomes de quem usa a TV, cidade, endereço, IP, nome ou serial de aparelho, e-mail, telefone, senha, token, nada do projeto Horizon além deste radar. O `build.mjs` recusa campos fora do formato e textos que pareçam e-mail, IP, telefone ou credencial.
+
+## News (manchetes)
+
+O capítulo **News** do Metro mostra as manchetes de g1, globo.com, CNN Brasil e UOL Notícias.
+- `news/build_news.mjs` lê o RSS (ou a capa, no globo.com) e gera `news.json`: título, link, hora, foto do próprio site e o QR do link. Só manchetes públicas.
+- `.github/workflows/news.yml` roda a cada 30 min e publica o arquivo no branch `news` (um commit só, substituído a cada vez; o `main` não ganha commits).
+- Link que a TV lê: `https://raw.githubusercontent.com/didonemv/horizon-radar/news/news.json`
