@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-03",
+ "cases": [
+  {
+   "id": "kleo-linkedin",
+   "who": "Cameron Trew e sócios (Kleo)",
+   "what": "Refez do zero o app pago do Kleo, ferramenta para crescer no LinkedIn",
+   "ai": "Claude Code",
+   "result": "Reescrita em cerca de 4 semanas; 1.000 vagas de beta vendidas em 13 dias; US$ 62 mil de receita mensal",
+   "metric": "US$ 62 mil/mês",
+   "when": "2026",
+   "verified": "fundador",
+   "story": "O Kleo começou como extensão grátis do LinkedIn com 60 mil usuários. O CTO usou o Claude Code como fluxo principal para reconstruir a versão paga em um mês. As primeiras 500 vagas com desconto esgotaram em 4 dias, outras 500 em 9 dias com preço maior. A lição: uma audiência grátis que já existe vira receita rápido quando a IA encurta o tempo de construção.",
+   "source": { "name": "Indie Hackers", "url": "https://www.indiehackers.com/post/tech/from-0-to-62k-mrr-in-three-months-mUPVSYOlJAC2iogGK7d4" }
+  },
+  {
+   "id": "launch-fast-amazon",
+   "who": "Hasaam Bhatti (Launch Fast)",
+   "what": "Ferramenta de pesquisa de produtos para vendedores da Amazon",
+   "ai": "Cursor e Claude Code",
+   "result": "Primeira versão em 48 horas, sem ser programador; cerca de 330 assinantes e US$ 30 mil por mês",
+   "metric": "US$ 30 mil/mês",
+   "when": "2026",
+   "verified": "fundador",
+   "story": "Ele já vendia na Amazon e conhecia as dores da comunidade de vendedores. Fez o MVP em um fim de semana com IA e foi de US$ 10 mil no primeiro mês para quase US$ 22 mil no terceiro. A vantagem não foi o código: foi conhecer o nicho e já ter onde divulgar.",
+   "source": { "name": "Indie Hackers", "url": "https://www.indiehackers.com/post/tech/building-a-product-in-48-hours-and-hitting-30k-mrr-as-a-non-technical-founder-wWtWIH5tmwASUbxKaLT9" }
+  },
+  {
+   "id": "profit-ai-shopify",
+   "who": "Jack Kavanagh (Profit AI)",
+   "what": "Transformou uma planilha de lucro de lojas Shopify em app pago",
+   "ai": "Cursor, depois Claude Code",
+   "result": "Cerca de 38 lojas pagando US$ 799 por mês; US$ 147 mil de receita acumulada",
+   "metric": "US$ 30 mil/mês",
+   "when": "2026",
+   "verified": "imprensa",
+   "story": "A planilha que ele usava nas próprias lojas virou software. Poucos clientes, preço alto: 38 assinantes bastam para US$ 30 mil por mês. O ponto fraco contado na entrevista é a retenção, quase tantas desinstalações quanto instalações.",
+   "source": { "name": "Starter Story", "url": "https://www.starterstory.com/stories/i-turned-this-spreadsheet-into-a-30k-month-micro-saas" }
+  },
+  {
+   "id": "appalchemy",
+   "who": "Diego Roshardt (AppAlchemy)",
+   "what": "Construtor de apps com IA, lançado em duas semanas",
+   "ai": "Claude Code e outras",
+   "result": "Mais de US$ 10 mil de receita mensal em menos de um ano",
+   "metric": "US$ 10 mil/mês",
+   "when": "2026",
+   "verified": "fundador",
+   "story": "Um fundador sozinho lançou em duas semanas um produto que gera telas de apps a partir de texto e chegou a US$ 10 mil por mês em um ano, crescendo com conteúdo e boca a boca.",
+   "source": { "name": "Indie Hackers", "url": "https://www.indiehackers.com/post/tech/launching-an-app-builder-in-2-weeks-and-hitting-10k-mrr-within-a-year-gRWT2S68TIQwMvb6Xxt4" }
+  }
+ ],
+ "idea": {
+  "title": "Planilha de nicho vira app",
+  "from": "profit-ai-shopify",
+  "pitch": "Pegue uma planilha que você já usa (ex.: custos de um Airbnb, controle de um condomínio) e faça dela um app simples por assinatura para quem tem a mesma dor.",
+  "effort": "médio",
+  "cost": "R$ 0 a R$ 300 iniciais",
+  "first_step": "Liste 3 planilhas que você mantém e pergunte em 2 grupos do nicho quem pagaria R$ 29 por mês para não precisar delas.",
+  "why_now": "Com IA, a primeira versão sai num fim de semana; o que vale é conhecer a dor."
+ }
+}
