@@ -1,62 +1,74 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "cases": [
   {
-   "id": "kleo-linkedin",
-   "who": "Cameron Trew e sócios (Kleo)",
-   "what": "Refez do zero o app pago do Kleo, ferramenta para crescer no LinkedIn",
-   "ai": "Claude Code",
-   "result": "Reescrita em cerca de 4 semanas; 1.000 vagas de beta vendidas em 13 dias; US$ 62 mil de receita mensal",
-   "metric": "US$ 62 mil/mês",
-   "when": "2026",
-   "verified": "fundador",
-   "story": "O Kleo começou como extensão grátis do LinkedIn com 60 mil usuários. O CTO usou o Claude Code como fluxo principal para reconstruir a versão paga em um mês. As primeiras 500 vagas com desconto esgotaram em 4 dias, outras 500 em 9 dias com preço maior. A lição: uma audiência grátis que já existe vira receita rápido quando a IA encurta o tempo de construção.",
-   "source": { "name": "Indie Hackers", "url": "https://www.indiehackers.com/post/tech/from-0-to-62k-mrr-in-three-months-mUPVSYOlJAC2iogGK7d4" }
-  },
-  {
-   "id": "launch-fast-amazon",
-   "who": "Hasaam Bhatti (Launch Fast)",
-   "what": "Ferramenta de pesquisa de produtos para vendedores da Amazon",
-   "ai": "Cursor e Claude Code",
-   "result": "Primeira versão em 48 horas, sem ser programador; cerca de 330 assinantes e US$ 30 mil por mês",
-   "metric": "US$ 30 mil/mês",
-   "when": "2026",
-   "verified": "fundador",
-   "story": "Ele já vendia na Amazon e conhecia as dores da comunidade de vendedores. Fez o MVP em um fim de semana com IA e foi de US$ 10 mil no primeiro mês para quase US$ 22 mil no terceiro. A vantagem não foi o código: foi conhecer o nicho e já ter onde divulgar.",
-   "source": { "name": "Indie Hackers", "url": "https://www.indiehackers.com/post/tech/building-a-product-in-48-hours-and-hitting-30k-mrr-as-a-non-technical-founder-wWtWIH5tmwASUbxKaLT9" }
-  },
-  {
-   "id": "profit-ai-shopify",
-   "who": "Jack Kavanagh (Profit AI)",
-   "what": "Transformou uma planilha de lucro de lojas Shopify em app pago",
-   "ai": "Cursor, depois Claude Code",
-   "result": "Cerca de 38 lojas pagando US$ 799 por mês; US$ 147 mil de receita acumulada",
-   "metric": "US$ 30 mil/mês",
-   "when": "2026",
+   "id": "state-shift-ansiedade",
+   "who": "Johnny Miller (State Shift)",
+   "what": "Refez sozinho um app de alívio da ansiedade, sem saber programar",
+   "ai": "Claude Code e Codex",
+   "result": "App refeito em cerca de duas semanas; receita subiu de US$ 5 mil para cerca de US$ 15 mil por mês",
+   "metric": "US$ 15 mil/mês",
+   "when": "dez. 2026",
    "verified": "imprensa",
-   "story": "A planilha que ele usava nas próprias lojas virou software. Poucos clientes, preço alto: 38 assinantes bastam para US$ 30 mil por mês. O ponto fraco contado na entrevista é a retenção, quase tantas desinstalações quanto instalações.",
-   "source": { "name": "Starter Story", "url": "https://www.starterstory.com/stories/i-turned-this-spreadsheet-into-a-30k-month-micro-saas" }
+   "story": "Ele herdou um código que não sabia ler e nem tinha conta no GitHub. Com uma assinatura de US$ 200 por mês, refez o app em duas semanas e usou a IA para tirar ideias de crescimento de transcrições de podcasts e achar criadores no TikTok. A receita triplicou. A lição dele: admitir sem vergonha o que não sabe e construir em volta de um problema próprio.",
+   "source": { "name": "BigGo Finance", "url": "https://finance.biggo.com/news/3a272ae0227ed03e" }
   },
   {
-   "id": "appalchemy",
-   "who": "Diego Roshardt (AppAlchemy)",
-   "what": "Construtor de apps com IA, lançado em duas semanas",
-   "ai": "Claude Code e outras",
-   "result": "Mais de US$ 10 mil de receita mensal em menos de um ano",
-   "metric": "US$ 10 mil/mês",
+   "id": "willen-12-marcas",
+   "who": "Alex Willen (Lone Trail e outras)",
+   "what": "Toca 12 marcas de varejo online sem funcionários, com IA no lugar da equipe",
+   "ai": "Claude e ChatGPT",
+   "result": "Previsão de vendas de 1,86 a 2,24 milhões de libras em 2026; o site próprio foi de 1% para cerca de 30% das vendas de uma marca",
+   "metric": "12 marcas, 0 equipe",
+   "when": "nov. 2026",
+   "verified": "imprensa",
+   "story": "O Claude cuida de contabilidade, atendimento, anúncios e estoque. Com ChatGPT e Claude ele refez a loja Shopify de uma marca comprada, que passou a vender muito mais fora da Amazon. A matéria lembra que o número é venda antes de despesas, não lucro. A lição: a IA substitui tarefas de bastidor, mas o negócio ainda depende de bons produtos.",
+   "source": { "name": "Tech Times UK", "url": "https://www.techtimes.co.uk/entrepreneur-runs-online-brands-chatgpt-claude-1809806" }
+  },
+  {
+   "id": "maxed-ai-fitness",
+   "who": "Max (Maxed AI)",
+   "what": "App de iPhone que faz o papel de treinador de academia, nutrição e sono",
+   "ai": "Claude Code",
+   "result": "Cerca de US$ 13 mil por mês, 1.000 assinantes ativos e 20 mil downloads; ele nunca tinha feito um app",
+   "metric": "US$ 13 mil/mês",
+   "when": "out. 2026",
+   "verified": "fundador",
+   "story": "Seis meses antes da entrevista ele nunca tinha feito um app de celular. Construiu com o Claude Code e cobra cerca de US$ 25 por ano. Um terço da receita vem de quem o segue no X. A lição: o app qualquer um copia, a marca pessoal não.",
+   "source": { "name": "Starter Story", "url": "https://www.starterstory.com/stories/i-make-13k-month-from-this-simple-app" }
+  },
+  {
+   "id": "checkhowmuch-sg",
+   "who": "Keith Teo (CheckHowMuch.sg)",
+   "what": "Site com preços de imóveis de Singapura, uma página por prédio, feito sem desenvolvedores",
+   "ai": "Claude Code",
+   "result": "Mais de 11 mil páginas e 357 mil transações processadas; hospedagem a custo zero",
+   "metric": "11 mil páginas, R$ 0",
    "when": "2026",
    "verified": "fundador",
-   "story": "Um fundador sozinho lançou em duas semanas um produto que gera telas de apps a partir de texto e chegou a US$ 10 mil por mês em um ano, crescendo com conteúdo e boca a boca.",
-   "source": { "name": "Indie Hackers", "url": "https://www.indiehackers.com/post/tech/launching-an-app-builder-in-2-weeks-and-hitting-10k-mrr-within-a-year-gRWT2S68TIQwMvb6Xxt4" }
+   "story": "Ele pegou dados públicos de vendas de imóveis e pediu ao Claude Code um site estático com uma página para cada bloco residencial. A primeira versão saiu em um fim de semana e roda no plano grátis da Cloudflare. A lição: dados públicos mal apresentados viram um produto útil quando a IA gera milhares de páginas de uma vez.",
+   "source": { "name": "Keith Teo", "url": "https://keithteo.ai/projects/checkhowmuch/" }
+  },
+  {
+   "id": "world-of-claudecraft",
+   "who": "Levy Street (World of ClaudeCraft)",
+   "what": "Jogo online de RPG no navegador, de código aberto, montado em um fim de semana",
+   "ai": "Claude Fable 5",
+   "result": "Versão inicial em cerca de dois dias; 9 classes, 60 missões, mais de 2 mil estrelas no GitHub e 30 voluntários",
+   "metric": "jogo em 2 dias",
+   "when": "2026",
+   "verified": "fundador",
+   "story": "Uma equipe de três pessoas usou a IA para gerar mapas, classes, missões e até a trilha sonora, sob direção humana. Depois de um post no Reddit, mais de 30 voluntários entraram para continuar o jogo. A lição: a IA rende mais em tarefas com muitos exemplos conhecidos; a arquitetura nova ainda pede gente.",
+   "source": { "name": "GlobeNewswire", "url": "https://www.globenewswire.com/news-release/2026/06/22/3315641/0/en/an-ai-helped-build-a-full-online-game-world-in-a-weekend-then-players-around-the-world-started-building-it-too.html" }
   }
  ],
  "idea": {
-  "title": "Planilha de nicho vira app",
-  "from": "profit-ai-shopify",
-  "pitch": "Pegue uma planilha que você já usa (ex.: custos de um Airbnb, controle de um condomínio) e faça dela um app simples por assinatura para quem tem a mesma dor.",
+  "title": "Site de dados públicos, uma página por item",
+  "from": "checkhowmuch-sg",
+  "pitch": "Pegue uma base pública brasileira (ex.: preço de combustível por posto da ANP) e gere com IA um site estático com uma página por cidade, pago por anúncios e afiliados.",
   "effort": "médio",
-  "cost": "R$ 0 a R$ 300 iniciais",
-  "first_step": "Liste 3 planilhas que você mantém e pergunte em 2 grupos do nicho quem pagaria R$ 29 por mês para não precisar delas.",
-  "why_now": "Com IA, a primeira versão sai num fim de semana; o que vale é conhecer a dor."
+  "cost": "R$ 0 a R$ 100 (domínio)",
+  "first_step": "Baixe hoje uma planilha da ANP ou do IBGE e peça à IA um site estático com uma página por cidade; publique 50 páginas de teste.",
+  "why_now": "Hospedagem estática é grátis e a IA monta milhares de páginas num fim de semana; a busca no Google ainda premia dados locais."
  }
 }
