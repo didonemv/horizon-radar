@@ -1,74 +1,74 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "cases": [
   {
-   "id": "state-shift-ansiedade",
-   "who": "Johnny Miller (State Shift)",
-   "what": "Refez sozinho um app de alívio da ansiedade, sem saber programar",
-   "ai": "Claude Code e Codex",
-   "result": "App refeito em cerca de duas semanas; receita subiu de US$ 5 mil para cerca de US$ 15 mil por mês",
-   "metric": "US$ 15 mil/mês",
-   "when": "dez. 2026",
-   "verified": "imprensa",
-   "story": "Ele herdou um código que não sabia ler e nem tinha conta no GitHub. Com uma assinatura de US$ 200 por mês, refez o app em duas semanas e usou a IA para tirar ideias de crescimento de transcrições de podcasts e achar criadores no TikTok. A receita triplicou. A lição dele: admitir sem vergonha o que não sabe e construir em volta de um problema próprio.",
-   "source": { "name": "BigGo Finance", "url": "https://finance.biggo.com/news/3a272ae0227ed03e" }
-  },
-  {
-   "id": "willen-12-marcas",
-   "who": "Alex Willen (Lone Trail e outras)",
-   "what": "Toca 12 marcas de varejo online sem funcionários, com IA no lugar da equipe",
-   "ai": "Claude e ChatGPT",
-   "result": "Previsão de vendas de 1,86 a 2,24 milhões de libras em 2026; o site próprio foi de 1% para cerca de 30% das vendas de uma marca",
-   "metric": "12 marcas, 0 equipe",
+   "id": "slotbound-steam",
+   "who": "Min Kim (Optima Arch, jogo Slotbound)",
+   "what": "Primeiro jogo da vida, feito sozinho, com quase todo o código escrito por IA",
+   "ai": "Codex, Copilot e ElevenLabs",
+   "result": "Mais de 200 mil cópias e US$ 1,33 milhão bruto na primeira semana no Steam, sem editora nem investidor",
+   "metric": "US$ 1,33 mi/semana",
    "when": "nov. 2026",
    "verified": "imprensa",
-   "story": "O Claude cuida de contabilidade, atendimento, anúncios e estoque. Com ChatGPT e Claude ele refez a loja Shopify de uma marca comprada, que passou a vender muito mais fora da Amazon. A matéria lembra que o número é venda antes de despesas, não lucro. A lição: a IA substitui tarefas de bastidor, mas o negócio ainda depende de bons produtos.",
-   "source": { "name": "Tech Times UK", "url": "https://www.techtimes.co.uk/entrepreneur-runs-online-brands-chatgpt-claude-1809806" }
+   "story": "Sem experiência em jogos, ele bancou um ano de trabalho com a poupança do serviço militar e duas contas de IA alternadas. Ele decidia o que fazer, jogava todo dia e criou testes automáticos e uma lista de regras para a IA não repetir erros. Avisou na página do Steam que usou IA. A lição dele: saber descrever o problema e conferir a correção vale mais que saber programar.",
+   "source": { "name": "Inven Global", "url": "https://www.invenglobal.com/articles/29038/slotbound-sells-200000-copies-created-solo-by-first-time-developer" }
   },
   {
-   "id": "maxed-ai-fitness",
-   "who": "Max (Maxed AI)",
-   "what": "App de iPhone que faz o papel de treinador de academia, nutrição e sono",
+   "id": "maarten-isencoes",
+   "who": "Maarten (empresa de uma pessoa, Holanda)",
+   "what": "Trocou formulários e planilhas por um sistema próprio para licenças de estacionamento de obras",
+   "ai": "Claude Code e Claude API",
+   "result": "Negócio de cerca de 300 mil euros por ano tocado em umas 4 horas por semana, metade do tempo de antes",
+   "metric": "€ 300 mil/ano, 4 h/sem",
+   "when": "set. 2026",
+   "verified": "imprensa",
+   "story": "Ele cuida da papelada que deixa equipes de obra estacionarem onde é proibido. Com o Claude Code fez cadastro com checagem de placas, cobrança automática, painel para clientes e rascunhos de respostas de suporte. O código ficou pronto em uma semana; limpar cinco anos de dados levou mais. A lição: acertar o processo antes de automatizar e começar pelo mais caro.",
+   "source": { "name": "Create With", "url": "https://createwith.com/blog/we-re-changing-direction" }
+  },
+  {
+   "id": "pintura-715",
+   "who": "Elliot Bonneville",
+   "what": "Pintura feita só com código: agentes de IA escreveram pincéis simulados em Python, sem gerador de imagem",
+   "ai": "Claude Code (Fable 5.2)",
+   "result": "Cerca de 350 rodadas de ajustes em dois dias; custo de US$ 715 a preço de tabela, coberto pela assinatura",
+   "metric": "US$ 715 em IA",
+   "when": "nov. 2026",
+   "verified": "fundador",
+   "story": "A esposa queria uma imagem que combinasse com dois santinhos antigos e nada pronto servia. Ele pôs um agente diretor e dez agentes pintores, cada um com um programa de milhares de linhas, e foi corrigindo cor, fogo e acabamento. No fim pediu um editor local com 61 controles. A lição: a IA vira ferramenta de artesanato quando alguém exigente dá o retorno.",
+   "source": { "name": "Elliot Bonneville", "url": "https://elliotbonneville.com/a-715-painting/" }
+  },
+  {
+   "id": "studio-a-taiwan",
+   "who": "STUDIO A (revenda Apple em Taiwan)",
+   "what": "Funcionários sem formação técnica criaram suas próprias ferramentas internas",
    "ai": "Claude Code",
-   "result": "Cerca de US$ 13 mil por mês, 1.000 assinantes ativos e 20 mil downloads; ele nunca tinha feito um app",
-   "metric": "US$ 13 mil/mês",
-   "when": "out. 2026",
-   "verified": "fundador",
-   "story": "Seis meses antes da entrevista ele nunca tinha feito um app de celular. Construiu com o Claude Code e cobra cerca de US$ 25 por ano. Um terço da receita vem de quem o segue no X. A lição: o app qualquer um copia, a marca pessoal não.",
-   "source": { "name": "Starter Story", "url": "https://www.starterstory.com/stories/i-make-13k-month-from-this-simple-app" }
+   "result": "Relatório semanal caiu de 78 para 4 minutos; 80% menos editais para ler a fundo; 17 tarefas viraram fluxos fixos",
+   "metric": "78 min para 4 min",
+   "when": "set. 2026",
+   "verified": "imprensa",
+   "story": "A empresa levou o Claude Code a 12 setores em sete ondas. Uma vendedora montou um rastreador de licitações que lê os editais do dia e separa os que importam. Compras automatizou 17 tarefas em dois meses. A lição: deixar cada um resolver o próprio trabalho primeiro e só depois juntar as melhores ferramentas.",
+   "source": { "name": "Confluence Partners", "url": "https://confluence-partners.ai/en/cases/studio-a/" }
   },
   {
-   "id": "checkhowmuch-sg",
-   "who": "Keith Teo (CheckHowMuch.sg)",
-   "what": "Site com preços de imóveis de Singapura, uma página por prédio, feito sem desenvolvedores",
-   "ai": "Claude Code",
-   "result": "Mais de 11 mil páginas e 357 mil transações processadas; hospedagem a custo zero",
-   "metric": "11 mil páginas, R$ 0",
-   "when": "2026",
+   "id": "canais-sem-rosto",
+   "who": "Daniel Rusnok e Karo Zieminski",
+   "what": "Teste honesto de canais de vídeos curtos feitos com IA, um automático e um com curadoria",
+   "ai": "Claude e app próprio de vídeo",
+   "result": "Canal 100% automático: 1.609 views e € 0. Com curadoria: 78 mil views no Instagram, 17 vezes mais que no YouTube",
+   "metric": "€ 0 de receita",
+   "when": "dez. 2026",
    "verified": "fundador",
-   "story": "Ele pegou dados públicos de vendas de imóveis e pediu ao Claude Code um site estático com uma página para cada bloco residencial. A primeira versão saiu em um fim de semana e roda no plano grátis da Cloudflare. A lição: dados públicos mal apresentados viram um produto útil quando a IA gera milhares de páginas de uma vez.",
-   "source": { "name": "Keith Teo", "url": "https://keithteo.ai/projects/checkhowmuch/" }
-  },
-  {
-   "id": "world-of-claudecraft",
-   "who": "Levy Street (World of ClaudeCraft)",
-   "what": "Jogo online de RPG no navegador, de código aberto, montado em um fim de semana",
-   "ai": "Claude Fable 5",
-   "result": "Versão inicial em cerca de dois dias; 9 classes, 60 missões, mais de 2 mil estrelas no GitHub e 30 voluntários",
-   "metric": "jogo em 2 dias",
-   "when": "2026",
-   "verified": "fundador",
-   "story": "Uma equipe de três pessoas usou a IA para gerar mapas, classes, missões e até a trilha sonora, sob direção humana. Depois de um post no Reddit, mais de 30 voluntários entraram para continuar o jogo. A lição: a IA rende mais em tarefas com muitos exemplos conhecidos; a arquitetura nova ainda pede gente.",
-   "source": { "name": "GlobeNewswire", "url": "https://www.globenewswire.com/news-release/2026/06/22/3315641/0/en/an-ai-helped-build-a-full-online-game-world-in-a-weekend-then-players-around-the-world-started-building-it-too.html" }
+   "story": "Eles rodaram 42 vídeos em que a IA escolhia tema, roteiro e imagem sem revisão, e quase ninguém viu. No segundo canal, sobre história tcheca, um humano aprovava cada roteiro e o resultado foi bem melhor, mas ainda sem receita. A lição: decida a história antes de gerar e não conte com dinheiro de anúncio cedo.",
+   "source": { "name": "Product with Attitude", "url": "https://karozieminski.substack.com/p/faceless-youtube-channel-case-study" }
   }
  ],
  "idea": {
-  "title": "Site de dados públicos, uma página por item",
-  "from": "checkhowmuch-sg",
-  "pitch": "Pegue uma base pública brasileira (ex.: preço de combustível por posto da ANP) e gere com IA um site estático com uma página por cidade, pago por anúncios e afiliados.",
+  "title": "Papelada de nicho como assinatura",
+  "from": "maarten-isencoes",
+  "pitch": "Escolha uma burocracia chata de pequenas empresas (ex.: renovação de alvarás e licenças) e venda como serviço mensal, com o sistema de cadastro, cobrança e avisos feito pela IA.",
   "effort": "médio",
-  "cost": "R$ 0 a R$ 100 (domínio)",
-  "first_step": "Baixe hoje uma planilha da ANP ou do IBGE e peça à IA um site estático com uma página por cidade; publique 50 páginas de teste.",
-  "why_now": "Hospedagem estática é grátis e a IA monta milhares de páginas num fim de semana; a busca no Google ainda premia dados locais."
+  "cost": "R$ 150 a R$ 500 por mês",
+  "first_step": "Ligue para 5 empresas de um setor e pergunte qual licença mais atrasa a vida delas; anote o passo a passo da mais citada.",
+  "why_now": "A IA monta o sistema em semanas e cuida do suporte; o valor está em conhecer a regra do nicho, que ninguém automatizou."
  }
 }
