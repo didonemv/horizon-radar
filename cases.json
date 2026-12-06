@@ -1,74 +1,74 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "cases": [
   {
-   "id": "slotbound-steam",
-   "who": "Min Kim (Optima Arch, jogo Slotbound)",
-   "what": "Primeiro jogo da vida, feito sozinho, com quase todo o código escrito por IA",
-   "ai": "Codex, Copilot e ElevenLabs",
-   "result": "Mais de 200 mil cópias e US$ 1,33 milhão bruto na primeira semana no Steam, sem editora nem investidor",
-   "metric": "US$ 1,33 mi/semana",
-   "when": "nov. 2026",
-   "verified": "imprensa",
-   "story": "Sem experiência em jogos, ele bancou um ano de trabalho com a poupança do serviço militar e duas contas de IA alternadas. Ele decidia o que fazer, jogava todo dia e criou testes automáticos e uma lista de regras para a IA não repetir erros. Avisou na página do Steam que usou IA. A lição dele: saber descrever o problema e conferir a correção vale mais que saber programar.",
-   "source": { "name": "Inven Global", "url": "https://www.invenglobal.com/articles/29038/slotbound-sells-200000-copies-created-solo-by-first-time-developer" }
-  },
-  {
-   "id": "maarten-isencoes",
-   "who": "Maarten (empresa de uma pessoa, Holanda)",
-   "what": "Trocou formulários e planilhas por um sistema próprio para licenças de estacionamento de obras",
-   "ai": "Claude Code e Claude API",
-   "result": "Negócio de cerca de 300 mil euros por ano tocado em umas 4 horas por semana, metade do tempo de antes",
-   "metric": "€ 300 mil/ano, 4 h/sem",
-   "when": "set. 2026",
-   "verified": "imprensa",
-   "story": "Ele cuida da papelada que deixa equipes de obra estacionarem onde é proibido. Com o Claude Code fez cadastro com checagem de placas, cobrança automática, painel para clientes e rascunhos de respostas de suporte. O código ficou pronto em uma semana; limpar cinco anos de dados levou mais. A lição: acertar o processo antes de automatizar e começar pelo mais caro.",
-   "source": { "name": "Create With", "url": "https://createwith.com/blog/we-re-changing-direction" }
-  },
-  {
-   "id": "pintura-715",
-   "who": "Elliot Bonneville",
-   "what": "Pintura feita só com código: agentes de IA escreveram pincéis simulados em Python, sem gerador de imagem",
-   "ai": "Claude Code (Fable 5.2)",
-   "result": "Cerca de 350 rodadas de ajustes em dois dias; custo de US$ 715 a preço de tabela, coberto pela assinatura",
-   "metric": "US$ 715 em IA",
+   "id": "levels-custos-34k",
+   "who": "Pieter Levels (Photo AI, Nomad List e outros)",
+   "what": "Pediu à IA para revisar todas as contas dos seus sites e apps e cortar o que sobrava",
+   "ai": "Claude Code e Claude",
+   "result": "Quase US$ 34 mil por mês a menos; a conta de GPU do Photo AI caiu de US$ 36 mil para US$ 7 mil e os demais sites custam cerca de US$ 300/mês",
+   "metric": "US$ 34 mil/mês a menos",
    "when": "nov. 2026",
    "verified": "fundador",
-   "story": "A esposa queria uma imagem que combinasse com dois santinhos antigos e nada pronto servia. Ele pôs um agente diretor e dez agentes pintores, cada um com um programa de milhares de linhas, e foi corrigindo cor, fogo e acabamento. No fim pediu um editor local com 61 controles. A lição: a IA vira ferramenta de artesanato quando alguém exigente dá o retorno.",
-   "source": { "name": "Elliot Bonneville", "url": "https://elliotbonneville.com/a-715-painting/" }
+   "story": "Ele trocou modelos de vídeo, mudou servidores para a Hetzner e limitou backups antigos a 30 dias, que caíram de US$ 1.200 para US$ 26. O Claude achou domínios esquecidos e mostrou que ele pagava um plano maior do que usava. A lição: custos crescem sem ninguém ver, e a IA é ótima para caçar gasto parado.",
+   "source": { "name": "levels.io", "url": "https://levels.io/biz-expenses-dropped-to-300" }
   },
   {
-   "id": "studio-a-taiwan",
-   "who": "STUDIO A (revenda Apple em Taiwan)",
-   "what": "Funcionários sem formação técnica criaram suas próprias ferramentas internas",
-   "ai": "Claude Code",
-   "result": "Relatório semanal caiu de 78 para 4 minutos; 80% menos editais para ler a fundo; 17 tarefas viraram fluxos fixos",
-   "metric": "78 min para 4 min",
-   "when": "set. 2026",
+   "id": "restaurante-custo-prato",
+   "who": "Angela Moznerova (dona de restaurante no Brooklyn)",
+   "what": "Ferramenta própria que junta notas de fornecedores e calcula o custo real de cada prato",
+   "ai": "Claude e Python",
+   "result": "Primeira versão em 4 horas, cerca de 4 horas poupadas por semana e erros de receita que distorciam o custo encontrados",
+   "metric": "4 h/semana poupadas",
+   "when": "nov. 2026",
    "verified": "imprensa",
-   "story": "A empresa levou o Claude Code a 12 setores em sete ondas. Uma vendedora montou um rastreador de licitações que lê os editais do dia e separa os que importam. Compras automatizou 17 tarefas em dois meses. A lição: deixar cada um resolver o próprio trabalho primeiro e só depois juntar as melhores ferramentas.",
-   "source": { "name": "Confluence Partners", "url": "https://confluence-partners.ai/en/cases/studio-a/" }
+   "story": "A ficha dizia 3 onças de pimenta, mas o chef usava 3 gramas; o custo do prato caiu de 33% para 13% do preço. Um ragu passou de menos de US$ 1 para US$ 4 por prato. A IA lê e rascunha, mas os valores ficam em código com testes. A lição: não deixe a IA inventar número, só organizar os dados.",
+   "source": { "name": "AIM Media House", "url": "https://aimmediahouse.com/retail/a-restaurant-owner-built-her-own-ai-finance-tool-heres-what-it-caught" }
   },
   {
-   "id": "canais-sem-rosto",
-   "who": "Daniel Rusnok e Karo Zieminski",
-   "what": "Teste honesto de canais de vídeos curtos feitos com IA, um automático e um com curadoria",
-   "ai": "Claude e app próprio de vídeo",
-   "result": "Canal 100% automático: 1.609 views e € 0. Com curadoria: 78 mil views no Instagram, 17 vezes mais que no YouTube",
-   "metric": "€ 0 de receita",
-   "when": "dez. 2026",
+   "id": "placa-esp32-30min",
+   "who": "Kenichiro Nishioka (engenheiro no Japão)",
+   "what": "Pediu à IA o projeto completo de um assistente de voz de mesa: circuito, placa e caixa",
+   "ai": "Claude Code (Fable 5.2) e Codex",
+   "result": "Primeiro pacote de projeto em cerca de 30 minutos: 47 peças, placa de 4 camadas e caixa 3D; a revisão achou 9 correções",
+   "metric": "30 min de projeto",
+   "when": "nov. 2026",
    "verified": "fundador",
-   "story": "Eles rodaram 42 vídeos em que a IA escolhia tema, roteiro e imagem sem revisão, e quase ninguém viu. No segundo canal, sobre história tcheca, um humano aprovava cada roteiro e o resultado foi bem melhor, mas ainda sem receita. A lição: decida a história antes de gerar e não conte com dinheiro de anúncio cedo.",
-   "source": { "name": "Product with Attitude", "url": "https://karozieminski.substack.com/p/faceless-youtube-channel-case-study" }
+   "story": "Quando o roteador automático foi bloqueado, a IA escreveu o próprio programa de rotas com 459 linhas. As checagens automáticas passaram, mas uma segunda IA achou um erro de energia no microfone. A placa ainda não foi fabricada. A lição: a IA derruba a barreira do projeto, mas revisão independente continua essencial.",
+   "source": { "name": "note (Kenichiro Nishioka)", "url": "https://note.com/kenichiro/n/ne74e217e7db9" }
+  },
+  {
+   "id": "aimolab-10-servicos",
+   "who": "Han Seung-hee (AIMOLAB, empresa de uma pessoa)",
+   "what": "Ex-produtor de games lançou 10 serviços web sozinho: notícias, saquê, guia de Tóquio e outros",
+   "ai": "Lovable, Supabase e ChatGPT",
+   "result": "Cada serviço saiu em cerca de 2 semanas; antes levaria 6 meses e pelo menos 5 pessoas",
+   "metric": "10 serviços em 5 meses",
+   "when": "nov. 2026",
+   "verified": "imprensa",
+   "story": "Depois de 17 anos na indústria de jogos, ele abriu a empresa em junho no Japão. Usa a IA para planejar, montar telas e coletar dados, com custo mensal baixo. Ainda não revela usuários nem receita. O plano é escolher os 3 serviços com mais tração. A lição: testar muitas hipóteses rápido e só então concentrar esforço.",
+   "source": { "name": "Herald Business", "url": "https://biz.heraldcorp.com/article/10947666" }
+  },
+  {
+   "id": "tutorela-uso-10",
+   "who": "Roee Naim (Tutorela e Limud Naim)",
+   "what": "App de matemática com 10 mil exercícios e um assistente de IA grátis para os alunos",
+   "ai": "Assistente de IA próprio",
+   "result": "Só cerca de 10% dos alunos usaram sozinhos; com o professor passando a tarefa, mais da metade completou",
+   "metric": "10% para mais de 50%",
+   "when": "nov. 2026",
+   "verified": "fundador",
+   "story": "A empresa tem 15 anos e mais de 500 mil aulas dadas. O app era completo e gamificado, mas quase ninguém voltava. Em vez de mudar o app, puseram cada professor para escolher e cobrar os exercícios. A lição: motivação vem de alguém cobrando; a IA funciona melhor ajudando entre uma aula e outra.",
+   "source": { "name": "Fortune", "url": "https://fortune.com/2026/11/18/ai-tutoring-alpha-school-khanmigo-human-tutors-roee-naim-tutorela/" }
   }
  ],
  "idea": {
-  "title": "Papelada de nicho como assinatura",
-  "from": "maarten-isencoes",
-  "pitch": "Escolha uma burocracia chata de pequenas empresas (ex.: renovação de alvarás e licenças) e venda como serviço mensal, com o sistema de cadastro, cobrança e avisos feito pela IA.",
+  "title": "Custo por prato como assinatura para restaurantes",
+  "from": "restaurante-custo-prato",
+  "pitch": "Monte com a IA uma planilha que lê notas de fornecedores e calcula o custo de cada prato. Venda a restaurantes pequenos por mensalidade, com alerta quando um prato encarece.",
   "effort": "médio",
-  "cost": "R$ 150 a R$ 500 por mês",
-  "first_step": "Ligue para 5 empresas de um setor e pergunte qual licença mais atrasa a vida delas; anote o passo a passo da mais citada.",
-  "why_now": "A IA monta o sistema em semanas e cuida do suporte; o valor está em conhecer a regra do nicho, que ninguém automatizou."
+  "cost": "R$ 100 a R$ 300 por mês",
+  "first_step": "Peça a um restaurante do bairro as notas de um mês e as fichas de 5 pratos; entregue o custo real de cada um de graça.",
+  "why_now": "Insumos sobem toda semana e ferramentas prontas custam caro; a IA lê notas bagunçadas e monta o sistema em dias."
  }
 }
