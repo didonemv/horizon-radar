@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-09",
+ "cases": [
+  {
+   "id": "cbs-2027-aliquota-senado",
+   "org": "Senado e TCU",
+   "what": "Senado tem até 15/12 para fixar a alíquota de referência da CBS de 2027",
+   "who": "Empresas fora do Simples Nacional",
+   "result": "O TCU calculou 11,3% e enviou ao Senado, que fixa o número por resolução. Em 1º de janeiro a CBS passa a ser cobrada e o PIS e a Cofins acabam.",
+   "metric": "CBS 11,3% em 2027",
+   "when": "09/12/2026",
+   "kind": "imprensa",
+   "story": "A partir de janeiro, a CBS substitui o PIS e a Cofins e o IPI fica zerado, menos para produtos com industrialização incentivada na Zona Franca. O Simples só passa a preencher os campos de CBS e IBS na nota em 1º de janeiro de 2027. ICMS e ISS seguem iguais até 2029. O que fazer: use 11,3% como base nas simulações de preço e contratos de 2027 e confira o número final quando o Senado publicar a resolução.",
+   "source": { "name": "Jornal do Brasil", "url": "https://www.jb.com.br/editorias/2026/12/09/reforma-tributaria-nota-fiscal-cbs-ibs-janeiro-2027.html" }
+  },
+  {
+   "id": "cooperativas-ibs-cbs-15-12",
+   "org": "Receita Federal e CGIBS",
+   "what": "Prazo para cooperativas optarem pelo regime específico do IBS e da CBS vai até 15/12",
+   "who": "Sociedades cooperativas",
+   "result": "O prazo, que era 30 de novembro, foi prorrogado para 15 de dezembro de 2026. A opção vale para todo o ano de 2027.",
+   "metric": "Prazo 15/12",
+   "when": "04/12/2026",
+   "kind": "oficial",
+   "story": "A opção é feita no Portal de Serviços da Receita, em Negócios, Regimes de Tributação, Outros Regimes, Enviar Arquivos de Dados. Formalizar a opção não basta: é preciso enviar também a relação de associados, com a data de admissão de cada um, em arquivo no leiaute da Receita. O regime permite alíquota zero de IBS e CBS nas operações previstas em lei.",
+   "source": { "name": "CGIBS", "url": "https://cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i" }
+  },
+  {
+   "id": "regulamentos-ibs-cbs-v2",
+   "org": "Governo federal e CGIBS",
+   "what": "Regulamentos do IBS e da CBS ganham nova versão, com regra para substituir nota com erro",
+   "who": "Todas as empresas",
+   "result": "Decreto 13.194/2026 e Resolução CGIBS 23/2026 mudam brinde, nota com pagamento antecipado, prazo de pagamento e correção de notas. Quase tudo vale desde 02/12.",
+   "metric": "Vale desde 02/12",
+   "when": "03/12/2026",
+   "kind": "especialista",
+   "story": "O saldo apurado passa a vencer no último dia útil do mês seguinte, contado pelo calendário da cidade da matriz, com feriados locais. Nota emitida com erro poderá ser substituída depois do fornecimento, conforme ato conjunto ainda a sair. A única regra que espera 2027 é a importação de bem material por indústria habilitada. O que fazer: revise a política de brindes e a emissão de nota em vendas com sinal ou adiantamento.",
+   "source": { "name": "IOB Notícias", "url": "https://noticias.iob.com.br/reforma-regulamentos-ibs-cbs/" }
+  },
+  {
+   "id": "beneficios-fiscais-in-2352",
+   "org": "Receita Federal",
+   "what": "Empresas com benefícios fiscais têm até 31/12 para corrigir inconsistências",
+   "who": "Empresas com regimes especiais e incentivos",
+   "result": "A IN RFB 2.352/2026 padroniza os pedidos de regimes especiais e benefícios fiscais e fecha em 31 de dezembro o período de adaptação.",
+   "metric": "Prazo 31/12",
+   "when": "dez. 2026",
+   "kind": "imprensa",
+   "story": "A norma, publicada em 4 de dezembro, leva os pedidos para o meio digital e permite análise automática conforme o risco. Depois de 31 de dezembro começam os procedimentos formais de acompanhamento dos benefícios. O que fazer: mapear os benefícios usados por cada cliente, conferir as exigências de cada modalidade e regularizar as pendências ainda este mês.",
+   "source": { "name": "Jornal Contábil", "url": "https://jornalcontabil.com.br/noticia/beneficios-fiscais-empresas-tem-ate-dia-31-para-corrigir-irregularidades" }
+  }
+ ],
+ "agenda": [
+  { "date": "2026-12-14", "what": "EFD-Contribuições de outubro", "who": "PJ" },
+  { "date": "2026-12-15", "what": "EFD-Reinf e DeRE", "who": "PJ" },
+  { "date": "2026-12-15", "what": "Opção das cooperativas pelo IBS/CBS", "who": "Cooperativas" },
+  { "date": "2026-12-18", "what": "DCTFWeb Anual, IRRF e INSS", "who": "Empregadores e PJ" },
+  { "date": "2026-12-20", "what": "Dirbi de outubro", "who": "PJ com benefícios" },
+  { "date": "2026-12-21", "what": "PGDAS-D de novembro", "who": "Simples Nacional" }
+ ],
+ "agenda_source": { "name": "Grupo Fiscoplan", "url": "https://www.grupofiscoplan.com.br/agenda-tributaria-de-dezembro-de-2026/" }
+}
