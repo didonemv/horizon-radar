@@ -1,74 +1,86 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "cases": [
   {
-   "id": "mountain-whisper-alce",
-   "who": "Ryan Matthews (Mountain Whisperer)",
-   "what": "App que dá nota ao chamado de caçadores de alce e ensina o som, comparando com gravações de um campeão",
-   "ai": "Claude Code, Codex e Gemini",
-   "result": "Cerca de US$ 55 mil de receita mensal e 3 mil a 3,5 mil clientes em cerca de 110 dias; 40% a 50% de quem faz o teste grátis passa a pagar",
-   "metric": "US$ 55 mil/mês",
-   "when": "nov. 2026",
-   "verified": "fundador",
-   "story": "Ele não sabia programar e construiu o app com o Claude Code, usando o Codex para revisar o código. As aulas vêm de um campeão mundial de chamado de alce, que dá credibilidade ao produto. A demanda se concentra na temporada de caça, então a receita oscila. A lição: um nicho apaixonado, um especialista conhecido e um teste grátis convertem muito bem.",
-   "source": { "name": "Build With AI (YouTube)", "url": "https://www.youtube.com/watch?v=I0fRBMEYp-A" }
-  },
-  {
-   "id": "andon-mmm-bench",
-   "who": "Andon Labs (laboratório de testes de IA)",
-   "what": "Três modelos de IA abriram 15 negócios reais, com US$ 1 mil cada, sem ajuda humana",
-   "ai": "Claude Fable 5.2, GPT-6.2 e Gemini 4",
-   "result": "Nenhum negócio deu lucro em 77 horas; o Claude fez 11 vendas e US$ 698, o Gemini 1 venda e o GPT nenhuma",
-   "metric": "0 de 15 com lucro",
+   "id": "firstindex-seo-claude",
+   "who": "Josh Pigford (FirstIndex, criador do Baremetrics)",
+   "what": "Agência de SEO e de visibilidade em buscas com IA que entrega o trabalho todo dia pelo Claude Code",
+   "ai": "Claude Code (Claude Opus)",
+   "result": "US$ 1 milhão de receita anual recorrente em 66 dias após um post no X; cerca de 30 clientes no primeiro mês, a US$ 2 mil por mês cada",
+   "metric": "US$ 1 mi/ano, 66 dias",
    "when": "dez. 2026",
-   "verified": "verificado",
-   "story": "Cada IA escolheu a ideia, montou o site, comprou anúncios e atendeu clientes de verdade. O GPT ficou em primeiro só porque gastou pouco e perdeu menos. O Claude foi o único que vendeu com frequência, porque ajustava produto e anúncio pelos dados das visitas. A lição: a IA já executa um negócio inteiro, mas ainda falta o julgamento de quem conhece o cliente.",
-   "source": { "name": "Andon Labs", "url": "https://andonlabs.com/mmm" }
-  },
-  {
-   "id": "geosports-jogo-mapa",
-   "who": "Frank (GeoSports, ex-criador de conteúdo esportivo)",
-   "what": "Jogo diário de geografia do esporte: o jogador toca no mapa para responder cinco perguntas",
-   "ai": "Claude",
-   "result": "Cerca de US$ 40 mil por mês, 700 mil usuários ativos mensais e 1.800 assinantes; mais de 1 milhão de jogadores no primeiro mês",
-   "metric": "US$ 40 mil/mês",
-   "when": "set. 2026",
-   "verified": "fundador",
-   "story": "Ele não programa e montou a primeira versão em cerca de 8 horas num fim de semana, mandando prints ao Claude quando travava. Metade dos jogadores compartilha o resultado do dia, e quase todo o tráfego vem deles. A maior parte da receita vem de anúncios. A lição: um produto simples, que se espalha sozinho, vale mais do que muitas funções.",
-   "source": { "name": "Starter Story", "url": "https://www.starterstory.com/stories/i-built-this-website-in-8-hours-with-claude-now-it-makes-40k-month" }
-  },
-  {
-   "id": "kolbo-ai-criativo",
-   "who": "Zohar Vanunu (Kolbo.AI, Israel)",
-   "what": "Plataforma que junta mais de 100 modelos de IA para imagem, vídeo, música e voz num só lugar",
-   "ai": "GPT, Claude, Midjourney e Kling",
-   "result": "US$ 54 mil de receita mensal recorrente com 780 assinaturas; US$ 137 mil nos últimos 30 dias, conferido pelo Stripe",
-   "metric": "US$ 54 mil/mês",
-   "when": "dez. 2026",
-   "verified": "verificado",
-   "story": "A empresa começou em janeiro de 2025 e cresce cerca de 46% ao mês, segundo a página. O produto não cria modelo próprio: reúne os melhores do mercado numa assinatura só. A receita é verificada direto no Stripe, não é só uma afirmação do fundador. A lição: organizar e simplificar o acesso a várias IAs já é um negócio.",
-   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/kolbo-ai" }
-  },
-  {
-   "id": "trimbox-venda",
-   "who": "David Emelianov e Jordan Gaston (Trimbox)",
-   "what": "Limpador de caixa de e-mail feito nas horas vagas, sem largar o emprego",
-   "ai": "ChatGPT",
-   "result": "Vendido por mais de US$ 4 milhões; tinha US$ 232 mil de receita mensal recorrente quando a venda começou",
-   "metric": "Vendido por US$ 4 mi",
-   "when": "mai. 2026",
    "verified": "imprensa",
-   "story": "Começou como extensão do Chrome com um botão de descadastrar. Usaram o ChatGPT para reescrever o app web como app de celular e treinaram um robô de atendimento com a central de ajuda. Um deles trabalhava cerca de 20 horas por semana, quase tudo no fim de semana. A lição: eles admitem que confiaram rápido demais no código da IA; revisar continua sendo obrigatório.",
-   "source": { "name": "Business Insider (Yahoo)", "url": "https://finance.yahoo.com/sectors/technology/articles/built-app-side-hustle-sold-090701827.html" }
+   "story": "Ele anunciou num post que faria o SEO de algumas empresas de software. Cada cliente ganha repositórios e sessões próprias do Claude, que entrega as mudanças nos sites todo dia. Quase todo o processo roda com habilidades do Claude, não com uma equipe. A lição: um serviço feito por IA, vendido como serviço e não como software, pode cobrar caro e crescer muito rápido.",
+   "source": { "name": "ARR Club", "url": "https://www.arr.club/signal/firstindex-hit-1m-arr-in-66-days-after-one-post-on-x" }
+  },
+  {
+   "id": "stencil-ai-tatuagem",
+   "who": "Simon Turkovič (Stencil AI, Eslovênia)",
+   "what": "App que transforma a foto de referência do cliente em decalque de tatuagem pronto para imprimir",
+   "ai": "Modelos de IA de imagem",
+   "result": "US$ 48,8 mil de receita mensal recorrente e cerca de 1.760 assinaturas; US$ 526 mil desde jan. de 2026, conferido no pagamento",
+   "metric": "US$ 48,8 mil/mês",
+   "when": "dez. 2026",
+   "verified": "verificado",
+   "story": "Uma pessoa só fundou a empresa em janeiro e lançou o app de iPhone em março. Ele tira do tatuador a hora de copiar o desenho à mão antes da sessão. Não há plano grátis: o mais barato custa US$ 13,99 por mês. A lição: uma profissão, uma tarefa chata e um preço de ferramenta de trabalho bastam para um negócio sério.",
+   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/stencil-ai" }
+  },
+  {
+   "id": "consultor-solo-45",
+   "who": "Nick Zervoudis (consultoria de dados, Londres)",
+   "what": "Sistema de IA que junta clientes, reuniões e arquivos e prepara tarefas, e-mails e resumos do dia",
+   "ai": "Agentes de IA",
+   "result": "Corta cerca de 45% do trabalho num projeto, custa cerca de £ 250 por mês; receita mensal média 2,4 vezes maior que a de 2025",
+   "metric": "45% menos trabalho",
+   "when": "nov. 2026",
+   "verified": "imprensa",
+   "story": "Ele trabalha sozinho com consultoria e treinamento. O sistema atualiza o cadastro de clientes, cria tarefas e escreve rascunhos de e-mail. Ele mesmo diz que parte do crescimento vem do negócio ainda ser jovem. A lição: a primeira ferramenta de IA que vale a pena é a que cuida do seu próprio trabalho repetitivo.",
+   "source": { "name": "IBTimes", "url": "https://www.ibtimes.com/ai-agents-help-entrepreneurs-run-businesses-alone-3809273" }
+  },
+  {
+   "id": "fock-ball-liga-ia",
+   "who": "MitchThunder (designer de produto, Reddit)",
+   "what": "Liga esportiva inventada que joga sozinha, com 30 times, narradores de IA e transmissões em 3D toda noite",
+   "ai": "Claude Code (plano Max)",
+   "result": "38 anos de história simulada, 8.513 partidas, 140 mil linhas de código e 42 horas de narração, por US$ 100 por mês",
+   "metric": "8.513 partidas",
+   "when": "nov. 2026",
+   "verified": "imprensa",
+   "story": "O jogo é um futebol americano com sete jogadores e armadilhas de areia na lateral. As partidas saem de uma simulação física; a IA escreve a narração e as notícias de cinco jornalistas fictícios. Foram cerca de cinco meses de trabalho nas horas vagas. A lição: com IA, uma pessoa monta um mundo inteiro, e a diversão vira conteúdo.",
+   "source": { "name": "Wccftech", "url": "https://wccftech.com/developer-uses-claude-code-to-build-a-fully-automated-3d-sports-league-with-30-teams-and-38-years-of-simulated-history/" }
+  },
+  {
+   "id": "jogos-ia-realidade",
+   "who": "Doze criadores de jogos de celular feitos com IA",
+   "what": "Reportagem que conferiu downloads e receita de jogos feitos por amadores com Claude Code e outras IAs",
+   "ai": "Claude Code, PixelLab e ElevenLabs",
+   "result": "Só o 38-0-0 passou de 1 milhão de downloads; outros fizeram de US$ 0 a US$ 3 mil, e um gastou US$ 1.500 em IA sem receita",
+   "metric": "1 sucesso em 12",
+   "when": "nov. 2026",
+   "verified": "imprensa",
+   "story": "Fazer o jogo ficou fácil; ser encontrado na loja, não. O único sucesso copiou um formato que já fazia sucesso e pegou uma onda do momento. Vários gastaram mais em IA do que ganharam com anúncios. A lição: com IA, o gargalo deixa de ser programar e passa a ser distribuição.",
+   "source": { "name": "Mobilegamer.biz", "url": "https://mobilegamer.biz/are-the-new-wave-of-solo-ai-game-makers-making-any-money-no-not-really/" }
+  },
+  {
+   "id": "fm1-firmware-ia",
+   "who": "Comunidade do sintetizador M-VAVE FM1",
+   "what": "Firmwares caseiros para um sintetizador de bolso de US$ 50, muitos feitos pedindo mudanças a uma IA",
+   "ai": "Claude Code e outros assistentes",
+   "result": "200 firmwares publicados num site da comunidade, 40 deles em poucos dias; o aparelho esgotou no AliExpress",
+   "metric": "200 firmwares",
+   "when": "nov. 2026",
+   "verified": "imprensa",
+   "story": "O FM1 é um clone barato de um sintetizador clássico. Hobbistas copiam um firmware aberto e pedem à IA as mudanças que querem. O fabricante gostou e lançou um firmware aberto oficial. A lição: um aparelho barato e aberto vira plataforma quando a IA deixa qualquer um programar.",
+   "source": { "name": "How-To Geek", "url": "https://www.howtogeek.com/vibe-coding-changed-trajectory-internets-favorite-new-gadget/" }
   }
  ],
  "idea": {
-  "title": "Treinador por áudio para um hobby brasileiro",
-  "from": "mountain-whisper-alce",
-  "pitch": "Crie um app que grava o aluno, compara com a gravação de um mestre e dá nota e dica. Serve para berrante, pandeiro, canto de coral ou pronúncia. Venda por assinatura anual.",
+  "title": "Gerador de risco de bordado a partir de uma foto",
+  "from": "stencil-ai-tatuagem",
+  "pitch": "App que transforma a foto de um desenho, pet ou nome em risco de bordado ou de pintura em tecido, pronto para imprimir no tamanho do bastidor. Assinatura mensal para artesãs.",
   "effort": "médio",
-  "cost": "R$ 300 a R$ 1.500 no início",
-  "first_step": "Escolha um hobby, convide um mestre conhecido para gravar 10 sons de referência e teste a nota com 20 alunos.",
-  "why_now": "A IA já compara áudios e escreve o app; nichos apaixonados pagam por evolução e quase não há concorrentes em português."
+  "cost": "R$ 500 a R$ 2.000 no início",
+  "first_step": "Faça 30 riscos à mão com uma IA de imagem, venda em PDF num grupo de bordado e veja quais pedidos se repetem.",
+  "why_now": "O Stencil AI provou o modelo com tatuadores; o artesanato brasileiro é enorme e ainda copia riscos à mão."
  }
 }
