@@ -1,62 +1,62 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "cases": [
   {
-   "id": "cbs-2027-aliquota-senado",
-   "org": "Senado e TCU",
-   "what": "Senado tem até 15/12 para fixar a alíquota de referência da CBS de 2027",
+   "id": "cbs-10-5-senado-2027",
+   "org": "Senado Federal",
+   "what": "Senado fixa em 10,5% a alíquota de referência da CBS para 2027",
    "who": "Empresas fora do Simples Nacional",
-   "result": "O TCU calculou 11,3% e enviou ao Senado, que fixa o número por resolução. Em 1º de janeiro a CBS passa a ser cobrada e o PIS e a Cofins acabam.",
-   "metric": "CBS 11,3% em 2027",
+   "result": "O Plenário aprovou o PRS 76/2026 em 9/12, abaixo dos 11,3% do TCU. Com o desconto de 0,1 ponto pelo IBS, a CBS padrão de 2027 fica em 10,4%.",
+   "metric": "CBS 10,5% em 2027",
    "when": "09/12/2026",
-   "kind": "imprensa",
-   "story": "A partir de janeiro, a CBS substitui o PIS e a Cofins e o IPI fica zerado, menos para produtos com industrialização incentivada na Zona Franca. O Simples só passa a preencher os campos de CBS e IBS na nota em 1º de janeiro de 2027. ICMS e ISS seguem iguais até 2029. O que fazer: use 11,3% como base nas simulações de preço e contratos de 2027 e confira o número final quando o Senado publicar a resolução.",
-   "source": { "name": "Jornal do Brasil", "url": "https://www.jb.com.br/editorias/2026/12/09/reforma-tributaria-nota-fiscal-cbs-ibs-janeiro-2027.html" }
+   "kind": "oficial",
+   "story": "O texto segue para promulgação pelo Congresso. A alíquota vale só para 2027. A de 2028 será recalculada com a arrecadação do primeiro ano. Segundo o parecer, a carga média efetiva sobre a cesta de consumo fica em 7,1%. O que fazer: atualize as simulações de preço e os contratos de 2027 com a nova alíquota e confira o texto promulgado.",
+   "source": { "name": "Agência Senado", "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027" }
   },
   {
-   "id": "cooperativas-ibs-cbs-15-12",
-   "org": "Receita Federal e CGIBS",
-   "what": "Prazo para cooperativas optarem pelo regime específico do IBS e da CBS vai até 15/12",
-   "who": "Sociedades cooperativas",
-   "result": "O prazo, que era 30 de novembro, foi prorrogado para 15 de dezembro de 2026. A opção vale para todo o ano de 2027.",
-   "metric": "Prazo 15/12",
+   "id": "simples-fim-regime-caixa",
+   "org": "CGSN",
+   "what": "Simples: quem usa regime de caixa deve tributar em dezembro o que ainda não recebeu",
+   "who": "Optantes do Simples no regime de caixa",
+   "result": "A Resolução CGSN 196/2026 manda somar no PGDAS-D de dezembro as vendas e serviços feitos até 31/12 e ainda não recebidos. Em 2027 vale só a competência.",
+   "metric": "DAS 20/01/2027",
+   "when": "08/12/2026",
+   "kind": "especialista",
+   "story": "A mudança vem da LC 214/2025, que alterou a LC 123/2006 para a chegada do IBS e da CBS. Entram até as parcelas ainda não vencidas, e o recebimento em 2027 não é tributado de novo. O que fazer: levante agora as contas a receber de cada cliente no regime de caixa e prepare o caixa para o DAS de dezembro, que vence em 20/01/2027.",
+   "source": { "name": "Conjur", "url": "https://conjur.com.br/2026-dez-08/fim-do-regime-de-caixa-e-apuracao-de-dezembro-no-simples-nacional" }
+  },
+  {
+   "id": "transacao-portaria-767",
+   "org": "Receita Federal",
+   "what": "Transação simplificada no contencioso passa a aceitar débitos de até R$ 10 milhões",
+   "who": "Empresas com débitos em discussão na Receita",
+   "result": "A Portaria RFB 767/2026, publicada em 4/12, amplia a transação individual simplificada para débitos de R$ 1 milhão a menos de R$ 10 milhões. Antes o teto era R$ 5 mi.",
+   "metric": "Até R$ 10 milhões",
    "when": "04/12/2026",
    "kind": "oficial",
-   "story": "A opção é feita no Portal de Serviços da Receita, em Negócios, Regimes de Tributação, Outros Regimes, Enviar Arquivos de Dados. Formalizar a opção não basta: é preciso enviar também a relação de associados, com a data de admissão de cada um, em arquivo no leiaute da Receita. O regime permite alíquota zero de IBS e CBS nas operações previstas em lei.",
-   "source": { "name": "CGIBS", "url": "https://cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i" }
+   "story": "A proposta é feita só pelo e-CAC ou pelo Portal de Serviços. Depois de formalizada, ela suspende o processo quanto aos débitos incluídos, mas os prazos processuais continuam correndo. A norma também limita o uso de prejuízo fiscal e base negativa da CSLL. O que fazer: liste os clientes com processos nessa faixa e avalie a proposta sem perder prazo de recurso.",
+   "source": { "name": "Ministério da Fazenda", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-opcoes-de-negociacao-e-simplifica-procedimentos-da-transacao-tributaria" }
   },
   {
-   "id": "regulamentos-ibs-cbs-v2",
-   "org": "Governo federal e CGIBS",
-   "what": "Regulamentos do IBS e da CBS ganham nova versão, com regra para substituir nota com erro",
-   "who": "Todas as empresas",
-   "result": "Decreto 13.194/2026 e Resolução CGIBS 23/2026 mudam brinde, nota com pagamento antecipado, prazo de pagamento e correção de notas. Quase tudo vale desde 02/12.",
-   "metric": "Vale desde 02/12",
-   "when": "03/12/2026",
-   "kind": "especialista",
-   "story": "O saldo apurado passa a vencer no último dia útil do mês seguinte, contado pelo calendário da cidade da matriz, com feriados locais. Nota emitida com erro poderá ser substituída depois do fornecimento, conforme ato conjunto ainda a sair. A única regra que espera 2027 é a importação de bem material por indústria habilitada. O que fazer: revise a política de brindes e a emissão de nota em vendas com sinal ou adiantamento.",
-   "source": { "name": "IOB Notícias", "url": "https://noticias.iob.com.br/reforma-regulamentos-ibs-cbs/" }
-  },
-  {
-   "id": "beneficios-fiscais-in-2352",
+   "id": "simples-opcao-2027-376-mil",
    "org": "Receita Federal",
-   "what": "Empresas com benefícios fiscais têm até 31/12 para corrigir inconsistências",
-   "who": "Empresas com regimes especiais e incentivos",
-   "result": "A IN RFB 2.352/2026 padroniza os pedidos de regimes especiais e benefícios fiscais e fecha em 31 de dezembro o período de adaptação.",
-   "metric": "Prazo 31/12",
+   "what": "Receita defere 376 mil pedidos de opção pelo Simples para 2027",
+   "who": "Empresas que pediram o Simples para 2027",
+   "result": "Foram 376.551 pedidos deferidos de 657.355, ou 57,3%. Quem desistir pode cancelar a opção no Portal do Simples até 20 de dezembro.",
+   "metric": "Cancelar até 20/12",
    "when": "dez. 2026",
    "kind": "imprensa",
-   "story": "A norma, publicada em 4 de dezembro, leva os pedidos para o meio digital e permite análise automática conforme o risco. Depois de 31 de dezembro começam os procedimentos formais de acompanhamento dos benefícios. O que fazer: mapear os benefícios usados por cada cliente, conferir as exigências de cada modalidade e regularizar as pendências ainda este mês.",
-   "source": { "name": "Jornal Contábil", "url": "https://jornalcontabil.com.br/noticia/beneficios-fiscais-empresas-tem-ate-dia-31-para-corrigir-irregularidades" }
+   "story": "As opções deferidas valem a partir de 1º de janeiro de 2027. Depois de feito, o cancelamento não pode ser revertido. Empresas que já são do Simples continuam no regime sem novo pedido. O que fazer: confira o resultado de cada cliente em Acompanhamento da Solicitação, no Portal do Simples, e veja o motivo dos pedidos indeferidos.",
+   "source": { "name": "Fenacon", "url": "https://fenacon.org.br/noticias/receita-federal-defere-376-mil-pedidos-de-opcao-pelo-simples-nacional-para-2027/" }
   }
  ],
  "agenda": [
   { "date": "2026-12-14", "what": "EFD-Contribuições de outubro", "who": "PJ" },
   { "date": "2026-12-15", "what": "EFD-Reinf e DeRE", "who": "PJ" },
-  { "date": "2026-12-15", "what": "Opção das cooperativas pelo IBS/CBS", "who": "Cooperativas" },
-  { "date": "2026-12-18", "what": "DCTFWeb Anual, IRRF e INSS", "who": "Empregadores e PJ" },
-  { "date": "2026-12-20", "what": "Dirbi de outubro", "who": "PJ com benefícios" },
-  { "date": "2026-12-21", "what": "PGDAS-D de novembro", "who": "Simples Nacional" }
+  { "date": "2026-12-18", "what": "IRRF e INSS de novembro", "who": "Empregadores e PJ" },
+  { "date": "2026-12-21", "what": "PGDAS-D e DAS de novembro", "who": "Simples Nacional" },
+  { "date": "2026-12-24", "what": "PIS/Pasep e Cofins de novembro", "who": "Lucro Real e Presumido" },
+  { "date": "2026-12-30", "what": "IRPJ e CSLL", "who": "Lucro Real e Presumido" }
  ],
- "agenda_source": { "name": "Grupo Fiscoplan", "url": "https://www.grupofiscoplan.com.br/agenda-tributaria-de-dezembro-de-2026/" }
+ "agenda_source": { "name": "Firjan", "url": "https://www.firjan.com.br/noticias/obrigacoes-tributarias-dezembro-2026.htm" }
 }
