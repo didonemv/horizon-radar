@@ -1,86 +1,62 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "cases": [
   {
-   "id": "postiz-agentes-ia",
-   "who": "Nevo David (Postiz, código aberto)",
-   "what": "Agendador de posts para redes sociais que virou ferramenta de agentes de IA que planejam, escrevem e publicam",
-   "ai": "Agentes de IA",
-   "result": "US$ 532 mil de receita mensal recorrente e 15,6 mil assinaturas; eram US$ 14 mil por mês há um ano e US$ 270 mil em outubro",
-   "metric": "US$ 532 mil/mês",
+   "id": "denon-airplay-25",
+   "who": "Sam Cosman (projeto aberto no GitHub)",
+   "what": "Receiver Denon de 2007 transformado em amplificador AirPlay de várias zonas, ligado à automação da casa",
+   "ai": "Claude",
+   "result": "Gasto de US$ 25 contra mais de US$ 3 mil em três amplificadores Sonos; volume responde em 40 ms e o software tem cerca de 20 mil linhas",
+   "metric": "US$ 25 de gasto",
    "when": "dez. 2026",
-   "verified": "verificado",
-   "story": "Ele lançou o Postiz em 2024 como código aberto e tocou o negócio sozinho por mais de um ano. Neste ano reposicionou o produto para ser usado por agentes de IA, com linha de comando e listagens para agentes. A receita quase dobrou de outubro a dezembro, conferida no pagamento. A lição: quando o cliente passa a ser um agente de IA, uma ferramenta antiga pode ganhar um mercado novo.",
-   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/postiz" }
+   "verified": "fundador",
+   "story": "O Claude achou no manual de serviço um resistor que, com um fio de 2 mm, faz o aparelho se passar pelo modelo mais caro que aceita comandos por cabo. A IA também escolheu as peças e escreveu o serviço de AirPlay, um amplificador simulado para testes e o plano de testes. A solda e as medições na placa ficaram com ele. A lição: a IA lê manuais e esquemas antigos melhor que ninguém, e isso dá vida nova a aparelhos esquecidos.",
+   "source": { "name": "GitHub", "url": "https://github.com/scosman/resistance-is-futile" }
   },
   {
-   "id": "studizy-estudo-ia",
-   "who": "Nils Lopez Martin (Studizy, Bélgica)",
-   "what": "App que transforma PDFs, slides e fotos da matéria em fichas, quizzes, resumos em áudio e duelos de estudo",
-   "ai": "Modelos de IA de texto e voz",
-   "result": "US$ 10,8 mil de receita mensal recorrente, 2.072 assinaturas e US$ 192 mil desde a fundação em junho de 2025",
-   "metric": "US$ 10,8 mil/mês",
+   "id": "getebook-ai-romenia",
+   "who": "Bogdan Dragomir (GETebook.ai, Romênia)",
+   "what": "Gerador que transforma um tema, um público e um tom em ebook pronto, com capa, em PDF, EPUB e Word",
+   "ai": "Modelos de IA de texto e imagem",
+   "result": "US$ 13,4 mil de receita mensal recorrente, 282 assinaturas e US$ 194 mil desde julho de 2025",
+   "metric": "US$ 13,4 mil/mês",
    "when": "dez. 2026",
    "verified": "verificado",
-   "story": "Uma pessoa só criou o app para estudantes. O aluno envia o material do curso e recebe fichas, perguntas e áudio para revisar. A assinatura custa US$ 9,99 por mês ou US$ 34,99 por ano. A lição: preço baixo e um público enorme e recorrente, como estudantes em época de prova, sustentam um negócio de uma pessoa.",
-   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/studizy" }
+   "story": "O produto faz o roteiro, escreve os capítulos e cria a capa, e o cliente só revisa e publica. Os planos começam em US$ 29 por mês. Quem paga são criadores e pequenas empresas que usam ebooks para atrair clientes. A lição: entregar o arquivo final, pronto para vender ou dar de brinde, vale mais do que entregar só o texto.",
+   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/getebook-ai" }
   },
   {
-   "id": "notis-whatsapp-ia",
-   "who": "Flo (notis.ai, Suíça)",
-   "what": "Assistente no WhatsApp que transforma áudios, mensagens e prints em tarefas, notas e lembretes organizados",
-   "ai": "Modelos de IA de texto e voz",
-   "result": "US$ 12,9 mil de receita mensal recorrente, 412 assinaturas e US$ 252 mil desde setembro de 2024",
+   "id": "frontrun-investidores-x",
+   "who": "Jon Gall (Frontrun, Estados Unidos)",
+   "what": "Radar que segue quem os investidores passam a seguir no X para apontar startups antes da rodada sair",
+   "ai": "IA e agentes (servidor MCP)",
+   "result": "US$ 12,9 mil de receita mensal recorrente, 113 assinaturas e US$ 53,7 mil desde fevereiro de 2026",
    "metric": "US$ 12,9 mil/mês",
    "when": "dez. 2026",
    "verified": "verificado",
-   "story": "O produto mora dentro do WhatsApp, onde o cliente já passa o dia. Basta mandar um áudio para virar tarefa ou nota. Há plano grátis e planos pagos de US$ 13 a US$ 99 por mês. A lição: levar a IA para o aplicativo que as pessoas já usam tira a maior barreira, que é instalar algo novo.",
-   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/notis-ai" }
+   "story": "A base cruza mais de 42 mil empresas com o que mais de 2 mil investidores seguem. O cliente recebe alertas diários por e-mail, Telegram ou Slack, e agentes de IA podem consultar tudo direto. Os planos custam US$ 49 e US$ 99 por mês. A lição: um sinal público que ninguém organiza vira produto quando chega pronto e no horário.",
+   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/frontrun" }
   },
   {
-   "id": "vsub-videos-ia",
-   "who": "Ethan Nguyen (Vsub, Vietnã)",
-   "what": "Ferramenta que transforma roteiros em vídeos narrados e ilustrados para canais do YouTube sem rosto",
-   "ai": "IA de voz e de imagem",
-   "result": "US$ 12 mil de receita mensal recorrente, 154 assinaturas e US$ 295 mil desde março de 2024",
-   "metric": "US$ 295 mil no total",
-   "when": "dez. 2026",
-   "verified": "verificado",
-   "story": "O fundador trabalha sozinho no Vietnã. Ele vende para donos de canais que publicam vídeos sem aparecer, com modelos prontos que se repetem. Poucas assinaturas pagam bem porque o cliente ganha dinheiro com os vídeos. A lição: vender a ferramenta para quem lucra com o conteúdo é mais estável do que produzir o conteúdo.",
-   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/vsub" }
-  },
-  {
-   "id": "greg-robo-high-five",
-   "who": "Andris Gauracs (robô Greg)",
-   "what": "Braço robótico impresso em 3D que vê a mão aberta pela câmera e dá um toca aqui",
-   "ai": "Claude Code",
-   "result": "O Claude escreveu o CAD, os dois firmwares e a visão numa sessão longa; peças de US$ 140 a US$ 230 e resposta em 0,25 s",
-   "metric": "US$ 140 em peças",
-   "when": "nov. 2026",
-   "verified": "fundador",
-   "story": "Ele montou o robô à mão, com cinco servos e duas placas ESP32. A IA gerou o modelo em Blender a partir de medidas e todo o software. Os testes físicos e a calibração continuaram com ele, e o projeto inteiro é aberto. A lição: a IA acelera o desenho e o código, mas o hardware ainda precisa ser testado na mão.",
-   "source": { "name": "GitHub", "url": "https://github.com/andrisgauracs/high-five-robot" }
-  },
-  {
-   "id": "rizzbit-seis-dias",
-   "who": "James McFadyen (Rizzbit, Reino Unido)",
-   "what": "App de iPhone que lê o print de uma conversa e sugere três respostas, do tom fofo ao ousado",
-   "ai": "Assistente de código com IA",
-   "result": "Da pasta vazia em 3 de dezembro à App Store em 9 de dezembro; 3 usos grátis por dia e plano de £ 3,99 por mês",
-   "metric": "6 dias até a loja",
+   "id": "autarch-loja-ia-zero",
+   "who": "Experimento Autarch (empresa tocada por IA)",
+   "what": "Uma sessão do Claude comanda agentes que criam produtos digitais, livros e canais para uma pequena loja online",
+   "ai": "Claude, Codex e Gemini",
+   "result": "30 produtos na loja, 2 livros e 2 canais no YouTube, mas só 8 visitas indicadas em 28 dias e nenhuma venda",
+   "metric": "US$ 0 de receita",
    "when": "dez. 2026",
    "verified": "fundador",
-   "story": "A IA escreveu a maior parte do código, os textos da loja e rodou os builds. Ele decidiu nome, visual, preço e regras do plano grátis. Um teste mostrou oito pedidos simultâneos gastando um só uso grátis, e ele corrigiu antes de lançar. A lição: com IA o app sai em dias, mas é preciso testar os limites de cobrança antes do público.",
-   "source": { "name": "DEV Community", "url": "https://dev.to/james_mcfadyen_dcc2b361d1/six-days-from-an-empty-folder-to-the-app-store-553m" }
+   "story": "Os agentes produziram muito desde agosto, com US$ 1 mil de verba e cada gasto aprovado por uma pessoa. O gargalo foi alcance: regras anti-robô, cadastros e links barraram a divulgação. O próprio relato conclui que devia ter testado a distribuição antes de montar o estoque. A lição: a IA fabrica produto barato, mas achar comprador continua sendo o trabalho difícil.",
+   "source": { "name": "DEV Community", "url": "https://dev.to/autarch-experiment/an-ai-has-run-a-small-business-since-august-revenue-is-0-5394" }
   }
  ],
  "idea": {
-  "title": "Estudo de concurso a partir do PDF do edital",
-  "from": "studizy-estudo-ia",
-  "pitch": "App que transforma o edital e as apostilas de um concurso em questões no estilo da banca, resumos em áudio e um plano de estudo até a prova. Assinatura mensal barata.",
+  "title": "Guias para pôr receivers antigos no streaming",
+  "from": "denon-airplay-25",
+  "pitch": "Guias em vídeo e PDF, um por modelo popular de receiver, que ensinam a ligar o aparelho ao celular por AirPlay ou Spotify Connect com um computador barato. Vendido por modelo, uma vez só.",
   "effort": "médio",
-  "cost": "R$ 300 a R$ 1.500 no início",
-  "first_step": "Escolha um concurso com edital aberto, gere 200 questões e resumos com IA e venda o pacote em PDF num grupo de concurseiros.",
-  "why_now": "O Studizy provou o modelo com universitários; no Brasil há milhões de concurseiros que pagam por material."
+  "cost": "R$ 300 a R$ 1.000 no início",
+  "first_step": "Compre um receiver usado de modelo comum, faça a conversão com ajuda da IA, filme cada passo e venda o guia numa plataforma de produto digital.",
+  "why_now": "Receivers bons sobram baratos em sites de usados, e amplificadores de streaming novos custam milhares de reais."
  }
 }
