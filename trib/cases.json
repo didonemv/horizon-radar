@@ -1,62 +1,61 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "cases": [
   {
-   "id": "cbs-10-5-senado-2027",
-   "org": "Senado Federal",
-   "what": "Senado fixa em 10,5% a alíquota de referência da CBS para 2027",
-   "who": "Empresas fora do Simples Nacional",
-   "result": "O Plenário aprovou o PRS 76/2026 em 9/12, abaixo dos 11,3% do TCU. Com o desconto de 0,1 ponto pelo IBS, a CBS padrão de 2027 fica em 10,4%.",
-   "metric": "CBS 10,5% em 2027",
+   "id": "stj-tema-1362-habilitacao",
+   "org": "STJ",
+   "what": "STJ: IRPJ e CSLL sobre crédito judicial incidem quando a Receita defere a habilitação",
+   "who": "Empresas com créditos de ações tributárias",
+   "result": "No Tema 1.362, a 1ª Seção fixou em 9/12, por unanimidade, que o marco é o deferimento da habilitação. Não é o trânsito em julgado nem a homologação da compensação.",
+   "metric": "Tema 1.362",
    "when": "09/12/2026",
-   "kind": "oficial",
-   "story": "O texto segue para promulgação pelo Congresso. A alíquota vale só para 2027. A de 2028 será recalculada com a arrecadação do primeiro ano. Segundo o parecer, a carga média efetiva sobre a cesta de consumo fica em 7,1%. O que fazer: atualize as simulações de preço e os contratos de 2027 com a nova alíquota e confira o texto promulgado.",
-   "source": { "name": "Agência Senado", "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027" }
-  },
-  {
-   "id": "simples-fim-regime-caixa",
-   "org": "CGSN",
-   "what": "Simples: quem usa regime de caixa deve tributar em dezembro o que ainda não recebeu",
-   "who": "Optantes do Simples no regime de caixa",
-   "result": "A Resolução CGSN 196/2026 manda somar no PGDAS-D de dezembro as vendas e serviços feitos até 31/12 e ainda não recebidos. Em 2027 vale só a competência.",
-   "metric": "DAS 20/01/2027",
-   "when": "08/12/2026",
-   "kind": "especialista",
-   "story": "A mudança vem da LC 214/2025, que alterou a LC 123/2006 para a chegada do IBS e da CBS. Entram até as parcelas ainda não vencidas, e o recebimento em 2027 não é tributado de novo. O que fazer: levante agora as contas a receber de cada cliente no regime de caixa e prepare o caixa para o DAS de dezembro, que vence em 20/01/2027.",
-   "source": { "name": "Conjur", "url": "https://conjur.com.br/2026-dez-08/fim-do-regime-de-caixa-e-apuracao-de-dezembro-no-simples-nacional" }
-  },
-  {
-   "id": "transacao-portaria-767",
-   "org": "Receita Federal",
-   "what": "Transação simplificada no contencioso passa a aceitar débitos de até R$ 10 milhões",
-   "who": "Empresas com débitos em discussão na Receita",
-   "result": "A Portaria RFB 767/2026, publicada em 4/12, amplia a transação individual simplificada para débitos de R$ 1 milhão a menos de R$ 10 milhões. Antes o teto era R$ 5 mi.",
-   "metric": "Até R$ 10 milhões",
-   "when": "04/12/2026",
-   "kind": "oficial",
-   "story": "A proposta é feita só pelo e-CAC ou pelo Portal de Serviços. Depois de formalizada, ela suspende o processo quanto aos débitos incluídos, mas os prazos processuais continuam correndo. A norma também limita o uso de prejuízo fiscal e base negativa da CSLL. O que fazer: liste os clientes com processos nessa faixa e avalie a proposta sem perder prazo de recurso.",
-   "source": { "name": "Ministério da Fazenda", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-opcoes-de-negociacao-e-simplifica-procedimentos-da-transacao-tributaria" }
-  },
-  {
-   "id": "simples-opcao-2027-376-mil",
-   "org": "Receita Federal",
-   "what": "Receita defere 376 mil pedidos de opção pelo Simples para 2027",
-   "who": "Empresas que pediram o Simples para 2027",
-   "result": "Foram 376.551 pedidos deferidos de 657.355, ou 57,3%. Quem desistir pode cancelar a opção no Portal do Simples até 20 de dezembro.",
-   "metric": "Cancelar até 20/12",
-   "when": "dez. 2026",
    "kind": "imprensa",
-   "story": "As opções deferidas valem a partir de 1º de janeiro de 2027. Depois de feito, o cancelamento não pode ser revertido. Empresas que já são do Simples continuam no regime sem novo pedido. O que fazer: confira o resultado de cada cliente em Acompanhamento da Solicitação, no Portal do Simples, e veja o motivo dos pedidos indeferidos.",
-   "source": { "name": "Fenacon", "url": "https://fenacon.org.br/noticias/receita-federal-defere-376-mil-pedidos-de-opcao-pelo-simples-nacional-para-2027/" }
+   "story": "O caso trata de créditos ilíquidos reconhecidos em ação judicial e usados em compensação. Para o relator, uma glosa posterior não desfaz a disponibilidade já adquirida. A tese é repetitiva e vincula as instâncias inferiores, mas o acórdão ainda não foi publicado. O que fazer: liste os clientes com créditos habilitados, confira em que período cada habilitação foi deferida e revise se o IRPJ e a CSLL foram oferecidos nesse período.",
+   "source": { "name": "Migalhas", "url": "https://www.migalhas.com.br/quentes/470209/irpj-e-csll-incidem-apos-habilitacao-de-credito-tributario-decide-stj" }
+  },
+  {
+   "id": "altas-rendas-consulta-13-12",
+   "org": "Receita Federal",
+   "what": "Consulta pública sobre altas rendas e dividendos vai até domingo, 13 de dezembro",
+   "who": "Contadores, empresas e sócios que recebem lucros",
+   "result": "A Receita prorrogou de 9/12 para 13/12 o prazo para sugestões à minuta de IN que regulamenta a Lei 15.270/2025: IRPF mínimo e tributação de lucros e dividendos.",
+   "metric": "Sugestões até 13/12",
+   "when": "dez. 2026",
+   "kind": "oficial",
+   "story": "A minuta e os anexos estão no portal Brasil Participativo, onde as sugestões são enviadas. A consulta não muda as regras em vigor. Depois do prazo, a Receita avalia as contribuições e publica a norma final. O que fazer: leia a minuta, anote os pontos que afetam a distribuição de lucros dos clientes e envie suas sugestões até domingo.",
+   "source": { "name": "Receita Federal", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos" }
+  },
+  {
+   "id": "stj-cirurgia-odonto-hospitalar",
+   "org": "STJ",
+   "what": "STJ reconhece cirurgia odontológica como serviço hospitalar para IRPJ e CSLL",
+   "who": "Clínicas odontológicas no Lucro Presumido",
+   "result": "A 1ª Seção decidiu em 9/12, por unanimidade, que a receita de cirurgias odontológicas pode usar presunção de 8% no IRPJ e 12% na CSLL. Consultas seguem em 32%.",
+   "metric": "Presunção 8% e 12%",
+   "when": "09/12/2026",
+   "kind": "imprensa",
+   "story": "O relator aplicou o critério do Tema 217: vale a natureza da atividade, não a estrutura do local. A clínica precisa ser sociedade empresária e cumprir as normas da Anvisa. O acréscimo da LC 224/2025 sobre os percentuais continua valendo na parcela que passa do limite. O que fazer: separe nas notas e na contabilidade as receitas de cirurgia das de consultas e tratamentos simples, e confira os requisitos de cada cliente.",
+   "source": { "name": "Migalhas", "url": "https://www.migalhas.com.br/quentes/470205/stj-reconhece-natureza-hospitalar-de-cirurgias-odontologicas-e-reduz-tributacao" }
+  },
+  {
+   "id": "dirbi-in-2353-38-beneficios",
+   "org": "Receita Federal",
+   "what": "Dirbi terá 38 novos benefícios a declarar a partir de janeiro de 2027",
+   "who": "PJ que usam incentivos e benefícios fiscais",
+   "result": "A IN RFB 2.353/2026, publicada em 7/12, troca o anexo da Dirbi e inclui os itens 174 a 211. A primeira entrega com os novos itens vence em 20/03/2027.",
+   "metric": "1ª entrega 20/03/2027",
+   "when": "07/12/2026",
+   "kind": "especialista",
+   "story": "Cada item agora traz o período inicial e final de preenchimento. Os benefícios de PIS/Cofins passam a ter 12/2026 como último período, por causa da chegada da CBS. A isenção de IRPJ e CSLL das entidades sem fins lucrativos também entrou na lista. O que fazer: cruze os benefícios de cada cliente com o novo anexo e prepare a coleta dos valores desde janeiro de 2027.",
+   "source": { "name": "MRS Advogados", "url": "https://mrsadvogados.com/dirbi-in-rfb-no-2-353-2026-inclui-38-novos-beneficios-a-declarar-a-partir-de-2027" }
   }
  ],
  "agenda": [
   { "date": "2026-12-14", "what": "EFD-Contribuições de outubro", "who": "PJ" },
-  { "date": "2026-12-15", "what": "EFD-Reinf e DeRE", "who": "PJ" },
-  { "date": "2026-12-18", "what": "IRRF e INSS de novembro", "who": "Empregadores e PJ" },
-  { "date": "2026-12-21", "what": "PGDAS-D e DAS de novembro", "who": "Simples Nacional" },
-  { "date": "2026-12-24", "what": "PIS/Pasep e Cofins de novembro", "who": "Lucro Real e Presumido" },
-  { "date": "2026-12-30", "what": "IRPJ e CSLL", "who": "Lucro Real e Presumido" }
+  { "date": "2026-12-15", "what": "EFD-Reinf de novembro", "who": "PJ" },
+  { "date": "2026-12-21", "what": "PGDAS-D de novembro", "who": "Simples Nacional" },
+  { "date": "2026-12-30", "what": "DCTFWeb de novembro", "who": "Empregadores e PJ" },
+  { "date": "2026-12-31", "what": "DOI de novembro", "who": "Cartórios" }
  ],
  "agenda_source": { "name": "Firjan", "url": "https://www.firjan.com.br/noticias/obrigacoes-tributarias-dezembro-2026.htm" }
 }
