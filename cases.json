@@ -1,62 +1,62 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "cases": [
   {
-   "id": "denon-airplay-25",
-   "who": "Sam Cosman (projeto aberto no GitHub)",
-   "what": "Receiver Denon de 2007 transformado em amplificador AirPlay de várias zonas, ligado à automação da casa",
+   "id": "claude-planeta-anao",
+   "who": "Nolan Koblischke (doutorando, Univ. de Toronto)",
+   "what": "Busca automática por objetos além de Netuno em imagens públicas e antigas do telescópio TESS",
    "ai": "Claude",
-   "result": "Gasto de US$ 25 contra mais de US$ 3 mil em três amplificadores Sonos; volume responde em 40 ms e o software tem cerca de 20 mil linhas",
-   "metric": "US$ 25 de gasto",
+   "result": "Em menos de cinco horas, o Claude achou um provável planeta anão de 700 a 900 km, perto de um terço do diâmetro de Plutão",
+   "metric": "menos de 5 horas",
    "when": "dez. 2026",
-   "verified": "fundador",
-   "story": "O Claude achou no manual de serviço um resistor que, com um fio de 2 mm, faz o aparelho se passar pelo modelo mais caro que aceita comandos por cabo. A IA também escolheu as peças e escreveu o serviço de AirPlay, um amplificador simulado para testes e o plano de testes. A solda e as medições na placa ficaram com ele. A lição: a IA lê manuais e esquemas antigos melhor que ninguém, e isso dá vida nova a aparelhos esquecidos.",
-   "source": { "name": "GitHub", "url": "https://github.com/scosman/resistance-is-futile" }
+   "verified": "imprensa",
+   "story": "O estudante, que pesquisa galáxias e não o Sistema Solar, pediu ao Claude que caçasse o Planeta 9. A IA escreveu o próprio programa, testou até 25 mil trajetórias por pedaço do céu e achou o objeto em imagens de 2019. Uma equipe do MIT achou o mesmo corpo em paralelo e chamou de TESS TNO-2, e ele virou coautor do artigo. A lição: dados públicos esquecidos guardam descobertas para quem sabe pedir.",
+   "source": { "name": "Anthropic", "url": "https://www.anthropic.com/news/new-dwarf-planet-hidden-in-public-data" }
   },
   {
-   "id": "getebook-ai-romenia",
-   "who": "Bogdan Dragomir (GETebook.ai, Romênia)",
-   "what": "Gerador que transforma um tema, um público e um tom em ebook pronto, com capa, em PDF, EPUB e Word",
-   "ai": "Modelos de IA de texto e imagem",
-   "result": "US$ 13,4 mil de receita mensal recorrente, 282 assinaturas e US$ 194 mil desde julho de 2025",
-   "metric": "US$ 13,4 mil/mês",
+   "id": "creativeclaw-estudio-ia",
+   "who": "Itay Dressler (CreativeClaw, Israel)",
+   "what": "Estúdio criativo que roda dentro do Claude e do ChatGPT e gera imagem, vídeo, áudio e 3D por uma conexão só",
+   "ai": "Claude, ChatGPT e vários modelos",
+   "result": "US$ 207 mil nos últimos 30 dias, US$ 473 mil desde abril de 2026 e 246 assinaturas ativas",
+   "metric": "US$ 207 mil em 30 dias",
    "when": "dez. 2026",
    "verified": "verificado",
-   "story": "O produto faz o roteiro, escreve os capítulos e cria a capa, e o cliente só revisa e publica. Os planos começam em US$ 29 por mês. Quem paga são criadores e pequenas empresas que usam ebooks para atrair clientes. A lição: entregar o arquivo final, pronto para vender ou dar de brinde, vale mais do que entregar só o texto.",
-   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/getebook-ai" }
+   "story": "Em vez de criar mais um site de geração de imagens, ele levou as ferramentas para onde as pessoas já estão: a conversa com o assistente. O cliente compra créditos que não vencem, US$ 10 por mil, e usa vários modelos de imagem e vídeo pelo mesmo lugar. A lição: quem conecta ferramentas aos assistentes de IA vende para quem já está trabalhando dentro deles.",
+   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/creativeclaw" }
   },
   {
-   "id": "frontrun-investidores-x",
-   "who": "Jon Gall (Frontrun, Estados Unidos)",
-   "what": "Radar que segue quem os investidores passam a seguir no X para apontar startups antes da rodada sair",
-   "ai": "IA e agentes (servidor MCP)",
-   "result": "US$ 12,9 mil de receita mensal recorrente, 113 assinaturas e US$ 53,7 mil desde fevereiro de 2026",
-   "metric": "US$ 12,9 mil/mês",
+   "id": "heyron-agente-solo",
+   "who": "Robby Houston (Heyron, Estados Unidos)",
+   "what": "Agente de IA hospedado que trabalha 24 horas para quem tem empresa de uma pessoa só, com curso e comunidade",
+   "ai": "Agentes de IA (OpenClaw)",
+   "result": "US$ 14,9 mil de receita mensal recorrente, 514 assinaturas e US$ 328 mil desde fevereiro de 2026",
+   "metric": "US$ 14,9 mil/mês",
    "when": "dez. 2026",
    "verified": "verificado",
-   "story": "A base cruza mais de 42 mil empresas com o que mais de 2 mil investidores seguem. O cliente recebe alertas diários por e-mail, Telegram ou Slack, e agentes de IA podem consultar tudo direto. Os planos custam US$ 49 e US$ 99 por mês. A lição: um sinal público que ninguém organiza vira produto quando chega pronto e no horário.",
-   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/frontrun" }
+   "story": "O cliente paga US$ 49 por mês e recebe um agente pronto, num computador na nuvem, ligado a mais de mil aplicativos. Junto vem uma comunidade para lançar produtos que dão dinheiro. O negócio é tocado por uma pessoa, sem investidor. A lição: muita gente quer usar agentes, mas não quer configurar nada, e paga para receber tudo montado.",
+   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/heyron" }
   },
   {
-   "id": "autarch-loja-ia-zero",
-   "who": "Experimento Autarch (empresa tocada por IA)",
-   "what": "Uma sessão do Claude comanda agentes que criam produtos digitais, livros e canais para uma pequena loja online",
-   "ai": "Claude, Codex e Gemini",
-   "result": "30 produtos na loja, 2 livros e 2 canais no YouTube, mas só 8 visitas indicadas em 28 dias e nenhuma venda",
-   "metric": "US$ 0 de receita",
+   "id": "callcloud-discador-ia",
+   "who": "Richard Tattory (CallCloud, Estados Unidos)",
+   "what": "Discador no navegador que liga para até 5 clientes de uma vez, com resumo e nota de cada ligação feitos por IA",
+   "ai": "IA nas notas e na avaliação",
+   "result": "US$ 40,4 mil de receita mensal recorrente, 234 assinaturas e US$ 300 mil de receita total",
+   "metric": "US$ 40,4 mil/mês",
    "when": "dez. 2026",
-   "verified": "fundador",
-   "story": "Os agentes produziram muito desde agosto, com US$ 1 mil de verba e cada gasto aprovado por uma pessoa. O gargalo foi alcance: regras anti-robô, cadastros e links barraram a divulgação. O próprio relato conclui que devia ter testado a distribuição antes de montar o estoque. A lição: a IA fabrica produto barato, mas achar comprador continua sendo o trabalho difícil.",
-   "source": { "name": "DEV Community", "url": "https://dev.to/autarch-experiment/an-ai-has-run-a-small-business-since-august-revenue-is-0-5394" }
+   "verified": "verificado",
+   "story": "O produto ataca a parte mais chata da venda por telefone: discar, esperar e anotar. A IA escreve o resumo e dá uma nota para cada conversa real, e tudo vai para o sistema de clientes. Também há uma conexão para agentes de IA fazerem as ligações. Os planos vão de US$ 60 a US$ 125 por vendedor por mês. A lição: IA que tira trabalho repetitivo de um time de vendas se paga rápido.",
+   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/callcloud" }
   }
  ],
  "idea": {
-  "title": "Guias para pôr receivers antigos no streaming",
-  "from": "denon-airplay-25",
-  "pitch": "Guias em vídeo e PDF, um por modelo popular de receiver, que ensinam a ligar o aparelho ao celular por AirPlay ou Spotify Connect com um computador barato. Vendido por modelo, uma vez só.",
+  "title": "Pacotes de dados públicos prontos para a IA",
+  "from": "claude-planeta-anao",
+  "pitch": "Pegar bases públicas brasileiras difíceis de usar, como diários oficiais ou licitações, limpar com ajuda da IA e vender o pacote organizado, com guia de perguntas, por assinatura mensal.",
   "effort": "médio",
-  "cost": "R$ 300 a R$ 1.000 no início",
-  "first_step": "Compre um receiver usado de modelo comum, faça a conversão com ajuda da IA, filme cada passo e venda o guia numa plataforma de produto digital.",
-  "why_now": "Receivers bons sobram baratos em sites de usados, e amplificadores de streaming novos custam milhares de reais."
+  "cost": "R$ 200 a R$ 800 no início",
+  "first_step": "Escolha uma base pública de um nicho, peça à IA um programa que baixe e organize os dados e ofereça uma amostra grátis num grupo do setor.",
+  "why_now": "Os assistentes já analisam tabelas grandes, mas quase ninguém prepara os dados públicos para eles."
  }
 }
