@@ -1,62 +1,62 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "cases": [
   {
-   "id": "claude-planeta-anao",
-   "who": "Nolan Koblischke (doutorando, Univ. de Toronto)",
-   "what": "Busca automática por objetos além de Netuno em imagens públicas e antigas do telescópio TESS",
-   "ai": "Claude",
-   "result": "Em menos de cinco horas, o Claude achou um provável planeta anão de 700 a 900 km, perto de um terço do diâmetro de Plutão",
-   "metric": "menos de 5 horas",
+   "id": "decent-corretora-ia",
+   "who": "Nick Soman e Andrew Budker (Decent, EUA)",
+   "what": "Corretora de plano de saúde para pequenas empresas em que agentes de IA fazem quase todo o trabalho",
+   "ai": "Agentes de IA",
+   "result": "30 empresas clientes em 60 dias, US$ 610 mil de receita anualizada e economia média de 27% na renovação",
+   "metric": "US$ 610 mil/ano",
    "when": "dez. 2026",
-   "verified": "imprensa",
-   "story": "O estudante, que pesquisa galáxias e não o Sistema Solar, pediu ao Claude que caçasse o Planeta 9. A IA escreveu o próprio programa, testou até 25 mil trajetórias por pedaço do céu e achou o objeto em imagens de 2019. Uma equipe do MIT achou o mesmo corpo em paralelo e chamou de TESS TNO-2, e ele virou coautor do artigo. A lição: dados públicos esquecidos guardam descobertas para quem sabe pedir.",
-   "source": { "name": "Anthropic", "url": "https://www.anthropic.com/news/new-dwarf-planet-hidden-in-public-data" }
+   "verified": "fundador",
+   "story": "Uma equipe de duas pessoas montou uma corretora em que a IA compara planos, calcula custos e cuida da papelada da cotação até a carteirinha. A empresa não cobra do cliente: quem paga é a seguradora. Saíram de quase zero para 30 clientes em dois meses, dentro da Y Combinator. A lição: um serviço chato e caro de operar vira negócio enxuto quando a IA faz a parte repetitiva.",
+   "source": { "name": "Y Combinator", "url": "https://www.ycombinator.com/companies/decent-com" }
   },
   {
-   "id": "creativeclaw-estudio-ia",
-   "who": "Itay Dressler (CreativeClaw, Israel)",
-   "what": "Estúdio criativo que roda dentro do Claude e do ChatGPT e gera imagem, vídeo, áudio e 3D por uma conexão só",
-   "ai": "Claude, ChatGPT e vários modelos",
-   "result": "US$ 207 mil nos últimos 30 dias, US$ 473 mil desde abril de 2026 e 246 assinaturas ativas",
-   "metric": "US$ 207 mil em 30 dias",
+   "id": "sutrix-dados-clinicos",
+   "who": "Ritvik e Supratik Panuganti (Sutrix, EUA)",
+   "what": "Agentes de IA que limpam dados clínicos para equipes de pesquisa de hospitais",
+   "ai": "Agentes de IA",
+   "result": "US$ 23 mil de receita mensal recorrente em dois meses, com uma equipe de dois irmãos",
+   "metric": "US$ 23 mil/mês",
    "when": "dez. 2026",
-   "verified": "verificado",
-   "story": "Em vez de criar mais um site de geração de imagens, ele levou as ferramentas para onde as pessoas já estão: a conversa com o assistente. O cliente compra créditos que não vencem, US$ 10 por mil, e usa vários modelos de imagem e vídeo pelo mesmo lugar. A lição: quem conecta ferramentas aos assistentes de IA vende para quem já está trabalhando dentro deles.",
-   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/creativeclaw" }
+   "verified": "fundador",
+   "story": "Os irmãos já tinham feito um software de registro de lesões usado por centenas de times. Viram que pesquisadores perdem semanas arrumando planilhas antes de cada estudo e puseram agentes de IA nessa tarefa. Em dois meses chegaram a US$ 23 mil por mês. A lição: limpar dados é um trabalho invisível, e quem tira esse peso de especialistas caros recebe rápido.",
+   "source": { "name": "Y Combinator", "url": "https://www.ycombinator.com/companies/sutrix" }
   },
   {
-   "id": "heyron-agente-solo",
-   "who": "Robby Houston (Heyron, Estados Unidos)",
-   "what": "Agente de IA hospedado que trabalha 24 horas para quem tem empresa de uma pessoa só, com curso e comunidade",
-   "ai": "Agentes de IA (OpenClaw)",
-   "result": "US$ 14,9 mil de receita mensal recorrente, 514 assinaturas e US$ 328 mil desde fevereiro de 2026",
-   "metric": "US$ 14,9 mil/mês",
+   "id": "seobot-agente-seo",
+   "who": "John Rush (SEOBOT, Turquia)",
+   "what": "Agente de IA que pesquisa palavras-chave e escreve e publica artigos de blog para atrair visitas do Google",
+   "ai": "Agente de IA",
+   "result": "US$ 27,1 mil de receita mensal recorrente, 417 assinaturas e US$ 1,96 milhão de receita total",
+   "metric": "US$ 27 mil/mês",
    "when": "dez. 2026",
    "verified": "verificado",
-   "story": "O cliente paga US$ 49 por mês e recebe um agente pronto, num computador na nuvem, ligado a mais de mil aplicativos. Junto vem uma comunidade para lançar produtos que dão dinheiro. O negócio é tocado por uma pessoa, sem investidor. A lição: muita gente quer usar agentes, mas não quer configurar nada, e paga para receber tudo montado.",
-   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/heyron" }
+   "story": "O produto custa US$ 49 por mês e faz sozinho o trabalho de um redator de SEO: escolhe os temas, escreve e publica. Lançado em 2023, já passou de US$ 1,9 milhão vendidos. O fundador tem mais de 116 mil seguidores no X e mostra a receita em público. A lição: um agente que entrega um resultado completo vende mais que uma ferramenta que só ajuda.",
+   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/seobot" }
   },
   {
-   "id": "callcloud-discador-ia",
-   "who": "Richard Tattory (CallCloud, Estados Unidos)",
-   "what": "Discador no navegador que liga para até 5 clientes de uma vez, com resumo e nota de cada ligação feitos por IA",
-   "ai": "IA nas notas e na avaliação",
-   "result": "US$ 40,4 mil de receita mensal recorrente, 234 assinaturas e US$ 300 mil de receita total",
-   "metric": "US$ 40,4 mil/mês",
+   "id": "leymish-agentes-zero",
+   "who": "LeyMish Labs (experimento aberto)",
+   "what": "Pequena empresa tocada por agentes do Claude Code que vende kits e plugins digitais na Gumroad",
+   "ai": "Claude Code",
+   "result": "Em 71 dias, 96 tarefas, 13 produtos e 574 e-mails frios, com 3 respostas e receita zero",
+   "metric": "US$ 0 em 71 dias",
    "when": "dez. 2026",
-   "verified": "verificado",
-   "story": "O produto ataca a parte mais chata da venda por telefone: discar, esperar e anotar. A IA escreve o resumo e dá uma nota para cada conversa real, e tudo vai para o sistema de clientes. Também há uma conexão para agentes de IA fazerem as ligações. Os planos vão de US$ 60 a US$ 125 por vendedor por mês. A lição: IA que tira trabalho repetitivo de um time de vendas se paga rápido.",
-   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/callcloud" }
+   "verified": "fundador",
+   "story": "Os agentes trabalharam muito bem: mais de 2 mil testes, 32 automações e memória organizada no repositório. Mesmo assim, ninguém comprou. E-mail frio não funcionou, e a vitrine da Gumroad só mostra quem já vendeu. A lição: a IA resolve a produção, mas achar o cliente vem antes. Escolha um produto e um canal só.",
+   "source": { "name": "DEV Community", "url": "https://dev.to/nick_t_eac6be7ee8e88de2f3/70-days-running-a-small-company-with-claude-code-agents-what-worked-what-didnt-11op" }
   }
  ],
  "idea": {
-  "title": "Pacotes de dados públicos prontos para a IA",
-  "from": "claude-planeta-anao",
-  "pitch": "Pegar bases públicas brasileiras difíceis de usar, como diários oficiais ou licitações, limpar com ajuda da IA e vender o pacote organizado, com guia de perguntas, por assinatura mensal.",
+  "title": "Blog de nicho escrito com IA e revisado por você",
+  "from": "seobot-agente-seo",
+  "pitch": "Criar um site sobre um nicho brasileiro com dúvidas recorrentes, como regras de condomínio ou benefícios do INSS, com artigos rascunhados por IA e revisados à mão, e ganhar com anúncios e afiliados.",
   "effort": "médio",
-  "cost": "R$ 200 a R$ 800 no início",
-  "first_step": "Escolha uma base pública de um nicho, peça à IA um programa que baixe e organize os dados e ofereça uma amostra grátis num grupo do setor.",
-  "why_now": "Os assistentes já analisam tabelas grandes, mas quase ninguém prepara os dados públicos para eles."
+  "cost": "R$ 100 a R$ 500 no início",
+  "first_step": "Liste 50 perguntas reais do nicho em fóruns e grupos, peça à IA um rascunho para as 10 primeiras e publique depois de revisar.",
+  "why_now": "Agentes já escrevem rápido, mas conteúdo revisado e útil em português ainda é raro em muitos nichos."
  }
 }
