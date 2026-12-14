@@ -1,62 +1,62 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "cases": [
   {
-   "id": "decent-corretora-ia",
-   "who": "Nick Soman e Andrew Budker (Decent, EUA)",
-   "what": "Corretora de plano de saúde para pequenas empresas em que agentes de IA fazem quase todo o trabalho",
-   "ai": "Agentes de IA",
-   "result": "30 empresas clientes em 60 dias, US$ 610 mil de receita anualizada e economia média de 27% na renovação",
-   "metric": "US$ 610 mil/ano",
-   "when": "dez. 2026",
-   "verified": "fundador",
-   "story": "Uma equipe de duas pessoas montou uma corretora em que a IA compara planos, calcula custos e cuida da papelada da cotação até a carteirinha. A empresa não cobra do cliente: quem paga é a seguradora. Saíram de quase zero para 30 clientes em dois meses, dentro da Y Combinator. A lição: um serviço chato e caro de operar vira negócio enxuto quando a IA faz a parte repetitiva.",
-   "source": { "name": "Y Combinator", "url": "https://www.ycombinator.com/companies/decent-com" }
-  },
-  {
-   "id": "sutrix-dados-clinicos",
-   "who": "Ritvik e Supratik Panuganti (Sutrix, EUA)",
-   "what": "Agentes de IA que limpam dados clínicos para equipes de pesquisa de hospitais",
-   "ai": "Agentes de IA",
-   "result": "US$ 23 mil de receita mensal recorrente em dois meses, com uma equipe de dois irmãos",
-   "metric": "US$ 23 mil/mês",
-   "when": "dez. 2026",
-   "verified": "fundador",
-   "story": "Os irmãos já tinham feito um software de registro de lesões usado por centenas de times. Viram que pesquisadores perdem semanas arrumando planilhas antes de cada estudo e puseram agentes de IA nessa tarefa. Em dois meses chegaram a US$ 23 mil por mês. A lição: limpar dados é um trabalho invisível, e quem tira esse peso de especialistas caros recebe rápido.",
-   "source": { "name": "Y Combinator", "url": "https://www.ycombinator.com/companies/sutrix" }
-  },
-  {
-   "id": "seobot-agente-seo",
-   "who": "John Rush (SEOBOT, Turquia)",
-   "what": "Agente de IA que pesquisa palavras-chave e escreve e publica artigos de blog para atrair visitas do Google",
-   "ai": "Agente de IA",
-   "result": "US$ 27,1 mil de receita mensal recorrente, 417 assinaturas e US$ 1,96 milhão de receita total",
-   "metric": "US$ 27 mil/mês",
+   "id": "extrato-para-planilha",
+   "who": "Karan Lambdon (BankStatementConverters.ai, Índia)",
+   "what": "Ferramenta de IA que transforma extratos bancários em PDF ou foto em Excel, CSV e arquivos de contabilidade",
+   "ai": "IA de leitura de documentos",
+   "result": "US$ 1,1 mil por mês com 73 assinaturas, US$ 12,3 mil no total, margem de 70% e o negócio à venda por US$ 40 mil",
+   "metric": "US$ 1,1 mil/mês",
    "when": "dez. 2026",
    "verified": "verificado",
-   "story": "O produto custa US$ 49 por mês e faz sozinho o trabalho de um redator de SEO: escolhe os temas, escreve e publica. Lançado em 2023, já passou de US$ 1,9 milhão vendidos. O fundador tem mais de 116 mil seguidores no X e mostra a receita em público. A lição: um agente que entrega um resultado completo vende mais que uma ferramenta que só ajuda.",
-   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/seobot" }
+   "story": "Um fundador sozinho resolveu uma dor velha de contadores: digitar extratos à mão. A ferramenta lê o PDF e entrega o arquivo pronto para o sistema contábil, com algumas páginas grátis por dia. O tráfego vem só do Google. A lição: um problema estreito e chato, com cliente que paga por hora poupada, sustenta um negócio de uma pessoa.",
+   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/bankstatementconvertersai" }
   },
   {
-   "id": "leymish-agentes-zero",
-   "who": "LeyMish Labs (experimento aberto)",
-   "what": "Pequena empresa tocada por agentes do Claude Code que vende kits e plugins digitais na Gumroad",
-   "ai": "Claude Code",
-   "result": "Em 71 dias, 96 tarefas, 13 produtos e 574 e-mails frios, com 3 respostas e receita zero",
-   "metric": "US$ 0 em 71 dias",
+   "id": "synkrow-sites-locais",
+   "who": "Vlad Golub (Synkrow, Itália)",
+   "what": "Construtor de sites com IA para padarias, salões e lojas: uma frase sobre o negócio vira um site pronto",
+   "ai": "IA generativa",
+   "result": "US$ 215 mil de receita total desde fevereiro de 2025, com equipe de 2 a 5 pessoas e sem investidor",
+   "metric": "US$ 215 mil no total",
+   "when": "dez. 2026",
+   "verified": "verificado",
+   "story": "O cliente descreve o negócio em uma frase e a IA escreve os textos, escolhe as fotos e monta um site que funciona no celular. O plano custa a partir de 9,99 euros por mês. O foco é o pequeno comércio, que não quer aprender ferramenta nenhuma. A lição: vender o resultado pronto para um público que odeia tecnologia vale mais que oferecer mais opções.",
+   "source": { "name": "TrustMRR", "url": "https://trustmrr.com/startup/synkrow" }
+  },
+  {
+   "id": "skiva-console-retro",
+   "who": "Simon Edwardsson (projeto Skiva)",
+   "what": "Console retrô caseiro para os filhos, com jogos em mini discos de vinil impressos em 3D e lidos por NFC",
+   "ai": "Gemini e GPT",
+   "result": "Console funcionando em um fim de semana, com peças de cerca de 208 libras e limite de tempo por criança",
+   "metric": "£ 208 em 3 dias",
    "when": "dez. 2026",
    "verified": "fundador",
-   "story": "Os agentes trabalharam muito bem: mais de 2 mil testes, 32 automações e memória organizada no repositório. Mesmo assim, ninguém comprou. E-mail frio não funcionou, e a vitrine da Gumroad só mostra quem já vendeu. A lição: a IA resolve a produção, mas achar o cliente vem antes. Escolha um produto e um canal só.",
-   "source": { "name": "DEV Community", "url": "https://dev.to/nick_t_eac6be7ee8e88de2f3/70-days-running-a-small-company-with-claude-code-agents-what-worked-what-didnt-11op" }
+   "story": "O pai montou um console com Raspberry Pi em que cada jogo é um disquinho com etiqueta NFC e cada filho tem sua ficha, com saves e tempo diário. Um modelo de IA revisou o desenho 3D antes da impressão e achou encaixes errados. Outro gerou uma vista explodida interativa da peça. A lição: com impressora 3D e IA, fazer objetos físicos ficou quase tão fácil quanto fazer software.",
+   "source": { "name": "Blog do autor", "url": "https://simedw.com/2026/12/10/skiva-retro-console/" }
+  },
+  {
+   "id": "app-builders-fecham",
+   "who": "Anything e Rocket.new (criadores de apps com IA)",
+   "what": "Duas plataformas de criar apps por conversa fecham em duas semanas, depois de levantar milhões",
+   "ai": "Vários modelos",
+   "result": "A Anything valia US$ 100 milhões há um ano e desligou o editor em 11/12. A Rocket.new fecha em 31/12",
+   "metric": "2 fechadas em 15 dias",
+   "when": "dez. 2026",
+   "verified": "imprensa",
+   "story": "As duas vendiam uma tela bonita por cima dos mesmos modelos que a OpenAI e a Anthropic agora vendem direto, com agentes que programam sozinhos. Pagavam aos laboratórios por uso e não tinham dados nem público próprios. A lição: quem só embrulha o modelo de outro some primeiro. Quem domina um nicho e o cliente fica.",
+   "source": { "name": "Fortune", "url": "https://fortune.com/2026/12/12/anything-rocket-ai-app-builders-shut-down/" }
   }
  ],
  "idea": {
-  "title": "Blog de nicho escrito com IA e revisado por você",
-  "from": "seobot-agente-seo",
-  "pitch": "Criar um site sobre um nicho brasileiro com dúvidas recorrentes, como regras de condomínio ou benefícios do INSS, com artigos rascunhados por IA e revisados à mão, e ganhar com anúncios e afiliados.",
+  "title": "Conversor de extrato para escritórios de contabilidade",
+  "from": "extrato-para-planilha",
+  "pitch": "Um site que lê extratos em PDF dos bancos brasileiros e devolve planilha ou OFX pronto para os sistemas contábeis, cobrando por mês de contadores e pequenas empresas.",
   "effort": "médio",
-  "cost": "R$ 100 a R$ 500 no início",
-  "first_step": "Liste 50 perguntas reais do nicho em fóruns e grupos, peça à IA um rascunho para as 10 primeiras e publique depois de revisar.",
-  "why_now": "Agentes já escrevem rápido, mas conteúdo revisado e útil em português ainda é raro em muitos nichos."
+  "cost": "R$ 200 a R$ 800 no início",
+  "first_step": "Junte 20 extratos de teste dos cinco maiores bancos, peça à IA um conversor para PDF em OFX e mostre o resultado a três escritórios de contabilidade.",
+  "why_now": "A IA já lê PDFs bagunçados com precisão, e muitos escritórios ainda digitam lançamentos à mão."
  }
 }
