@@ -1,74 +1,89 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "cases": [
   {
-   "id": "vaultaire-cofre-ios",
-   "who": "Rasty Turek (Vaultaire, app de iPhone)",
-   "what": "Cofre criptografado de fotos e arquivos para iPhone, sem servidor e sem conta, feito com agentes de código",
-   "ai": "Claude e Codex",
-   "result": "App feito em cerca de 3 semanas. Faturou US$ 66 no primeiro mês e US$ 41 mil em um só mês seis meses depois, com mais de 60 mil downloads",
-   "metric": "US$ 41 mil/mês",
-   "when": "out. 2026",
-   "verified": "fundador",
-   "story": "Um fundador que já tinha levantado milhões com outra empresa voltou a trabalhar sozinho e deixou os agentes de IA escreverem o app e o site. O primeiro mês rendeu só 66 dólares. Ele publicou um guia por dia na web aberta, onde os grandes concorrentes não disputam, e a venda vitalícia virou a maior parte da receita. A lição: o app pronto é o começo, a distribuição paciente é que paga.",
-   "source": { "name": "Starter Story (vídeo)", "url": "https://www.youtube.com/watch?v=NuYO7DWzlaM" }
+   "id": "ride-fx-adolescente",
+   "who": "Evan Coxon, 16 anos, e Jack Heuser, 17 (Ride FX)",
+   "what": "Site que troca o fundo de vídeos e fotos com IA, montado numa madrugada sobre um modelo pronto",
+   "ai": "Higgsfield AI",
+   "result": "Vendeu US$ 22,7 mil num só dia depois de um vídeo viral no TikTok. Somou cerca de US$ 94 mil, com margem de 65%, e hoje vende uns US$ 400 por dia",
+   "metric": "US$ 22,7 mil em 1 dia",
+   "when": "dez. 2026",
+   "verified": "imprensa",
+   "story": "O garoto teve a ideia num dia e construiu o site numa noite, usando um modelo de vídeo que já existia. Um anúncio no TikTok viralizou e as vendas explodiram em 1º de outubro. Depois a novidade passou e a receita diária caiu mais de 50 vezes. A lição: viralizar traz dinheiro rápido, mas o que sustenta o negócio é o cliente que volta.",
+   "source": {
+    "name": "CNBC Make It",
+    "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html"
+   }
   },
   {
-   "id": "lost-bitcoin-steam",
-   "who": "Velto Games (estúdio de uma pessoa)",
-   "what": "Lost Bitcoin, jogo de cavar num ferro-velho e automatizar máquinas atrás de uma carteira de bitcoin perdida",
+   "id": "orionedits-video-claude",
+   "who": "Nishant (OrionEdits, desenvolvedor solo na Índia)",
+   "what": "Complemento que deixa um agente de IA editar vídeo: você descreve os cortes e recebe a edição pronta",
+   "ai": "Claude Code e Codex, via MCP",
+   "result": "Cerca de US$ 30 mil em menos de um mês, com mais de 800 clientes, quase tudo em licença vitalícia de US$ 29 a US$ 99",
+   "metric": "US$ 30 mil em 24 dias",
+   "when": "dez. 2026",
+   "verified": "imprensa",
+   "story": "Ele começou em 19 de novembro com uma promessa simples: tirar a edição sem graça que a IA faz sozinha. Cobrou uma vez só, em vez de assinatura, e a venda vitalícia puxou a receita. A assinatura mensal ainda é pequena, só 11 clientes. A lição: preço único vende rápido no começo, mas é preciso planejar a receita que se repete.",
+   "source": {
+    "name": "OPC Report",
+    "url": "https://opcreport.cn/opc-report-2026-12-15-0010/"
+   }
+  },
+  {
+   "id": "cutugc-videos-criadores",
+   "who": "Jayme (CutUGC, fundador solo no Canadá)",
+   "what": "App que leva o criador da ideia ao vídeo pronto: ganchos, roteiro, teleprompter e edição automática",
    "ai": "IA generativa",
-   "result": "Pico de mais de 16 mil jogadores simultâneos na Steam na semana de estreia e cerca de 1,3 mil análises, 84% positivas, vendido a US$ 7,99",
-   "metric": "16 mil jogadores",
+   "result": "Aberto em setembro, já tem US$ 8 mil de receita recorrente por mês com 335 assinantes e US$ 33 mil no total. Está à venda por US$ 370 mil",
+   "metric": "US$ 8 mil/mês",
    "when": "dez. 2026",
-   "verified": "imprensa",
-   "story": "O desenvolvedor declarou na Steam que usou IA para criar quase todo o conteúdo e refez o jogo centenas de vezes. Parte do público chamou de lixo de IA, mas a maioria gostou da progressão. Os travamentos do lançamento foram corrigidos em poucos dias. A lição: ser transparente sobre a IA e consertar rápido pesa mais que o rótulo.",
-   "source": { "name": "DLCompare", "url": "https://www.dlcompare.com/gaming-news/lost-bitcoin-83-positive-reviews-amid-ai-controversy-95031" }
+   "verified": "verificado",
+   "story": "Em vez de mais uma ferramenta solta, ele juntou num app só tudo o que um criador de vídeo para marcas paga em vários lugares. Em três meses chegou a 335 assinantes, sem equipe e sem investimento. Agora quer vender porque não tem tempo de crescer o marketing. A lição: juntar várias assinaturas numa só é uma oferta fácil de entender.",
+   "source": {
+    "name": "TrustMRR",
+    "url": "https://trustmrr.com/startup/cutugc"
+   }
   },
   {
-   "id": "biketune-motos",
-   "who": "Criador do Biketune (relato no Hacker News)",
-   "what": "App que transforma celular e adaptador OBD em scanner de moto: lê falhas, zera a revisão e programa a BMW",
-   "ai": "Claude Opus",
-   "result": "Mais de 10 mil downloads e suporte a 558 modelos de 7 fabricantes. Leitura grátis, Pro por US$ 14,99 e assistente de IA por US$ 4,99 ao mês",
-   "metric": "10 mil downloads",
+   "id": "car-dealer-tracker",
+   "who": "Aydan (Car Dealer Tracker, desenvolvedor solo)",
+   "what": "App para revendedores independentes de carros: estoque, gastos de leilão e reforma, lucro por carro e clientes",
+   "ai": "ChatGPT e assistente de voz",
+   "result": "92 assinantes pagando, US$ 1,6 mil por mês, mais de 3,8 mil contas e margem de 85%. Custo de IA abaixo de US$ 2 por mês. À venda por US$ 119 mil",
+   "metric": "US$ 1,6 mil/mês",
    "when": "dez. 2026",
+   "verified": "verificado",
+   "story": "Um nicho pequeno e esquecido: quem compra e revende carros por conta própria e controla tudo em caderno ou planilha. O app mostra o lucro real de cada carro e tem assistente de voz e estúdio de fotos com IA. Cresceu sem anúncio. A lição: um nicho chato, com dinheiro em jogo, paga assinatura sem reclamar.",
+   "source": {
+    "name": "TrustMRR",
+    "url": "https://trustmrr.com/startup/car-dealer-tracker"
+   }
+  },
+  {
+   "id": "nas-qnap-ressuscitado",
+   "who": "Nader Eloshaiker (projeto pessoal)",
+   "what": "Plugin que devolve o controle de ventoinhas, luzes, botões e sensores a um NAS da QNAP rodando outro sistema",
+   "ai": "Claude",
+   "result": "Doente, de cama, ele fez num fim de semana o que a fabricante não oferece: ventoinha, temperatura, luzes, alertas e instalação com um clique. Código aberto",
+   "metric": "1 fim de semana",
+   "when": "nov. 2026",
    "verified": "fundador",
-   "story": "Tudo começou com um adaptador velho e o Claude para apagar a luz de revisão da própria moto. Virou um app com rotinas de oficina, codificação e programação de sensores de pneu. No caminho ele travou o painel da moto e precisou estudar o software da marca para recuperar. A lição: resolver o próprio problema com IA pode virar produto para milhares de pessoas com a mesma dor.",
-   "source": { "name": "Hacker News", "url": "https://news.ycombinator.com/item?id=50880426" }
-  },
-  {
-   "id": "arcay-jogos-de-ia",
-   "who": "Arcay (arena de jogos feitos por IA)",
-   "what": "36 jogos, cada um feito sozinho por um modelo de IA a partir do mesmo pedido, ranqueados pelo tempo jogado",
-   "ai": "Claude, GPT e Gemini",
-   "result": "No ranking da temporada 1, o jogo do Claude Fable 5.2 lidera com 13h37 de jogo, à frente do Opus 5.5 com 11h52 e do GPT-6.2 Sol com 8h51",
-   "metric": "36 jogos de IA",
-   "when": "dez. 2026",
-   "verified": "fundador",
-   "story": "Em vez de testes de laboratório, o site mede o que importa para um jogo: quanto tempo as pessoas continuam jogando. Todos os modelos recebem a mesma tarefa e trabalham sem ajuda humana. Qualquer um joga de graça, sem conta. A lição: a melhor comparação entre IAs é o uso real de gente comum.",
-   "source": { "name": "Arcay", "url": "https://arcay.ai" }
-  },
-  {
-   "id": "libraryaid-professor",
-   "who": "David Webb (professor do ensino fundamental)",
-   "what": "LibraryAid, app que recomenda livros da biblioteca da escola conforme o gosto e o nível de cada aluno",
-   "ai": "Copilot e depois Claude",
-   "result": "Catálogo de cerca de 10 mil livros, uns 50 títulos sugeridos por aluno, e um aluno atrasado na leitura progrediu 3 vezes a média da turma",
-   "metric": "3x mais leitura",
-   "when": "jun. 2026",
-   "verified": "imprensa",
-   "story": "Sem ser programador, o professor descreveu o que queria em linguagem comum e a IA escreveu o app. Os alunos ganham pontos por gênero lido e enfeitam uma minhoca animada. Uma colega já usa o app na turma dela. A lição: quem conhece o problema de perto agora consegue construir a ferramenta, e a tecnologia só faz o casamento entre aluno e livro.",
-   "source": { "name": "EdSurge", "url": "https://www.edsurge.com/news/vibe-coding-sparked-reading-interest-in-my-students" }
+   "story": "Ao trocar o sistema do aparelho de backup, ele perdeu o controle do hardware, que só funcionava com o software da marca. O Claude escreveu quase todo o plugin e ele conferiu cada função ao lado da caixa. O resultado ficou público no GitHub para quem tem o mesmo modelo. A lição: aparelho abandonado pela fábrica pode ganhar vida nova com IA e um pouco de paciência.",
+   "source": {
+    "name": "Medium",
+    "url": "https://medium.com/@nader.eloshaiker/sick-in-bed-i-used-claude-to-reverse-engineer-a-hardware-appliance-its-maker-stopped-supporting-949a5f7bf7cc"
+   }
   }
  ],
  "idea": {
-  "title": "Scanner de celular para motos populares",
-  "from": "biketune-motos",
-  "pitch": "Um app que, com um adaptador OBD barato, lê e explica em português as falhas das motos injetadas mais vendidas no Brasil, com leitura grátis e pacote pago para oficinas e motoboys.",
-  "effort": "alto",
-  "cost": "R$ 800 a R$ 1.500 no início",
-  "first_step": "Compre um adaptador OBD Bluetooth, ligue numa moto injetada popular, peça à IA um app que leia os códigos de falha e teste com 3 mecânicos.",
-  "why_now": "A IA já ajuda a decifrar protocolos que antes pediam um especialista, e quase ninguém explica essas falhas em português."
+  "title": "App de lucro por carro para garagistas",
+  "from": "car-dealer-tracker",
+  "pitch": "Um app simples para pequenas revendas de carros usados: registra compra, gastos de reforma e documentação, mostra o lucro real de cada carro e avisa quando um carro está parado há muito tempo.",
+  "effort": "médio",
+  "cost": "R$ 300 a R$ 800 no início",
+  "first_step": "Visite 5 garagens de carros usados, peça para ver como controlam os gastos e monte com a IA um protótipo que calcule o lucro por carro.",
+  "why_now": "A IA já monta um app desses em semanas, e o mercado de usados no Brasil tem milhares de lojas pequenas que ainda usam caderno."
  }
 }
