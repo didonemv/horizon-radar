@@ -1,61 +1,73 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-17",
  "cases": [
   {
-   "id": "stj-tema-1362-habilitacao",
-   "org": "STJ",
-   "what": "STJ: IRPJ e CSLL sobre crédito judicial incidem quando a Receita defere a habilitação",
-   "who": "Empresas com créditos de ações tributárias",
-   "result": "No Tema 1.362, a 1ª Seção fixou em 9/12, por unanimidade, que o marco é o deferimento da habilitação. Não é o trânsito em julgado nem a homologação da compensação.",
-   "metric": "Tema 1.362",
-   "when": "09/12/2026",
-   "kind": "imprensa",
-   "story": "O caso trata de créditos ilíquidos reconhecidos em ação judicial e usados em compensação. Para o relator, uma glosa posterior não desfaz a disponibilidade já adquirida. A tese é repetitiva e vincula as instâncias inferiores, mas o acórdão ainda não foi publicado. O que fazer: liste os clientes com créditos habilitados, confira em que período cada habilitação foi deferida e revise se o IRPJ e a CSLL foram oferecidos nesse período.",
-   "source": { "name": "Migalhas", "url": "https://www.migalhas.com.br/quentes/470209/irpj-e-csll-incidem-apos-habilitacao-de-credito-tributario-decide-stj" }
-  },
-  {
-   "id": "altas-rendas-consulta-13-12",
-   "org": "Receita Federal",
-   "what": "Consulta pública sobre altas rendas e dividendos vai até domingo, 13 de dezembro",
-   "who": "Contadores, empresas e sócios que recebem lucros",
-   "result": "A Receita prorrogou de 9/12 para 13/12 o prazo para sugestões à minuta de IN que regulamenta a Lei 15.270/2025: IRPF mínimo e tributação de lucros e dividendos.",
-   "metric": "Sugestões até 13/12",
-   "when": "dez. 2026",
+   "id": "cbs-ibs-prazo-2027-ato-15",
+   "org": "Receita Federal e CGIBS",
+   "what": "CBS e IBS de janeiro a outubro de 2027 ganham prazo maior para o saldo definitivo",
+   "who": "Contribuintes da CBS e do IBS no regime regular",
+   "result": "O Ato Conjunto RFB/CGIBS 15, de 14/12, cria um regime transitório: paga-se um valor estimado no mês seguinte e o saldo definitivo depois.",
+   "metric": "Ato Conjunto 15",
+   "when": "16/12/2026",
    "kind": "oficial",
-   "story": "A minuta e os anexos estão no portal Brasil Participativo, onde as sugestões são enviadas. A consulta não muda as regras em vigor. Depois do prazo, a Receita avalia as contribuições e publica a norma final. O que fazer: leia a minuta, anote os pontos que afetam a distribuição de lucros dos clientes e envie suas sugestões até domingo.",
-   "source": { "name": "Receita Federal", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos" }
+   "story": "O valor estimado (débitos menos créditos) vence no último dia útil do mês seguinte à apuração. O saldo definitivo vence no último dia útil do segundo mês seguinte até maio de 2027, e no dia 15 do segundo mês seguinte de junho a outubro. O ato não muda alíquotas nem regras de cálculo. O que fazer: monte para cada cliente um calendário de 2027 com as duas datas por mês e ajuste o fluxo de caixa.",
+   "source": { "name": "Receita Federal", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027" }
   },
   {
-   "id": "stj-cirurgia-odonto-hospitalar",
-   "org": "STJ",
-   "what": "STJ reconhece cirurgia odontológica como serviço hospitalar para IRPJ e CSLL",
-   "who": "Clínicas odontológicas no Lucro Presumido",
-   "result": "A 1ª Seção decidiu em 9/12, por unanimidade, que a receita de cirurgias odontológicas pode usar presunção de 8% no IRPJ e 12% na CSLL. Consultas seguem em 32%.",
-   "metric": "Presunção 8% e 12%",
-   "when": "09/12/2026",
-   "kind": "imprensa",
-   "story": "O relator aplicou o critério do Tema 217: vale a natureza da atividade, não a estrutura do local. A clínica precisa ser sociedade empresária e cumprir as normas da Anvisa. O acréscimo da LC 224/2025 sobre os percentuais continua valendo na parcela que passa do limite. O que fazer: separe nas notas e na contabilidade as receitas de cirurgia das de consultas e tratamentos simples, e confira os requisitos de cada cliente.",
-   "source": { "name": "Migalhas", "url": "https://www.migalhas.com.br/quentes/470205/stj-reconhece-natureza-hospitalar-de-cirurgias-odontologicas-e-reduz-tributacao" }
-  },
-  {
-   "id": "dirbi-in-2353-38-beneficios",
+   "id": "simples-hibrido-cancelar-20-12",
    "org": "Receita Federal",
-   "what": "Dirbi terá 38 novos benefícios a declarar a partir de janeiro de 2027",
-   "who": "PJ que usam incentivos e benefícios fiscais",
-   "result": "A IN RFB 2.353/2026, publicada em 7/12, troca o anexo da Dirbi e inclui os itens 174 a 211. A primeira entrega com os novos itens vence em 20/03/2027.",
-   "metric": "1ª entrega 20/03/2027",
-   "when": "07/12/2026",
-   "kind": "especialista",
-   "story": "Cada item agora traz o período inicial e final de preenchimento. Os benefícios de PIS/Cofins passam a ter 12/2026 como último período, por causa da chegada da CBS. A isenção de IRPJ e CSLL das entidades sem fins lucrativos também entrou na lista. O que fazer: cruze os benefícios de cada cliente com o novo anexo e prepare a coleta dos valores desde janeiro de 2027.",
-   "source": { "name": "MRS Advogados", "url": "https://mrsadvogados.com/dirbi-in-rfb-no-2-353-2026-inclui-38-novos-beneficios-a-declarar-a-partir-de-2027" }
+   "what": "Cancelar a opção pelo Simples Nacional ou pelo Simples Híbrido em 2027 só até domingo, 20/12",
+   "who": "Quem pediu opção pelo Simples ou pelo regime regular",
+   "result": "O cancelamento é irretratável: não dá para pedir a opção de novo para o mesmo período. Quem quer manter as opções não precisa fazer nada.",
+   "metric": "Prazo 20/12",
+   "when": "15/12/2026",
+   "kind": "oficial",
+   "story": "As duas opções são independentes. Cancelar o regime regular do IBS e da CBS não tira a empresa do Simples: ela volta a recolher tudo no DAS (Simples Puro). O regime regular se cancela no serviço Escolher Regime de Apuração do IBS e da CBS ou no Portal do Simples Nacional. O que fazer: revise com cada cliente a escolha feita e decida até sábado se algo precisa ser cancelado.",
+   "source": { "name": "Receita Federal", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro" }
+  },
+  {
+   "id": "cnpj-tecnico-pessoa-fisica",
+   "org": "Receita Federal",
+   "what": "Receita lança página sobre o CNPJ técnico da pessoa física, obrigatório a partir de 1/1/2027",
+   "who": "Pessoas físicas com certas atividades econômicas",
+   "result": "A página traz regras, perguntas e respostas, vídeos e o guia Preciso de CNPJ?. O registro é só cadastral, para fins de IBS e CBS.",
+   "metric": "Obrigatório em 1/1/27",
+   "when": "15/12/2026",
+   "kind": "oficial",
+   "story": "A pessoa física não vira pessoa jurídica com essa inscrição. A obrigação não vale para todos, só para as atividades previstas na legislação. O que fazer: passe o guia Preciso de CNPJ? com os clientes pessoa física que têm atividade econômica e organize as inscrições antes de janeiro.",
+   "source": { "name": "Receita Federal", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico" }
+  },
+  {
+   "id": "pgdas-d-api-2027",
+   "org": "Receita Federal",
+   "what": "Nova API do PGDAS-D tem documentação publicada e entra no ar em 1/2/2027",
+   "who": "Empresas do Simples, contadores e desenvolvedores",
+   "result": "A API servirá para entregar a apuração de janeiro de 2027. O PGDAS-D 2027 também terá nova classificação de atividades por causa da reforma.",
+   "metric": "API em 1/2/2027",
+   "when": "15/12/2026",
+   "kind": "oficial",
+   "story": "A documentação técnica está no portal Receita Integra, e o CGSN divulgou material de apoio sobre a nova classificação de atividades. Os arquivos ainda podem ser atualizados. O que fazer: pergunte ao fornecedor do seu sistema quando a integração fica pronta e revise a classificação das atividades dos clientes do Simples.",
+   "source": { "name": "Receita Federal", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d" }
+  },
+  {
+   "id": "apis-apuracao-cbs",
+   "org": "Receita Federal",
+   "what": "Receita libera novas APIs da apuração assistida da CBS, com emissão de DARF",
+   "who": "Empresas do regime regular e desenvolvedores",
+   "result": "As APIs consultam débitos, créditos e pagamentos e emitem DARF como contribuinte (novo) e como adquirente. O leiaute do DARF mudou.",
+   "metric": "DARF da CBS por API",
+   "when": "11/12/2026",
+   "kind": "oficial",
+   "story": "As APIs estão nos ambientes de produção restrita e produção beta, e a documentação foi atualizada. A mudança mais relevante é o novo leiaute de entrada para gerar o DARF. O que fazer: teste com o fornecedor do ERP a emissão do DARF da CBS antes de janeiro e confira se o sistema já usa o leiaute novo.",
+   "source": { "name": "Receita Federal", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs" }
   }
  ],
  "agenda": [
-  { "date": "2026-12-14", "what": "EFD-Contribuições de outubro", "who": "PJ" },
-  { "date": "2026-12-15", "what": "EFD-Reinf de novembro", "who": "PJ" },
+  { "date": "2026-12-20", "what": "Dirbi de outubro", "who": "PJ com benefícios fiscais" },
   { "date": "2026-12-21", "what": "PGDAS-D de novembro", "who": "Simples Nacional" },
   { "date": "2026-12-30", "what": "DCTFWeb de novembro", "who": "Empregadores e PJ" },
+  { "date": "2026-12-30", "what": "DeCripto e DME de novembro", "who": "Quem opera cripto ou espécie" },
   { "date": "2026-12-31", "what": "DOI de novembro", "who": "Cartórios" }
  ],
- "agenda_source": { "name": "Firjan", "url": "https://www.firjan.com.br/noticias/obrigacoes-tributarias-dezembro-2026.htm" }
+ "agenda_source": { "name": "Portal Contábeis", "url": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/" }
 }
