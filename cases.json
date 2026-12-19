@@ -1,74 +1,89 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "cases": [
   {
-   "id": "kyiv-2027-jogo-claude-code",
-   "who": "Oleksandr Berdyshev, 29 anos (jogo Kyiv 2027, Ucrânia)",
-   "what": "Jogo de estratégia em que você defende o céu de Kiev, com a cidade inteira recriada em escala real",
-   "ai": "Claude Code",
-   "result": "Cerca de 200 mil linhas de código, quase todas escritas pelo Claude Code. Ele montou sozinho em menos de 25 dias. Estreia na Steam em 31/12 por US$ 8",
-   "metric": "8 anos viram 25 dias",
+   "id": "zigpoll-solo-agentes",
+   "who": "Jason Zigelbaum (Zigpoll, fundador único)",
+   "what": "Pesquisas rápidas para lojas online perguntarem ao cliente por que comprou e de onde veio",
+   "ai": "Agentes de código com IA",
+   "result": "Cerca de US$ 142 mil por mês de receita recorrente, sem nenhum funcionário. Em 2022 eram de US$ 10 a 15 mil por mês. Uns 90% vêm da loja de apps da Shopify",
+   "metric": "US$ 1,7 mi/ano",
    "when": "dez. 2026",
    "verified": "imprensa",
-   "story": "Ele usou três bases de dados públicas para montar o mapa de Kiev com prédios e ruas reais. O Claude Code escreveu a maior parte do código, e ele juntou as peças e caçou os bugs. Pelas contas dele, sem IA o projeto levaria oito anos. Cerca de 30 voluntários ajudaram com modelos 3D, música e testes. A lição: a IA faz o volume, mas quem conduz ainda decide a arquitetura e chama a comunidade para o resto.",
-   "source": {
-    "name": "Reuters (The Star)",
-    "url": "https://www.thestar.com.my/news/world/2026/12/12/more-than-just-a-game-ukrainian-brings-defence-of-kyiv039s-skies-to-computer-screens"
-   }
-  },
-  {
-   "id": "placas-de-circuito-claude",
-   "who": "Jonathan Gould (projetos de eletrônica, hobby)",
-   "what": "Quatro placas de circuito impresso desenhadas pela IA no KiCad a partir da lista de peças",
-   "ai": "Claude",
-   "result": "Quatro placas prontas para a fábrica em um fim de semana, incluindo uma de energia com 16 saídas. Cada placa custou cerca de US$ 4 e chegou em uns dois dias",
-   "metric": "4 placas em 2 dias",
-   "when": "nov. 2026",
-   "verified": "fundador",
-   "story": "Ele tinha projetos parados porque ligava tudo com fios à mão. Passou as peças e as especificações para o Claude, que escreveu scripts para o KiCad desenharem o esquema, posicionarem as peças e traçarem as trilhas. A IA também conferiu as ligações e as regras da fábrica e gerou um PDF em tamanho real para testar o encaixe. A lição dele: o gargalo nunca foi a fábrica, era saber desenhar a placa.",
-   "source": {
-    "name": "Medium",
-    "url": "https://medium.com/@jagould2012/i-stopped-hand-wiring-my-electronics-projects-claude-designed-four-circuit-boards-in-a-weekend-17fe92ad6aec"
-   }
-  },
-  {
-   "id": "virlo-videos-virais",
-   "who": "Nicolas Mauro (Virlo, cofundador)",
-   "what": "Ferramenta que acha vídeos que estão viralizando no TikTok, Reels e Shorts e transforma em roteiros",
-   "ai": "Agentes de IA",
-   "result": "US$ 40 mil de receita recorrente por mês, o dobro de junho de 2025. São 666 testes grátis em 12 dias de dezembro, e 26% viram assinantes",
-   "metric": "US$ 40 mil/mês",
-   "when": "dez. 2026",
-   "verified": "imprensa",
-   "story": "O Virlo viralizou há 18 meses e muita gente achou que ia murchar. Em vez disso, o time reconstruiu o produto em volta de agentes que buscam e ranqueiam vídeos sozinhos, num horário marcado. A assinatura de US$ 49 por mês sai bem mais barata que pagar por uso. A lição: crescer depois do pico depende de virar hábito, e o desafio deles agora é converter mais testes grátis.",
-   "source": {
-    "name": "Indie Hackers",
-    "url": "https://www.indiehackers.com/post/numbers/a-tiktok-tracker-hits-40k-mrr-twice-what-it-had-when-it-went-viral-18-months-ago-NJSZHAzzucpCWyBn79xB"
-   }
-  },
-  {
-   "id": "hank-voz-restauracao",
-   "who": "Jacob Korniak (Hank, cofundador nos EUA)",
-   "what": "Atendente de voz com IA para empresas que consertam imóveis após enchente ou incêndio",
-   "ai": "IA de voz",
-   "result": "Passou de US$ 400 mil por ano em receita, vindo de cerca de US$ 250 mil no início do programa de aceleração. Já atende mais de 50 unidades nos EUA",
-   "metric": "US$ 400 mil/ano",
-   "when": "dez. 2026",
-   "verified": "fundador",
-   "story": "Empresas de restauração recebem ligações urgentes a qualquer hora, e perder uma chamada é perder o serviço. O Hank atende, faz as perguntas do sinistro e manda o caso para a equipe certa. Franquias grandes do setor já usam. A lição: um nicho sem glamour, com dor clara e cliente que paga, cresce rápido mesmo com um produto simples.",
+   "story": "Ele toca a empresa sozinho e usa agentes de código para fazer o trabalho de engenharia de um time. O suporte por e-mail ele ainda responde pessoalmente. O crescimento veio de avaliações na loja da Shopify, de cortar cancelamentos e de planos anuais. A lição: a IA substitui contratações, mas quem vende é o canal onde o cliente já procura.",
    "source": {
     "name": "ARR Club",
-    "url": "https://www.arr.club/signal/hank-passed-400k-arr"
+    "url": "https://www.arr.club/signal/zigpoll-reached-1-7m-arr-as-a-solo-founder"
+   }
+  },
+  {
+   "id": "brawler-treinador-boxe",
+   "who": "George Lampropoulos (Brawler, app nos EUA)",
+   "what": "Treinador de boxe com IA no celular, com treinos guiados por US$ 9,99 por mês",
+   "ai": "Rork (criador de apps com IA)",
+   "result": "Receita verificada de US$ 32,9 mil por mês e US$ 262 mil no total desde maio de 2026. Está à venda por US$ 200 mil",
+   "metric": "US$ 32,9 mil/mês",
+   "when": "dez. 2026",
+   "verified": "verificado",
+   "story": "O app saiu em maio de 2026 e o próprio código traz a marca do Rork, uma ferramenta que monta apps a partir de pedidos em texto. O crescimento veio de anúncios no Instagram e de parcerias com influenciadores de luta. Em sete meses passou de US$ 260 mil vendidos. A lição: um nicho apaixonado e anúncio bem feito valem mais que código sofisticado.",
+   "source": {
+    "name": "TrustMRR",
+    "url": "https://trustmrr.com/startup/brawler"
+   }
+  },
+  {
+   "id": "notfair-google-ads-ia",
+   "who": "Tong Chen (NotFair, nos EUA)",
+   "what": "Agente de IA que cuida dos anúncios no Google de pequenas empresas e agências",
+   "ai": "Agente de IA",
+   "result": "US$ 14,6 mil por mês com 122 assinantes, cerca de US$ 120 cada. Já faturou US$ 89 mil desde abril de 2026",
+   "metric": "US$ 14,6 mil/mês",
+   "when": "dez. 2026",
+   "verified": "verificado",
+   "story": "Pequenas empresas gastam com Google Ads sem tempo para ajustar palavras, lances e orçamento. O NotFair faz esse ajuste sozinho e cobra uma mensalidade fixa. A receita é conferida direto no Stripe. A lição: o cliente paga por um resultado que ele entende, menos desperdício em anúncio, e não pela IA em si.",
+   "source": {
+    "name": "TrustMRR",
+    "url": "https://trustmrr.com/startup/notfair"
+   }
+  },
+  {
+   "id": "consultora-ia-cofundadora",
+   "who": "Kristin Ginn (consultoria de IA, ex-Microsoft)",
+   "what": "Consultoria que ensina empresas a usar IA, montada com a IA como sócia",
+   "ai": "ChatGPT e Copilot grátis",
+   "result": "Cerca de US$ 250 mil em contratos em sete meses, sem funcionários. Gasta menos de US$ 60 por mês com IA paga. Os dois primeiros clientes vieram em 60 dias",
+   "metric": "US$ 250 mil em 7 meses",
+   "when": "dez. 2026",
+   "verified": "imprensa",
+   "story": "Ela saiu da Microsoft em março e usou as versões grátis de ChatGPT e Copilot para simular como diretores julgariam a proposta dela. A IA também ajudou a escrever um e-book, propostas e a definir o preço dos workshops. Workshops curtos trouxeram caixa enquanto os contratos grandes demoravam. A lição: a IA serve para testar a ideia antes de gastar, e o LinkedIn trouxe os clientes.",
+   "source": {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/markets/tech/26/12/63969271/she-left-microsoft-made-ai-her-co-founder-and-booked-about-250k-in-7-months-with-no-employees"
+   }
+  },
+  {
+   "id": "planeta-anao-rubin-amadores",
+   "who": "Joshua Wolk e amigos (astrônomos amadores)",
+   "what": "Possível planeta anão de uns 590 km achado em fotos públicas do observatório Rubin",
+   "ai": "Claude",
+   "result": "O código feito com o Claude achou o objeto. Das 50 bilhões de órbitas testadas em fotos antigas, só uma bateu. A equipe do Rubin diz que deve ser real",
+   "metric": "1 em 50 bilhões",
+   "when": "nov. 2026",
+   "verified": "fundador",
+   "story": "Três engenheiros de software, sem formação em astronomia, procuraram objetos lentos numa região lotada de estrelas que quase ninguém olha. A busca travou por uma semana até o Claude achar um erro no cálculo das órbitas. O sinal estava em fotos de 2013 a 2025. A lição: dados públicos e um bom assistente de código abrem portas que antes eram só de especialistas.",
+   "source": {
+    "name": "Blog de Joshua Wolk",
+    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
    }
   }
  ],
  "idea": {
-  "title": "Atendente de voz com IA para serviços de emergência",
-  "from": "hank-voz-restauracao",
-  "pitch": "Um atendente de voz que pega ligações fora do horário de desentupidoras, chaveiros e assistências técnicas, anota o problema e o endereço e manda o resumo no WhatsApp do dono.",
+  "title": "Gestão de anúncios no Google com IA para comércio local",
+  "from": "notfair-google-ads-ia",
+  "pitch": "Um serviço de mensalidade fixa em que um agente de IA ajusta os anúncios no Google de clínicas, oficinas e escolas pequenas e manda um resumo semanal no WhatsApp.",
   "effort": "médio",
-  "cost": "R$ 300 a R$ 800 por mês no início",
-  "first_step": "Ligue fora do horário para 10 desentupidoras da sua região e conte quantas não atendem. Ofereça às que não atenderam um teste grátis de 2 semanas.",
-  "why_now": "Plataformas de voz com IA já falam português bem e custam centavos por minuto, e quase nenhum serviço pequeno atende à noite."
+  "cost": "R$ 200 a R$ 600 por mês no início",
+  "first_step": "Peça a 5 comércios do seu bairro que anunciam no Google para ver a conta por 15 minutos e mostre onde o dinheiro está sendo desperdiçado.",
+  "why_now": "Agentes de IA já leem e ajustam campanhas sozinhos, e quase todo pequeno anunciante deixa a conta no automático sem olhar."
  }
 }
