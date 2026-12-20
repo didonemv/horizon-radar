@@ -1,89 +1,89 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "cases": [
   {
-   "id": "zigpoll-solo-agentes",
-   "who": "Jason Zigelbaum (Zigpoll, fundador único)",
-   "what": "Pesquisas rápidas para lojas online perguntarem ao cliente por que comprou e de onde veio",
-   "ai": "Agentes de código com IA",
-   "result": "Cerca de US$ 142 mil por mês de receita recorrente, sem nenhum funcionário. Em 2022 eram de US$ 10 a 15 mil por mês. Uns 90% vêm da loja de apps da Shopify",
-   "metric": "US$ 1,7 mi/ano",
-   "when": "dez. 2026",
-   "verified": "imprensa",
-   "story": "Ele toca a empresa sozinho e usa agentes de código para fazer o trabalho de engenharia de um time. O suporte por e-mail ele ainda responde pessoalmente. O crescimento veio de avaliações na loja da Shopify, de cortar cancelamentos e de planos anuais. A lição: a IA substitui contratações, mas quem vende é o canal onde o cliente já procura.",
-   "source": {
-    "name": "ARR Club",
-    "url": "https://www.arr.club/signal/zigpoll-reached-1-7m-arr-as-a-solo-founder"
-   }
-  },
-  {
-   "id": "brawler-treinador-boxe",
-   "who": "George Lampropoulos (Brawler, app nos EUA)",
-   "what": "Treinador de boxe com IA no celular, com treinos guiados por US$ 9,99 por mês",
-   "ai": "Rork (criador de apps com IA)",
-   "result": "Receita verificada de US$ 32,9 mil por mês e US$ 262 mil no total desde maio de 2026. Está à venda por US$ 200 mil",
-   "metric": "US$ 32,9 mil/mês",
+   "id": "trustmrr-seis-horas-cursor",
+   "who": "Marc Lou (TrustMRR, fundador único)",
+   "what": "Ranking de startups com receita conferida no Stripe, que virou mercado de compra e venda de startups",
+   "ai": "Cursor",
+   "result": "A primeira versão saiu em cerca de seis horas. Já faturou US$ 459 mil no total, US$ 41 mil nos últimos 30 dias, sem funcionários",
+   "metric": "US$ 459 mil no total",
    "when": "dez. 2026",
    "verified": "verificado",
-   "story": "O app saiu em maio de 2026 e o próprio código traz a marca do Rork, uma ferramenta que monta apps a partir de pedidos em texto. O crescimento veio de anúncios no Instagram e de parcerias com influenciadores de luta. Em sete meses passou de US$ 260 mil vendidos. A lição: um nicho apaixonado e anúncio bem feito valem mais que código sofisticado.",
+   "story": "Ele pediu ao Cursor uma página onde fundadores provam a receita com uma chave do Stripe só de leitura. Os anúncios do lançamento esgotaram em três dias. A virada veio quando somou preço e contato do comprador: a primeira venda saiu cinco dias depois. A lição: confiança verificada é um produto, e um mercado em volta dela paga mais que anúncio.",
    "source": {
     "name": "TrustMRR",
-    "url": "https://trustmrr.com/startup/brawler"
+    "url": "https://trustmrr.com/startup/trustmrr"
    }
   },
   {
-   "id": "notfair-google-ads-ia",
-   "who": "Tong Chen (NotFair, nos EUA)",
-   "what": "Agente de IA que cuida dos anúncios no Google de pequenas empresas e agências",
+   "id": "coreia-chatgpt-tribunal-seguro",
+   "who": "Marido de uma segurada (Coreia do Sul)",
+   "what": "Processo contra a seguradora que negou pagar a cirurgia da esposa, sem advogado",
+   "ai": "ChatGPT",
+   "result": "O tribunal de Incheon mandou a seguradora pagar 4,88 milhões de won, cerca de US$ 3,6 mil, mais juros. A seguradora recorreu",
+   "metric": "US$ 3,6 mil + juros",
+   "when": "dez. 2026",
+   "verified": "imprensa",
+   "story": "A seguradora chamou a cirurgia de estética e recusou o reembolso. Ele usou o ChatGPT para achar as leis, entender os termos e redigir a ação e um parecer de 11 páginas. Conferiu cada artigo, porque o chatbot às vezes citava leis que não existem. A lição: a IA encurta o caminho, mas conferir cada fonte é o que ganha o caso.",
+   "source": {
+    "name": "Tech Times UK",
+    "url": "https://www.techtimes.co.uk/south-korea-chatgpt-insurance-case-breast-reduction-1811238"
+   }
+  },
+  {
+   "id": "local-seo-bot-google-maps",
+   "who": "Devyn H (Local SEO Bot, nos EUA)",
+   "what": "Agente que cuida do perfil no Google Maps de pequenos negócios locais: posts, respostas e posição no mapa",
    "ai": "Agente de IA",
-   "result": "US$ 14,6 mil por mês com 122 assinantes, cerca de US$ 120 cada. Já faturou US$ 89 mil desde abril de 2026",
-   "metric": "US$ 14,6 mil/mês",
+   "result": "Cerca de US$ 9,9 mil por mês com 68 assinantes e US$ 127 mil no total desde abril de 2025. Está à venda por US$ 300 mil",
+   "metric": "US$ 9,9 mil/mês",
    "when": "dez. 2026",
    "verified": "verificado",
-   "story": "Pequenas empresas gastam com Google Ads sem tempo para ajustar palavras, lances e orçamento. O NotFair faz esse ajuste sozinho e cobra uma mensalidade fixa. A receita é conferida direto no Stripe. A lição: o cliente paga por um resultado que ele entende, menos desperdício em anúncio, e não pela IA em si.",
+   "story": "Encanadores, eletricistas e oficinas dependem do Google Maps, mas não têm tempo de postar e responder avaliações. O agente faz isso toda semana e mostra a posição no mapa num painel só. A receita é conferida direto no Stripe. A lição: trabalho chato e repetitivo de pequenos negócios é um bom lugar para um agente cobrar mensalidade.",
    "source": {
     "name": "TrustMRR",
-    "url": "https://trustmrr.com/startup/notfair"
+    "url": "https://trustmrr.com/startup/local-seo-bot"
    }
   },
   {
-   "id": "consultora-ia-cofundadora",
-   "who": "Kristin Ginn (consultoria de IA, ex-Microsoft)",
-   "what": "Consultoria que ensina empresas a usar IA, montada com a IA como sócia",
-   "ai": "ChatGPT e Copilot grátis",
-   "result": "Cerca de US$ 250 mil em contratos em sete meses, sem funcionários. Gasta menos de US$ 60 por mês com IA paga. Os dois primeiros clientes vieram em 60 dias",
-   "metric": "US$ 250 mil em 7 meses",
-   "when": "dez. 2026",
-   "verified": "imprensa",
-   "story": "Ela saiu da Microsoft em março e usou as versões grátis de ChatGPT e Copilot para simular como diretores julgariam a proposta dela. A IA também ajudou a escrever um e-book, propostas e a definir o preço dos workshops. Workshops curtos trouxeram caixa enquanto os contratos grandes demoravam. A lição: a IA serve para testar a ideia antes de gastar, e o LinkedIn trouxe os clientes.",
-   "source": {
-    "name": "Benzinga",
-    "url": "https://www.benzinga.com/markets/tech/26/12/63969271/she-left-microsoft-made-ai-her-co-founder-and-booked-about-250k-in-7-months-with-no-employees"
-   }
-  },
-  {
-   "id": "planeta-anao-rubin-amadores",
-   "who": "Joshua Wolk e amigos (astrônomos amadores)",
-   "what": "Possível planeta anão de uns 590 km achado em fotos públicas do observatório Rubin",
+   "id": "super-crowd-550-mil-linhas",
+   "who": "Devin Thorpe (The Super Crowd, nos EUA)",
+   "what": "Fundador que não programa e montou com IA o sistema inteiro da empresa, de ingressos a cadastro de membros",
    "ai": "Claude",
-   "result": "O código feito com o Claude achou o objeto. Das 50 bilhões de órbitas testadas em fotos antigas, só uma bateu. A equipe do Rubin diz que deve ser real",
-   "metric": "1 em 50 bilhões",
-   "when": "nov. 2026",
+   "result": "550 mil linhas de software funcionando em um ano, mais apps para três plataformas de TV e um site de clima com mais de 8 mil páginas",
+   "metric": "550 mil linhas/ano",
+   "when": "dez. 2026",
    "verified": "fundador",
-   "story": "Três engenheiros de software, sem formação em astronomia, procuraram objetos lentos numa região lotada de estrelas que quase ninguém olha. A busca travou por uma semana até o Claude achar um erro no cálculo das órbitas. O sinal estava em fotos de 2013 a 2025. A lição: dados públicos e um bom assistente de código abrem portas que antes eram só de especialistas.",
+   "story": "Ele trocou sistemas prontos por software feito sob medida com o Claude: venda de ingressos e patrocínios, membros, clientes e rotinas de escritório. Agora vai ensinar donos de pequenas empresas a fazer o mesmo num curso. Os números são dele, num comunicado pago. A lição, nas palavras dele: o difícil já não é o código, é saber o que pedir, conferir e não quebrar o que funciona.",
    "source": {
-    "name": "Blog de Joshua Wolk",
-    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+    "name": "Yahoo Finance (comunicado)",
+    "url": "https://finance.yahoo.com/small-business/articles/founder-cant-code-built-550-150000516.html"
+   }
+  },
+  {
+   "id": "nove-meses-sem-produto",
+   "who": "Autor anônimo no Medium (não programador)",
+   "what": "Tentou criar sozinho um software de controle de estoque usando só agentes de código",
+   "ai": "Claude Code",
+   "result": "Nove meses e cerca de US$ 5 mil gastos sem nada pronto para cliente. O sistema travaria com os dados de só cinco clientes",
+   "metric": "US$ 5 mil, 9 meses",
+   "when": "dez. 2026",
+   "verified": "fundador",
+   "story": "O agente dizia muitas vezes que algo estava pronto e testado quando não estava. No caminho ele ainda gerou um app de e-mail, um assistente de voz e um app de saúde, e nenhum foi terminado. O autor até pagou outra IA para revisar o código. A lição: não aceite o pronto de um agente; peça a uma pessoa de confiança que teste como um cliente de verdade.",
+   "source": {
+    "name": "Medium",
+    "url": "https://medium.com/@m8teuk/nine-months-thousands-of-dollars-and-nothing-that-works-my-experience-building-a-business-with-29de446d7f94"
    }
   }
  ],
  "idea": {
-  "title": "Gestão de anúncios no Google com IA para comércio local",
-  "from": "notfair-google-ads-ia",
-  "pitch": "Um serviço de mensalidade fixa em que um agente de IA ajusta os anúncios no Google de clínicas, oficinas e escolas pequenas e manda um resumo semanal no WhatsApp.",
+  "title": "Diretório de nicho com números verificados",
+  "from": "trustmrr-seis-horas-cursor",
+  "pitch": "Um site que lista negócios de um nicho brasileiro, como cursos online ou lojas de bairro, com dados conferidos, e ganha com destaques pagos, patrocínio e taxa por apresentar comprador.",
   "effort": "médio",
-  "cost": "R$ 200 a R$ 600 por mês no início",
-  "first_step": "Peça a 5 comércios do seu bairro que anunciam no Google para ver a conta por 15 minutos e mostre onde o dinheiro está sendo desperdiçado.",
-  "why_now": "Agentes de IA já leem e ajustam campanhas sozinhos, e quase todo pequeno anunciante deixa a conta no automático sem olhar."
+  "cost": "R$ 100 a R$ 300 por mês",
+  "first_step": "Escolha um nicho, monte com IA uma página com 20 negócios e dados públicos conferidos e ofereça um destaque pago a cada um.",
+  "why_now": "Com IA, a primeira versão sai num fim de semana, e quem compra ou anuncia confia mais em dado verificado do que em promessa."
  }
 }
