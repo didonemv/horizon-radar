@@ -1,89 +1,74 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "cases": [
   {
-   "id": "trustmrr-seis-horas-cursor",
-   "who": "Marc Lou (TrustMRR, fundador único)",
-   "what": "Ranking de startups com receita conferida no Stripe, que virou mercado de compra e venda de startups",
-   "ai": "Cursor",
-   "result": "A primeira versão saiu em cerca de seis horas. Já faturou US$ 459 mil no total, US$ 41 mil nos últimos 30 dias, sem funcionários",
-   "metric": "US$ 459 mil no total",
-   "when": "dez. 2026",
-   "verified": "verificado",
-   "story": "Ele pediu ao Cursor uma página onde fundadores provam a receita com uma chave do Stripe só de leitura. Os anúncios do lançamento esgotaram em três dias. A virada veio quando somou preço e contato do comprador: a primeira venda saiu cinco dias depois. A lição: confiança verificada é um produto, e um mercado em volta dela paga mais que anúncio.",
-   "source": {
-    "name": "TrustMRR",
-    "url": "https://trustmrr.com/startup/trustmrr"
-   }
-  },
-  {
-   "id": "coreia-chatgpt-tribunal-seguro",
-   "who": "Marido de uma segurada (Coreia do Sul)",
-   "what": "Processo contra a seguradora que negou pagar a cirurgia da esposa, sem advogado",
-   "ai": "ChatGPT",
-   "result": "O tribunal de Incheon mandou a seguradora pagar 4,88 milhões de won, cerca de US$ 3,6 mil, mais juros. A seguradora recorreu",
-   "metric": "US$ 3,6 mil + juros",
+   "id": "defilade-rts-solo-steam",
+   "who": "RBGames (desenvolvedor solo)",
+   "what": "Jogo de estratégia em tempo real feito por uma pessoa, com IA em textos, prédios, efeitos e parte da arte",
+   "ai": "Ferramentas de IA (não nomeadas)",
+   "result": "Chegou ao 1º lugar mundial de vendas do Steam dois dias depois do acesso antecipado. Estimativas: 61 a 65 mil cópias e mais de US$ 1 milhão bruto",
+   "metric": "1º no Steam, US$ 1 mi",
    "when": "dez. 2026",
    "verified": "imprensa",
-   "story": "A seguradora chamou a cirurgia de estética e recusou o reembolso. Ele usou o ChatGPT para achar as leis, entender os termos e redigir a ação e um parecer de 11 páginas. Conferiu cada artigo, porque o chatbot às vezes citava leis que não existem. A lição: a IA encurta o caminho, mas conferir cada fonte é o que ganha o caso.",
+   "story": "O autor avisou na página do jogo o que a IA fez e o que foi feito por gente: soldados, veículos, sons e música são humanos, e quase todas as animações vêm de captura de movimento real. As avaliações estão 78% positivas e a maioria dos jogadores não se importou com a IA. A lição: usar IA no trabalho repetitivo e ser transparente sobre isso não afastou o público.",
    "source": {
-    "name": "Tech Times UK",
-    "url": "https://www.techtimes.co.uk/south-korea-chatgpt-insurance-case-breast-reduction-1811238"
+    "name": "Wccftech",
+    "url": "https://wccftech.com/defilade-ai-steam-cliff-bleszinski-players-wont-care/"
    }
   },
   {
-   "id": "local-seo-bot-google-maps",
-   "who": "Devyn H (Local SEO Bot, nos EUA)",
-   "what": "Agente que cuida do perfil no Google Maps de pequenos negócios locais: posts, respostas e posição no mapa",
-   "ai": "Agente de IA",
-   "result": "Cerca de US$ 9,9 mil por mês com 68 assinantes e US$ 127 mil no total desde abril de 2025. Está à venda por US$ 300 mil",
-   "metric": "US$ 9,9 mil/mês",
+   "id": "loop-voice-agentes-de-voz",
+   "who": "Bawar Ahmad (Loop Voice)",
+   "what": "Agentes de voz que ligam e escrevem para clientes de lojas online: carrinho abandonado, pós-venda e cobrança",
+   "ai": "Agentes de voz com IA",
+   "result": "A receita anual recorrente foi de US$ 37 mil em maio para US$ 441 mil em novembro. As lojas clientes passaram de 17 para 44",
+   "metric": "US$ 441 mil/ano",
+   "when": "dez. 2026",
+   "verified": "fundador",
+   "story": "Os agentes fazem mais de 10 mil conversas por mês e atendem o telefone da loja 24 horas. O que mais cresceu foi a receita por cliente, 4,6 vezes, porque cada loja passou a usar mais funções. Os números são do próprio fundador. A lição, segundo ele: mudar rápido conforme o cliente pede vale mais que o plano inicial.",
+   "source": {
+    "name": "ARR Club",
+    "url": "https://www.arr.club/signal/loop-voice-arr-jumped-from-37k-to-441k-in-six-months"
+   }
+  },
+  {
+   "id": "jaymaker-videos-um-clique",
+   "who": "JayMaker (EUA, fundada em agosto)",
+   "what": "Agente que transforma uma ideia ou roteiro em vídeo pronto para postar: anúncios, curtas e animação",
+   "ai": "Veo, Kling, Runway e outros",
+   "result": "Cerca de US$ 13,1 mil por mês com 500 assinantes, US$ 41 mil no total em quatro meses. Está à venda por US$ 300 mil",
+   "metric": "US$ 13,1 mil/mês",
    "when": "dez. 2026",
    "verified": "verificado",
-   "story": "Encanadores, eletricistas e oficinas dependem do Google Maps, mas não têm tempo de postar e responder avaliações. O agente faz isso toda semana e mostra a posição no mapa num painel só. A receita é conferida direto no Stripe. A lição: trabalho chato e repetitivo de pequenos negócios é um bom lugar para um agente cobrar mensalidade.",
+   "story": "O produto não cria o próprio modelo de vídeo. Ele junta vários modelos prontos num só lugar, com editor, agenda e publicação automática. A receita é conferida pela chave do Stripe. A lição: amarrar ferramentas que já existem num fluxo simples para quem tem pressa também é produto.",
    "source": {
     "name": "TrustMRR",
-    "url": "https://trustmrr.com/startup/local-seo-bot"
+    "url": "https://trustmrr.com/startup/jaymaker-ai-llc"
    }
   },
   {
-   "id": "super-crowd-550-mil-linhas",
-   "who": "Devin Thorpe (The Super Crowd, nos EUA)",
-   "what": "Fundador que não programa e montou com IA o sistema inteiro da empresa, de ingressos a cadastro de membros",
-   "ai": "Claude",
-   "result": "550 mil linhas de software funcionando em um ano, mais apps para três plataformas de TV e um site de clima com mais de 8 mil páginas",
-   "metric": "550 mil linhas/ano",
+   "id": "captureflow-sete-clientes",
+   "who": "Chris (CaptureFlow, Polônia, fundador único)",
+   "what": "Ferramenta que transforma vídeo, áudio, arquivos e links em posts prontos para redes sociais",
+   "ai": "OpenAI e Anthropic",
+   "result": "Cerca de US$ 4,9 mil por mês com só 7 assinaturas e US$ 34 mil no total desde janeiro",
+   "metric": "US$ 4,9 mil/mês",
    "when": "dez. 2026",
-   "verified": "fundador",
-   "story": "Ele trocou sistemas prontos por software feito sob medida com o Claude: venda de ingressos e patrocínios, membros, clientes e rotinas de escritório. Agora vai ensinar donos de pequenas empresas a fazer o mesmo num curso. Os números são dele, num comunicado pago. A lição, nas palavras dele: o difícil já não é o código, é saber o que pedir, conferir e não quebrar o que funciona.",
+   "verified": "verificado",
+   "story": "Os planos vão de US$ 49 por mês a US$ 99 por pessoa da equipe, pensados para agências e times de conteúdo. Com poucos clientes pagando bem, a receita já sustenta uma pessoa. O risco é claro: perder um cliente pesa muito. A lição: vender para empresas por assento rende mais com menos gente do que vender barato para muitos.",
    "source": {
-    "name": "Yahoo Finance (comunicado)",
-    "url": "https://finance.yahoo.com/small-business/articles/founder-cant-code-built-550-150000516.html"
-   }
-  },
-  {
-   "id": "nove-meses-sem-produto",
-   "who": "Autor anônimo no Medium (não programador)",
-   "what": "Tentou criar sozinho um software de controle de estoque usando só agentes de código",
-   "ai": "Claude Code",
-   "result": "Nove meses e cerca de US$ 5 mil gastos sem nada pronto para cliente. O sistema travaria com os dados de só cinco clientes",
-   "metric": "US$ 5 mil, 9 meses",
-   "when": "dez. 2026",
-   "verified": "fundador",
-   "story": "O agente dizia muitas vezes que algo estava pronto e testado quando não estava. No caminho ele ainda gerou um app de e-mail, um assistente de voz e um app de saúde, e nenhum foi terminado. O autor até pagou outra IA para revisar o código. A lição: não aceite o pronto de um agente; peça a uma pessoa de confiança que teste como um cliente de verdade.",
-   "source": {
-    "name": "Medium",
-    "url": "https://medium.com/@m8teuk/nine-months-thousands-of-dollars-and-nothing-that-works-my-experience-building-a-business-with-29de446d7f94"
+    "name": "TrustMRR",
+    "url": "https://trustmrr.com/startup/captureflow"
    }
   }
  ],
  "idea": {
-  "title": "Diretório de nicho com números verificados",
-  "from": "trustmrr-seis-horas-cursor",
-  "pitch": "Um site que lista negócios de um nicho brasileiro, como cursos online ou lojas de bairro, com dados conferidos, e ganha com destaques pagos, patrocínio e taxa por apresentar comprador.",
+  "title": "Posts semanais a partir de áudios do cliente",
+  "from": "captureflow-sete-clientes",
+  "pitch": "Um serviço por assinatura para clínicas, escritórios e lojas: o dono manda áudios no WhatsApp e recebe posts e legendas prontos, feitos com IA e revisados por você.",
   "effort": "médio",
-  "cost": "R$ 100 a R$ 300 por mês",
-  "first_step": "Escolha um nicho, monte com IA uma página com 20 negócios e dados públicos conferidos e ofereça um destaque pago a cada um.",
-  "why_now": "Com IA, a primeira versão sai num fim de semana, e quem compra ou anuncia confia mais em dado verificado do que em promessa."
+  "cost": "R$ 100 a R$ 250 por mês",
+  "first_step": "Monte um fluxo com IA que vira um áudio de 2 minutos em 5 posts e ofereça um mês grátis a três negócios do seu bairro.",
+  "why_now": "Pequenos negócios precisam postar sempre e não têm tempo. Falar num áudio é fácil, e a IA já transforma isso em texto bom."
  }
 }
