@@ -1,84 +1,74 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "cases": [
   {
-   "id": "acordo-adiamento-stf-fenacon",
-   "org": "Fazenda, AGU e Comitê Gestor",
-   "what": "Proposta de adiar CBS e IBS para 1º de março chega ao STF e ainda depende de homologação",
-   "who": "Todos os contribuintes da CBS, do IBS e do IS",
-   "result": "Sem homologação, vale 1/1/2027. Se o STF aceitar, os testes vão até 28/2 e PIS, Cofins, IPI e IOF-Seguros seguem em janeiro e fevereiro.",
-   "metric": "Início 1/1 ou 1/3",
-   "when": "21/12/2026",
-   "kind": "imprensa",
-   "story": "O entendimento foi anunciado em 19/12, um dia depois de o STF rejeitar por 7 a 3 os pedidos de adiamento. A AGU estima perda de até R$ 16,9 bilhões nos dois meses, ou R$ 11,3 bilhões líquidos com as compensações. O governo diz que a prorrogação não suspende a exigibilidade dos tributos. O que fazer: mantenha o cronograma de 1º de janeiro, deixe parametrizados os dois cenários e acompanhe a decisão do STF antes de avisar os clientes sobre qualquer mudança de data.",
-   "source": { "name": "Fenacon", "url": "https://fenacon.org.br/noticias/governo-propoe-adiar-inicio-da-cbs-e-do-ibs-para-marco-de-2027/" }
-  },
-  {
-   "id": "cnpj-tecnico-guia-preciso-de-cnpj",
-   "org": "Receita Federal",
-   "what": "Receita lança o guia Preciso de CNPJ? para a pessoa física saber se terá de abrir o CNPJ técnico em 2027",
-   "who": "Autônomos, locadores e produtores rurais",
-   "result": "Cinco perguntas indicam a obrigação. Locador entra com 4 ou mais imóveis e mais de R$ 260,5 mil de aluguel em 2026. A regra geral começa em 1/1/2027.",
-   "metric": "Vale em 1/1/2027",
-   "when": "18/12/2026",
-   "kind": "imprensa",
-   "story": "O CNPJ técnico não cria pessoa jurídica, não substitui o CPF e não transforma ninguém em MEI. Nanoempreendedor com receita abaixo de R$ 55 mil em 2027 fica dispensado. Produtor rural pessoa física abaixo de R$ 3,6 milhões, sem opção pelo regime regular, só entra em 2029. A inscrição é gratuita, no Portal de Serviços da Receita, com conta gov.br prata ou ouro. O que fazer: rode o guia com os clientes pessoa física que alugam imóveis ou prestam serviços e inscreva quem ficar obrigado.",
-   "source": { "name": "Portal Contábeis", "url": "https://www.contabeis.com.br/noticias/81930/receita-lanca-consulta-de-obrigatoriedade-ao-novo-cnpj-tecnico/" }
-  },
-  {
-   "id": "cosit-231-recursos-culturais-simples",
-   "org": "Receita Federal",
-   "what": "Solução de Consulta Cosit 231 tira recursos de fomento cultural da receita bruta do Simples Nacional",
-   "who": "MEI e empresas do Simples no setor cultural",
-   "result": "Valores de Termo de Execução Cultural e da Lei Rouanet não contam para o limite do Simples enquanto estiverem vinculados à execução do projeto.",
-   "metric": "SC Cosit 231/2026",
-   "when": "20/12/2026",
-   "kind": "imprensa",
-   "story": "A solução saiu no Diário Oficial de 14/12/2026 e reforma em parte a Solução de Consulta Cosit 83/2025. A exclusão não vale para pagamento por bens ou serviços do próprio agente. Ingressos, venda de produtos, prestação de serviços e a remuneração do proponente continuam no faturamento. O que fazer: separe os registros por origem do recurso, use a conta bancária específica do projeto e guarde termo, extratos, notas e a prestação de contas.",
-   "source": { "name": "Portal Contábeis", "url": "https://www.contabeis.com.br/noticias/81870/simples-nacional-recursos-culturais-ficam-fora-do-faturamento/" }
-  },
-  {
-   "id": "ibs-cbs-por-fora-preco-margem",
-   "org": "Portal Contábeis",
-   "what": "IBS e CBS são calculados por fora: manter o preço final sem refazer a conta reduz a margem",
-   "who": "Empresas do regime regular e quem forma preço",
-   "result": "Com alíquota hipotética de 10% e preço fixo de R$ 100, a base cai para R$ 90,91 e o tributo é de R$ 9,09. Subtrair 10% do preço dá o valor errado.",
-   "metric": "Base = preço ÷ 1,10",
-   "when": "20/12/2026",
-   "kind": "imprensa",
-   "story": "O artigo 12 da Lei Complementar 214/2025 tira o IBS e a CBS da própria base de cálculo. No exemplo da matéria, com custo de R$ 70, a margem cai de 30% para cerca de 23% quando o preço final não muda. O destaque na nota mostra o tributo, mas não garante o repasse ao cliente. O que fazer: reconstrua a base de cada produto ou serviço, separe o crédito aproveitável do custo e compare dois cenários com o cliente: manter o preço ou preservar a margem.",
-   "source": { "name": "Portal Contábeis", "url": "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/" }
-  },
-  {
-   "id": "teto-simples-plp-108-parecer",
-   "org": "Câmara dos Deputados",
-   "what": "Parecer do PLP 108/2021 eleva o teto do Simples por etapas até R$ 7 milhões, mas ainda não foi votado",
-   "who": "Empresas do Simples perto do limite",
-   "result": "O texto prevê R$ 5,4 milhões em julho de 2027, R$ 6 milhões em 2028 e R$ 7 milhões em 2029. Hoje o limite continua em R$ 4,8 milhões.",
-   "metric": "Teto segue R$ 4,8 mi",
-   "when": "18/12/2026",
-   "kind": "imprensa",
-   "story": "O parecer preliminar foi apresentado em 17/12 e aguarda o Plenário da Câmara, sem data informada. O ministro da Fazenda estima perda de até R$ 100 bilhões por ano no cenário final de 2029, sem compensação. O relator fala em pouco mais de R$ 20 bilhões. Os sublimites de ICMS, ISS e IBS não sobem automaticamente. O que fazer: use os valores do parecer só em simulações. O enquadramento de janeiro de 2027 segue o limite de R$ 4,8 milhões.",
-   "source": { "name": "Portal Contábeis", "url": "https://www.contabeis.com.br/noticias/81927/teto-do-simples-ministro-estima-impacto-de-ate-r-100-bi-ao-ano/" }
-  },
-  {
-   "id": "nr1-stf-prorroga-suspensao-multas",
+   "id": "toffoli-homologa-cbs-ibs-marco",
    "org": "STF",
-   "what": "Ministro prorroga por 90 dias a suspensão de multas por riscos psicossociais na NR-1",
-   "who": "Empregadores e departamentos de pessoal",
-   "result": "Autuações e multas com base em cinco dispositivos da NR-1 seguem suspensas até março de 2027. A obrigação de gerenciar os riscos continua.",
-   "metric": "Mais 90 dias",
-   "when": "17/12/2026",
+   "what": "Toffoli homologa acordo e CBS, novas alíquotas do IBS e Imposto Seletivo passam para 1º de março de 2027",
+   "who": "Contribuintes da CBS, do IBS e do Imposto Seletivo",
+   "result": "Até lá vale o regime de 31/12/2026. A decisão tem efeito imediato e nacional, mas ainda depende de referendo do Plenário do STF.",
+   "metric": "Começa em 1/3/2027",
+   "when": "21/12/2026",
+   "kind": "oficial",
+   "story": "A decisão é de 21/12 e trata a nova data como excepcional e improrrogável. Segundo a AGU, 2027 será de adaptação e conformidade assistida, sem dispensa das obrigações principais. O que fazer: ajuste os sistemas para manter as regras atuais em janeiro e fevereiro, avise os clientes e acompanhe o referendo no STF e os atos da Receita e do Comitê Gestor sobre as notas fiscais.",
+   "source": { "name": "AGU", "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1" }
+  },
+  {
+   "id": "irpf-lote-residual-consulta-hoje",
+   "org": "Receita Federal",
+   "what": "Consulta ao lote residual do IRPF abre hoje às 9h, com 141.594 restituições",
+   "who": "Pessoas físicas que aguardam restituição",
+   "result": "São R$ 498,5 milhões, com crédito ao longo de 30/12, só em conta do titular da declaração.",
+   "metric": "Paga em 30/12",
+   "when": "22/12/2026",
    "kind": "imprensa",
-   "story": "A decisão é do ministro André Mendonça, relator das ADPFs 1.316, 1.333 e 1.340, e foi assinada em 17/12/2026. O novo prazo começa em 23/12/2026. A medida alcança só o uso desses trechos, na redação da Portaria MTE 1.419/2024, como base para punição. Não é uma suspensão geral da norma. O que fazer: mantenha a identificação e a avaliação dos riscos psicossociais no gerenciamento de riscos dos clientes e não trate o prazo como dispensa.",
-   "source": { "name": "Portal Contábeis", "url": "https://www.contabeis.com.br/noticias/81943/stf-amplia-prazo-sem-multas-por-riscos-psicossociais-na-nr-1/" }
+   "story": "O lote reúne declarações de 2026 entregues fora do prazo, pendências já resolvidas e restituições de anos anteriores. O que fazer: consulte os clientes em Meu Imposto de Renda. Se houver pendência, veja o extrato no e-CAC e retifique. Se o crédito falhar, reagende pelo Banco do Brasil em até um ano.",
+   "source": { "name": "Fenacon", "url": "https://fenacon.org.br/noticias/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-ir-nesta-terca/" }
+  },
+  {
+   "id": "lc-242-cultura-passagens",
+   "org": "Presidência da República",
+   "what": "Lei Complementar 242 tira IRPJ e CSLL de recursos de projetos culturais e muda IBS e CBS em passagens",
+   "who": "Setor cultural, companhias aéreas e Simples Nacional",
+   "result": "A partir de 1/1/2027 não há IRPJ nem CSLL sobre recursos de projetos culturais. Na passagem, vale a alíquota de IBS e CBS da data de emissão.",
+   "metric": "LC 242/2026",
+   "when": "18/12/2026",
+   "kind": "oficial",
+   "story": "A lei também exclui esses recursos da receita bruta do Simples e deixa cultura, audiovisual e esporte fora da redução de benefícios da LC 224/2025. A remuneração dos responsáveis pelo projeto continua tributada. O que fazer: separe na escrituração o recurso do projeto da remuneração e confira o enquadramento antes de fechar 2027.",
+   "source": { "name": "Agência Senado", "url": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais" }
+  },
+  {
+   "id": "lei-15588-lci-lca-csll-bancos",
+   "org": "Presidência da República",
+   "what": "Lei 15.588 cria IR de 5% sobre LCI, LCA, CRI e CRA, eleva CSLL de bancos e cria a Cide-Digital",
+   "who": "Investidores, bancos e grandes plataformas digitais",
+   "result": "IR de 5% na fonte no resgate de aplicações feitas a partir de 2027. CSLL dos bancos vai a 25% e Cide-Digital de 5% começa em abril de 2027.",
+   "metric": "IR de 5% em 2027",
+   "when": "16/12/2026",
+   "kind": "oficial",
+   "story": "A lei foi sancionada sem vetos e também alcança LIG, FII e Fiagro. A Cide-Digital atinge grupos com receita de ao menos R$ 100 milhões no país e 750 milhões de euros no mundo. O que fazer: avise clientes que aplicam em títulos isentos e revise a projeção de caixa de quem é do setor financeiro.",
+   "source": { "name": "Agência Senado", "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos" }
+  },
+  {
+   "id": "it-2026-004-imposto-seletivo",
+   "org": "Portal Nacional da NF-e",
+   "what": "Informe Técnico 2026.004 traz as tabelas do Imposto Seletivo para NF-e e NFC-e",
+   "who": "Empresas com produtos sujeitos ao Imposto Seletivo",
+   "result": "Saem os códigos cClassTribIS, CST-IS e a tabela de NCM. Homologação em 21/1/2027 e produção em 2/2/2027.",
+   "metric": "Produção em 2/2/2027",
+   "when": "18/12/2026",
+   "kind": "imprensa",
+   "story": "As planilhas estão no Portal Nacional da NF-e, em Documentos, Diversos. O cronograma foi divulgado antes da decisão sobre março. O que fazer: cruze o NCM dos produtos dos clientes com a tabela, peça o ajuste ao fornecedor do sistema e programe testes em janeiro.",
+   "source": { "name": "Fenacon", "url": "https://fenacon.org.br/reforma-tributaria/informe-tecnico-divulga-tabelas-do-imposto-seletivo-para-documentos-fiscais-eletronicos" }
   }
  ],
  "agenda": [
-  { "date": "2026-12-21", "what": "PGDAS-D de novembro", "who": "Simples Nacional" },
+  { "date": "2026-12-23", "what": "IOF e IRRF do 2º decêndio de dezembro", "who": "Bancos e fontes pagadoras" },
+  { "date": "2026-12-24", "what": "PIS, Cofins e IPI de novembro", "who": "Pessoas jurídicas e indústria" },
   { "date": "2026-12-30", "what": "DCTFWeb de novembro", "who": "Empregadores e PJ" },
+  { "date": "2026-12-30", "what": "IRPJ, CSLL e carnê-leão de novembro", "who": "PJ por estimativa e pessoas físicas" },
   { "date": "2026-12-30", "what": "DeCripto e DME de novembro", "who": "Quem opera cripto ou espécie" },
   { "date": "2026-12-31", "what": "DOI de novembro", "who": "Cartórios" }
  ],
- "agenda_source": { "name": "Portal Contábeis", "url": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/" }
+ "agenda_source": { "name": "Receita Federal", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro" }
 }
