@@ -1,89 +1,89 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "cases": [
   {
-   "id": "aitrainer-work-39-mil",
-   "who": "Pietro (aitrainer.work, designer de UX)",
-   "what": "Site de carreira para quem ganha dinheiro treinando e avaliando modelos de IA, com vagas, curso e prova paga",
-   "ai": "Ampcode e depois Claude",
-   "result": "Cerca de US$ 39 mil no primeiro ano, sendo US$ 21 mil de outubro a 20 de dezembro. Mais de 700 pessoas contratadas por indicação do site",
-   "metric": "US$ 39 mil em 1 ano",
+   "id": "uvb-76-radio-previsao",
+   "who": "Erik Markus Kannike (Estônia)",
+   "what": "Estudo que prevê as mensagens da UVB-76, a misteriosa rádio militar russa que zumbe há mais de 40 anos",
+   "ai": "Claude Code, Codex e agy",
+   "result": "Previu 8 mensagens dois dias antes de um exercício. Sete foram ao ar a menos de 13 minutos do horário previsto",
+   "metric": "7 de 8 previsões",
    "when": "dez. 2026",
    "verified": "fundador",
-   "story": "Ele cuida da pesquisa com usuários e do desenho, e a IA escreve o código. Rendeu só US$ 783 no primeiro trimestre. A maior parte da receita vem do recrutamento, sem gastar com anúncios. Em novembro ele já contava 18 sites rivais, alguns cópias do dele. A lição: página se copia em dias, mas resultado publicado e confiança não.",
+   "story": "A IA juntou 3.759 mensagens anotadas por radioamadores e escreveu os programas de análise. Ele cruzou tudo com um manual soviético de 1986 e achou uma lista que se repete em ordem. O sentido de cada mensagem continua secreto, e entusiastas criticaram o título, que fala em código quebrado. A lição: publicar a previsão antes do fato vale mais que qualquer explicação depois.",
+   "source": {
+    "name": "100toolkit (blog do autor)",
+    "url": "https://100toolkit.com/blog/uvb-76/"
+   }
+  },
+  {
+   "id": "zavala-churrasco-app",
+   "who": "Joe Zavala (Zavala's Barbecue, Texas)",
+   "what": "App que trocou todas as planilhas do restaurante: estoque, custo da comida, preparo, escalas e eventos",
+   "ai": "Claude Code",
+   "result": "A parte administrativa caiu de cerca de 30 para 2 horas por semana. O custo da comida saiu de 50% para 26% na melhor semana",
+   "metric": "28 h/semana a menos",
+   "when": "jun. 2026",
+   "verified": "fundador",
+   "story": "Ele nunca tinha programado e colocou o app no ar em poucos dias. A meta normal de custo é de 33% a 35%, e os 26% foram um pico. Vale a ressalva: ele também trabalha na consultoria que publicou o caso e teve apoio do diretor de tecnologia dela. A lição: quem conhece a rotina sabe exatamente qual planilha dói mais.",
+   "source": {
+    "name": "evolv Consulting",
+    "url": "https://evolv.consulting/case-studies/from-spreadsheets-to-production-building-a-kitchen-operations-platform-with-claude/"
+   }
+  },
+  {
+   "id": "marketing-vault-appsumo",
+   "who": "Daniel Pope (The Marketing Vault, EUA)",
+   "what": "Ferramentas de IA que guardam os dados de um negócio e montam campanhas de marketing completas",
+   "ai": "Ferramentas de IA (não detalhadas)",
+   "result": "Cerca de US$ 12 mil em vendas brutas por mês em outubro e mais de 320 empresas usando",
+   "metric": "US$ 12 mil/mês",
+   "when": "dez. 2026",
+   "verified": "fundador",
+   "story": "Dono de uma pequena agência, ele transformou o trabalho que fazia à mão em um produto. Fez a primeira versão quase sozinho, em cerca de um mês, por uns US$ 750, e vendeu pela loja AppSumo. O valor é bruto, antes dos custos. A lição: um serviço que você já repetiu para muitos clientes é um bom ponto de partida para um produto.",
    "source": {
     "name": "Indie Hackers",
-    "url": "https://www.indiehackers.com/post/39k-in-the-first-year-of-a-site-that-keeps-getting-copied-lQOx80V6sEUFIU1rMQuR"
+    "url": "https://www.indiehackers.com/post/case-studies/reaching-12k-in-monthly-sales-by-building-with-ai-and-launching-on-appsumo-sdl6mYQYa7uPWk1CC8xn"
    }
   },
   {
-   "id": "bigbean-ingles-japao",
-   "who": "Jay Fujiwara McCaughrean e Mikoto Ando (BigBean)",
-   "what": "App de inglês com IA feito para o mercado japonês, sem dinheiro de investidores",
-   "ai": "IA no próprio app (não detalhada)",
-   "result": "Passou de US$ 1.027 por mês em dezembro de 2025 para US$ 1 milhão de receita anual recorrente em dezembro de 2026",
-   "metric": "US$ 1 milhão/ano",
-   "when": "dez. 2026",
-   "verified": "fundador",
-   "story": "O fundador tinha prometido fechar se não chegasse a US$ 5 mil por mês até dezembro de 2025. Não chegou, mas ele se deu mais dois meses e bateu a meta em fevereiro. Depois focou só no Japão, refez a entrada do app várias vezes e divulgou com mais de 100 criadores. A lição: um mercado só, bem atendido, pode render mais que o mundo todo.",
-   "source": {
-    "name": "ARR Club",
-    "url": "https://www.arr.club/signal/bigbean-hit-1m-arr-bootstrapped-after-nearly-quitting"
-   }
-  },
-  {
-   "id": "lohso-molho-claude",
-   "who": "Lauren Mahurin (Lohso, Nova York)",
-   "what": "Molho de coco que substitui o shoyu, com menos sódio, criado como renda extra e tocado por uma pessoa",
-   "ai": "Claude",
-   "result": "Cerca de US$ 15 mil de receita por mês e venda em mais de 50 lojas. O primeiro estoque acabou em 60 dias",
-   "metric": "US$ 15 mil/mês",
+   "id": "rakazo-agentes-codigo-aberto",
+   "who": "Elie Steinbock (Rakazo)",
+   "what": "App de código aberto em que agentes de IA fazem tarefas com hora marcada",
+   "ai": "Agentes de IA no próprio app",
+   "result": "A receita mensal recorrente passou de US$ 120 para mais de US$ 5 mil em cerca de quatro semanas",
+   "metric": "US$ 5 mil/mês",
    "when": "nov. 2026",
-   "verified": "imprensa",
-   "story": "Ela chama o Claude de primeiro funcionário: ele ajudou a montar processos e a analisar os dados da operação enquanto ela ainda tinha emprego fixo. Seis meses depois do lançamento, largou o emprego. Não foi barato: ela investiu cerca de US$ 80 mil, e o valor mensal é receita, não lucro. A lição: IA também ajuda negócio físico, não só aplicativo.",
-   "source": {
-    "name": "Entrepreneur",
-    "url": "https://www.entrepreneur.com/side-hustle/claude-was-my-first-employee-her-tasty-side-hustle-sold-out-fast-and-makes-15000-a-month"
-   }
-  },
-  {
-   "id": "openii-rom-apple-iie",
-   "who": "justanother (usuário do Hacker News)",
-   "what": "Versão livre do programa interno do Apple IIe, computador dos anos 80, para emuladores e placas novas",
-   "ai": "Duas instâncias do Claude",
-   "result": "Cerca de uma semana de trabalho e 99,7% de compatibilidade, medida com quase 2 mil discos em emulação",
-   "metric": "99,7% em 1 semana",
-   "when": "dez. 2026",
    "verified": "fundador",
-   "story": "Um Claude media o comportamento do programa original. O outro escrevia o novo sem ver o original, só com manuais públicos e essas medições. Parte do BASIC veio de código que a Microsoft liberou. Há debate: leitores lembram que o modelo pode ter visto o código antigo no treino. A lição: separar quem testa de quem escreve dá um alvo claro para a IA.",
+   "story": "Qualquer pessoa pode instalar o app de graça no próprio computador. Quem não quer ter esse trabalho paga a partir de US$ 15 por mês pela versão hospedada. O número vem de um post do fundador e não foi conferido por terceiros. A lição: o código aberto traz confiança e divulgação, e a comodidade é o que se vende.",
    "source": {
-    "name": "Hacker News",
-    "url": "https://news.ycombinator.com/item?id=50936289"
+    "name": "Indie Hackers",
+    "url": "https://www.indiehackers.com/post/numbers/an-open-source-ai-agent-app-says-its-mrr-went-from-120-to-over-5k-in-a-month-XloVSrMxZEkHGrTLGUP6"
    }
   },
   {
-   "id": "claude-rolamento-audio",
-   "who": "Dono de carro (usuário do Reddit)",
-   "what": "Gravou dois minutos do barulho do carro andando e pediu para a IA descobrir o defeito",
+   "id": "tv-antiga-esp32-claude",
+   "who": "Quentin Santos (engenheiro de software)",
+   "what": "Uma TV antiga, sem internet, que passou a comandar filmes, jogos e uma lareira virtual pelo controle remoto",
    "ai": "Claude Opus 5.5",
-   "result": "Em cerca de 18 minutos a IA apontou um rolamento de roda traseira. No dia seguinte, um mecânico chegou ao mesmo diagnóstico",
-   "metric": "Defeito em 18 min",
-   "when": "dez. 2026",
-   "verified": "imprensa",
-   "story": "A IA transformou o áudio em espectrograma, uma imagem das frequências do som, e procurou o padrão do ruído. O dono não trocou nada antes de ouvir um profissional. É um caso só, e barulho de rolamento é conhecido dos mecânicos. A lição: a IA serve bem como primeira opinião, com um especialista para confirmar.",
+   "result": "Cerca de 10 horas de trabalho no total, com uma plaquinha ESP32 e um sensor infravermelho ligados ao computador",
+   "metric": "Pronto em 10 horas",
+   "when": "nov. 2026",
+   "verified": "fundador",
+   "story": "A IA identificou o código de cada botão do controle e escreveu os programas que abrem tudo no computador ligado à TV. A maior parte do tempo foi para configurar emuladores de jogos. Ele avisa que o Claude deixou erros óbvios e precisou de supervisão. A lição: às vezes o aparelho velho só precisa de uma peça barata e de um bom programa.",
    "source": {
-    "name": "Tom's Hardware",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis"
+    "name": "Blog de Quentin Santos",
+    "url": "https://qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough/"
    }
   }
  ],
  "idea": {
-  "title": "Site de vagas para uma profissão só",
-  "from": "aitrainer-work-39-mil",
-  "pitch": "Um site de vagas remotas para um nicho, como tradutores ou designers. A IA ajuda a juntar e resumir as vagas. A renda vem de programas de indicação e de um guia pago.",
+  "title": "Programa livre hospedado para um nicho",
+  "from": "rakazo-agentes-codigo-aberto",
+  "pitch": "Escolha um programa de código aberto útil, como agenda ou controle de estoque, e venda pronto para usar: instalado, em português e com backup. O cliente paga por mês para não cuidar de nada.",
   "effort": "médio",
-  "cost": "R$ 120 a R$ 250 por mês",
-  "first_step": "Escolha uma profissão que você conhece, liste 30 vagas remotas reais e veja quais empresas pagam por indicação de candidatos.",
-  "why_now": "Listas genéricas feitas por IA se multiplicam. Um site pequeno, revisado por gente e com resultados públicos se destaca."
+  "cost": "R$ 100 a R$ 300 por mês",
+  "first_step": "Escolha um programa cuja licença permita uso comercial, instale em um servidor e ofereça 30 dias grátis a cinco negócios do mesmo ramo.",
+  "why_now": "A IA ajuda uma pessoa só a instalar, traduzir e manter o sistema, um trabalho que antes pedia uma equipe técnica."
  }
 }
