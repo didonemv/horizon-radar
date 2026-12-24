@@ -1,89 +1,89 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "cases": [
   {
-   "id": "uvb-76-radio-previsao",
-   "who": "Erik Markus Kannike (Estônia)",
-   "what": "Estudo que prevê as mensagens da UVB-76, a misteriosa rádio militar russa que zumbe há mais de 40 anos",
-   "ai": "Claude Code, Codex e agy",
-   "result": "Previu 8 mensagens dois dias antes de um exercício. Sete foram ao ar a menos de 13 minutos do horário previsto",
-   "metric": "7 de 8 previsões",
-   "when": "dez. 2026",
-   "verified": "fundador",
-   "story": "A IA juntou 3.759 mensagens anotadas por radioamadores e escreveu os programas de análise. Ele cruzou tudo com um manual soviético de 1986 e achou uma lista que se repete em ordem. O sentido de cada mensagem continua secreto, e entusiastas criticaram o título, que fala em código quebrado. A lição: publicar a previsão antes do fato vale mais que qualquer explicação depois.",
+   "id": "jeep-1994-emissoes",
+   "who": "Muhammad Zulali (Califórnia, EUA)",
+   "what": "Conexão caseira entre um Jeep Cherokee de 1994 e um notebook, para descobrir por que ele reprovava na inspeção",
+   "ai": "Claude e Codex",
+   "result": "O carro passou no teste de emissões com cerca de US$ 15 em peças. Cada nova tentativa às cegas custava quase US$ 100",
+   "metric": "US$ 15 em peças",
+   "when": "nov. 2026",
+   "verified": "imprensa",
+   "story": "Uma plaquinha de US$ 3 ligou o computador antigo do carro ao notebook. O Claude leu os dados do motor durante os testes na rua, e o Codex escreveu o código que roda junto com o programa de fábrica. Ele diz que só fez a fiação e dirigiu. Leitores alertam que o ajuste pode esconder uma peça gasta. A lição: medir antes de mexer sai mais barato que tentar no escuro.",
    "source": {
-    "name": "100toolkit (blog do autor)",
-    "url": "https://100toolkit.com/blog/uvb-76/"
+    "name": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-owner-hacks-32-year-old-car-with-claude-ai-to-pass-california-smog-tests-enthusiast-reverse-engineered-the-ancient-ecu-for-diagnostics-and-control"
    }
   },
   {
-   "id": "zavala-churrasco-app",
-   "who": "Joe Zavala (Zavala's Barbecue, Texas)",
-   "what": "App que trocou todas as planilhas do restaurante: estoque, custo da comida, preparo, escalas e eventos",
+   "id": "advent-arcade-24-jogos",
+   "who": "Joe Burns (Reformed IT, Reino Unido)",
+   "what": "Calendário de Natal com 24 joguinhos retrô, um por dia, com ranking e partidas entre colegas de trabalho",
    "ai": "Claude Code",
-   "result": "A parte administrativa caiu de cerca de 30 para 2 horas por semana. O custo da comida saiu de 50% para 26% na melhor semana",
-   "metric": "28 h/semana a menos",
-   "when": "jun. 2026",
-   "verified": "fundador",
-   "story": "Ele nunca tinha programado e colocou o app no ar em poucos dias. A meta normal de custo é de 33% a 35%, e os 26% foram um pico. Vale a ressalva: ele também trabalha na consultoria que publicou o caso e teve apoio do diretor de tecnologia dela. A lição: quem conhece a rotina sabe exatamente qual planilha dói mais.",
-   "source": {
-    "name": "evolv Consulting",
-    "url": "https://evolv.consulting/case-studies/from-spreadsheets-to-production-building-a-kitchen-operations-platform-with-claude/"
-   }
-  },
-  {
-   "id": "marketing-vault-appsumo",
-   "who": "Daniel Pope (The Marketing Vault, EUA)",
-   "what": "Ferramentas de IA que guardam os dados de um negócio e montam campanhas de marketing completas",
-   "ai": "Ferramentas de IA (não detalhadas)",
-   "result": "Cerca de US$ 12 mil em vendas brutas por mês em outubro e mais de 320 empresas usando",
-   "metric": "US$ 12 mil/mês",
+   "result": "24 jogos prontos em cerca de dois dias. Pela conta dele, o uso da IA equivale a £4,57 da assinatura que a empresa já pagava",
+   "metric": "24 jogos em 2 dias",
    "when": "dez. 2026",
    "verified": "fundador",
-   "story": "Dono de uma pequena agência, ele transformou o trabalho que fazia à mão em um produto. Fez a primeira versão quase sozinho, em cerca de um mês, por uns US$ 750, e vendeu pela loja AppSumo. O valor é bruto, antes dos custos. A lição: um serviço que você já repetiu para muitos clientes é um bom ponto de partida para um produto.",
+   "story": "O presidente da empresa de informática fez tudo sozinho, sem agência nem seus engenheiros. Ele pedia em linguagem comum, jogava no celular e dizia o que estava ruim. A IA criou até robôs jogadores para acertar a dificuldade. O texto não diz quantas pessoas jogaram. A lição: ter as regras da marca por escrito fez os jogos saírem com a cara da empresa.",
    "source": {
-    "name": "Indie Hackers",
-    "url": "https://www.indiehackers.com/post/case-studies/reaching-12k-in-monthly-sales-by-building-with-ai-and-launching-on-appsumo-sdl6mYQYa7uPWk1CC8xn"
+    "name": "Reformed IT",
+    "url": "https://reformed-it.co.uk/how-we-built-advent-arcade-with-claude-code/"
    }
   },
   {
-   "id": "rakazo-agentes-codigo-aberto",
-   "who": "Elie Steinbock (Rakazo)",
-   "what": "App de código aberto em que agentes de IA fazem tarefas com hora marcada",
-   "ai": "Agentes de IA no próprio app",
-   "result": "A receita mensal recorrente passou de US$ 120 para mais de US$ 5 mil em cerca de quatro semanas",
-   "metric": "US$ 5 mil/mês",
-   "when": "nov. 2026",
-   "verified": "fundador",
-   "story": "Qualquer pessoa pode instalar o app de graça no próprio computador. Quem não quer ter esse trabalho paga a partir de US$ 15 por mês pela versão hospedada. O número vem de um post do fundador e não foi conferido por terceiros. A lição: o código aberto traz confiança e divulgação, e a comodidade é o que se vende.",
+   "id": "laper-roteiristas",
+   "who": "Zhao Chunxiang (Laper, China)",
+   "what": "Editor de roteiros de cinema e TV que cuida do formato da página e sugere pequenos trechos",
+   "ai": "Claude Code",
+   "result": "US$ 39,8 mil de receita mensal recorrente e 1.321 assinaturas ativas, com pagamentos conferidos na Stripe",
+   "metric": "US$ 39,8 mil/mês",
+   "when": "dez. 2026",
+   "verified": "verificado",
+   "story": "Ele trabalhou em um estúdio de cinema e diz que o Claude Code escreveu todas as mais de 100 mil linhas do programa. Começou sozinho e hoje tem uma equipe pequena. Nem tudo sobe: em novembro a receita recorrente era de US$ 51 mil, e o negócio está à venda. A lição: a ferramenta nasceu da parte chata de uma profissão que ele conhecia por dentro.",
    "source": {
-    "name": "Indie Hackers",
-    "url": "https://www.indiehackers.com/post/numbers/an-open-source-ai-agent-app-says-its-mrr-went-from-120-to-over-5k-in-a-month-XloVSrMxZEkHGrTLGUP6"
+    "name": "TrustMRR",
+    "url": "https://trustmrr.com/startup/laper"
    }
   },
   {
-   "id": "tv-antiga-esp32-claude",
-   "who": "Quentin Santos (engenheiro de software)",
-   "what": "Uma TV antiga, sem internet, que passou a comandar filmes, jogos e uma lareira virtual pelo controle remoto",
-   "ai": "Claude Opus 5.5",
-   "result": "Cerca de 10 horas de trabalho no total, com uma plaquinha ESP32 e um sensor infravermelho ligados ao computador",
-   "metric": "Pronto em 10 horas",
-   "when": "nov. 2026",
-   "verified": "fundador",
-   "story": "A IA identificou o código de cada botão do controle e escreveu os programas que abrem tudo no computador ligado à TV. A maior parte do tempo foi para configurar emuladores de jogos. Ele avisa que o Claude deixou erros óbvios e precisou de supervisão. A lição: às vezes o aparelho velho só precisa de uma peça barata e de um bom programa.",
+   "id": "mirr-conteudo-coreia",
+   "who": "Dylan Park (Mirr, Coreia do Sul)",
+   "what": "Agente de IA que acha ideias para um negócio e as transforma em posts, carrosséis e vídeos",
+   "ai": "Agente de IA próprio",
+   "result": "Recebeu cerca de US$ 59,4 mil em novembro, 2,6 vezes o valor de setembro",
+   "metric": "US$ 59,4 mil em nov.",
+   "when": "dez. 2026",
+   "verified": "verificado",
+   "story": "Ele criou o agente para fazer o marketing no lugar dele. A receita dobrava todo mês até abril, ficou parada por cinco meses e voltou a crescer em outubro. O valor soma tudo o que entrou no mês, inclusive planos anuais pagos de uma vez. A lição: meses parados não são o fim, e o primeiro cliente do produto pode ser você.",
    "source": {
-    "name": "Blog de Quentin Santos",
-    "url": "https://qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough/"
+    "name": "Indie Hackers",
+    "url": "https://www.indiehackers.com/post/numbers/mirr-doubled-stalled-for-five-months-then-took-off-again-mZgmj11l702Mz2Sx7ouj"
+   }
+  },
+  {
+   "id": "el-gato-8-mil-prints",
+   "who": "El Gato (Rodrigo Fernandes, Brasil)",
+   "what": "Super Hero, um jogo de batalha criado ao vivo por um streamer que diz ter conhecimento zero de programação",
+   "ai": "Claude",
+   "result": "Ele diz que deixou a IA trabalhando de madrugada e acordou com 8 mil fotos de tela, 5.966 delas do mesmo rato",
+   "metric": "8 mil prints",
+   "when": "dez. 2026",
+   "verified": "imprensa",
+   "story": "A ordem era trabalhar sempre, não parar e não fazer perguntas. Em outro dia, ele pediu para tirar o que pesava no jogo e a IA removeu a cidade inteira. Os números variam: outra IA estimou cerca de 5.600 fotos. O jogo segue em teste. A lição: dê uma tarefa com fim, guarde cópias e peça a lista antes de autorizar o corte.",
+   "source": {
+    "name": "ANTI/HYPE",
+    "url": "https://antihype.com.br/c/ia/el-gato-banido-claude-8-mil-prints-apagou-cidade/"
    }
   }
  ],
  "idea": {
-  "title": "Programa livre hospedado para um nicho",
-  "from": "rakazo-agentes-codigo-aberto",
-  "pitch": "Escolha um programa de código aberto útil, como agenda ou controle de estoque, e venda pronto para usar: instalado, em português e com backup. O cliente paga por mês para não cuidar de nada.",
+  "title": "Calendário de joguinhos para empresas",
+  "from": "advent-arcade-24-jogos",
+  "pitch": "Monte uma coleção de joguinhos simples com ranking e alugue para lojas e empresas em datas como Páscoa, Dia das Mães e Natal. A base é a mesma: só mudam as cores, a marca e o prêmio.",
   "effort": "médio",
-  "cost": "R$ 100 a R$ 300 por mês",
-  "first_step": "Escolha um programa cuja licença permita uso comercial, instale em um servidor e ofereça 30 dias grátis a cinco negócios do mesmo ramo.",
-  "why_now": "A IA ajuda uma pessoa só a instalar, traduzir e manter o sistema, um trabalho que antes pedia uma equipe técnica."
+  "cost": "R$ 100 a R$ 250 por mês",
+  "first_step": "Crie três jogos que funcionem bem no celular, com a marca de uma loja conhecida sua, e ofereça um teste grátis de uma semana.",
+  "why_now": "A IA já faz um joguinho em minutos, e ainda dá tempo de preparar a Páscoa e o Dia das Mães de 2027."
  }
 }
