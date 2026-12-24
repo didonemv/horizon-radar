@@ -1,86 +1,62 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "cases": [
   {
-   "id": "dino-destaque-adiamento-plenario",
-   "org": "STF",
-   "what": "Adiamento da CBS para março segue valendo, mas referendo vai ao Plenário físico do STF",
-   "who": "Contribuintes da CBS, do IBS e do Imposto Seletivo",
-   "result": "Dino pediu destaque e o julgamento vai recomeçar em data ainda não marcada. Até a conclusão, vale a decisão de Toffoli, com início em 1º de março de 2027.",
-   "metric": "Sem data no Plenário",
-   "when": "21/12/2026",
-   "kind": "imprensa",
-   "story": "O pedido de destaque interrompeu o julgamento virtual da ADI 8.053. Fenacon e CFC foram admitidos como amigos da corte. O que fazer: mantenha PIS, Cofins e as regras atuais em janeiro e fevereiro, siga preparando os sistemas para março e avise os clientes de que o referendo ainda está pendente.",
-   "source": { "name": "Fenacon", "url": "https://fenacon.org.br/noticias/stf-admite-fenacon-e-cfc-em-acao-sobre-a-reforma-tributaria-do-consumo/" }
-  },
-  {
-   "id": "mei-perdao-dividas-pgfn-faq",
-   "org": "PGFN",
-   "what": "Perdão da dívida de INSS do MEI será automático a partir de 1º de janeiro",
-   "who": "MEIs e ex-MEIs com DAS em atraso",
-   "result": "Cancela 100% da contribuição previdenciária vencida até 13/10/2026, com juros e multa. ICMS e ISS continuam devidos.",
-   "metric": "Baixa em 1/1/2027",
-   "when": "1/1/2027",
+   "id": "salario-minimo-1743-decreto-13219",
+   "org": "Presidência da República",
+   "what": "Decreto fixa o salário mínimo de 2027 em R$ 1.743",
+   "who": "Empregadores, departamento pessoal, MEIs e segurados",
+   "result": "Vale a partir de 1º de janeiro de 2027. O valor diário é de R$ 58,10 e o valor por hora é de R$ 8,30.",
+   "metric": "R$ 1.743 em 2027",
+   "when": "23/12/2026",
    "kind": "oficial",
-   "story": "Quem continuar MEI precisa pagar em dia as contribuições dos seis meses seguintes, senão a dívida volta. Quem discute o débito na Justiça precisa desistir da ação e pedir o benefício. O que fazer: levante os clientes MEI com atraso, confira o extrato em janeiro e controle os DAS do primeiro semestre.",
-   "source": { "name": "PGFN", "url": "https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei" }
+   "story": "O Decreto 13.219 saiu em edição extra do Diário Oficial. O valor por hora muda de novo, para R$ 8,72, em 16 de dezembro de 2027. O que fazer: atualize os parâmetros da folha, do pró-labore mínimo e do DAS-MEI antes de fechar janeiro e revise os pisos abaixo do novo valor.",
+   "source": { "name": "Planalto", "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm" }
   },
   {
-   "id": "ebef-confirmacao-anual-31-12",
+   "id": "transacao-editais-9-10-prazo-30-12",
    "org": "Receita Federal",
-   "what": "Confirmação anual do e-BEF, o formulário de beneficiários finais, vence em 31 de dezembro",
-   "who": "Entidades já obrigadas ao e-BEF",
-   "result": "Sem alteração no ano, é preciso confirmar os dados até 31/12. Quem não informar fica com o CNPJ suspenso e sujeito a multa por atraso.",
-   "metric": "Prazo 31/12",
+   "what": "Adesão à transação dos Editais 9 e 10 de 2026 termina em 30 de dezembro",
+   "who": "Pessoas e empresas com débitos em contencioso administrativo",
+   "result": "Permite pagar débitos federais em discussão administrativa com os descontos previstos nos editais, inclusive contribuições previdenciárias recolhidas em Darf.",
+   "metric": "Prazo 30/12",
+   "when": "30/12/2026",
+   "kind": "imprensa",
+   "story": "O prazo já foi prorrogado uma vez e cai na próxima quarta-feira. O que fazer: liste os clientes com processos em discussão na esfera administrativa, confira no edital os limites e os descontos de cada modalidade e faça o pedido sem deixar para o último dia.",
+   "source": { "name": "Fenacon", "url": "https://fenacon.org.br/noticias/receita-federal-prorroga-prazo-para-adesao-a-editais-de-transacao-tributaria-ate-30-de-dezembro/" }
+  },
+  {
+   "id": "cgsn-199-ajuste-ibs-cbs-simples",
+   "org": "Comitê Gestor do Simples",
+   "what": "Simples terá de corrigir a apuração de IBS e CBS quando faltarem dados nos documentos fiscais",
+   "who": "Micro e pequenas empresas do Simples Nacional",
+   "result": "A empresa ajusta a apuração assistida se o documento tiver dado ausente, incompleto, errado ou inconsistente. A Resolução CGSN 199 vale a partir de 2027.",
+   "metric": "Vale em 1/1/2027",
    "when": "22/12/2026",
    "kind": "imprensa",
-   "story": "O envio é feito pela matriz. Mudanças nos beneficiários têm prazo próprio de 30 dias. O que fazer: separe os clientes obrigados pela IN RFB 2.290/2025, confirme os dados antes do recesso e guarde o recibo. Veja também quem passa a ser obrigado em 2027.",
-   "source": { "name": "Fenacon", "url": "https://fenacon.org.br/noticias/entrega-do-e-bef-vence-no-fim-do-ano-confira-regras-prazos-e-empresas-dispensadas/" }
+   "story": "Quem sair do MEI em 2027, ou tiver a opção confirmada com efeito retroativo, usa a primeira faixa do anexo até informar os 12 meses anteriores. No fator r, o índice provisório é 0,28. O que fazer: revise o cadastro e a emissão de notas dos clientes e marque os períodos que precisarão de ajuste.",
+   "source": { "name": "Portal Contábeis", "url": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/" }
   },
   {
-   "id": "mei-teto-110-mil-excesso-2026",
-   "org": "Congresso Nacional",
-   "what": "Teto do MEI vai a R$ 110 mil em 2027, mas excesso em 2026 segue a regra atual",
-   "who": "MEIs que passaram de R$ 81 mil em 2026",
-   "result": "Excesso de até 20% paga DAS complementar. Acima de 20%, o desenquadramento retroage ao início do ano ou à abertura, com juros e multa.",
-   "metric": "Teto 2026: R$ 81 mil",
-   "when": "23/12/2026",
-   "kind": "imprensa",
-   "story": "A LC 238/2026 não anistia o excesso de 2026. O retorno ao MEI em 2027 ainda depende de regulamentação do Comitê Gestor do Simples. O que fazer: some o faturamento de 2026 de cada MEI agora e, se passou de R$ 97,2 mil (limite proporcional para quem abriu no ano), já calcule os tributos do Simples desde o início.",
-   "source": { "name": "Fenacon", "url": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/" }
-  },
-  {
-   "id": "licenca-paternidade-10-dias-2027",
-   "org": "Lei 15.371/2026",
-   "what": "Licença-paternidade sobe de 5 para 10 dias a partir de janeiro de 2027",
-   "who": "Empregadores, departamento pessoal e segurados",
-   "result": "São 10 dias em 2027 e 15 em 2028. Para empregados, a empresa paga o salário-paternidade e é reembolsada pelo INSS.",
-   "metric": "10 dias em 2027",
-   "when": "23/12/2026",
-   "kind": "imprensa",
-   "story": "Há proteção contra dispensa sem justa causa do início da licença até um mês após o fim. O empregado deve avisar com 30 dias de antecedência. O que fazer: ajuste a folha e as rotinas do eSocial, atualize o aviso interno e oriente os clientes sobre o reembolso e a estabilidade.",
-   "source": { "name": "Fenacon", "url": "https://fenacon.org.br/noticias/licenca-paternidade-sera-ampliada-para-10-dias-a-partir-de-janeiro-de-2027/" }
-  },
-  {
-   "id": "simples-revisao-fica-para-2027",
-   "org": "Câmara dos Deputados",
-   "what": "Revisão do Simples Nacional fica para 2027, diz presidente da Câmara",
-   "who": "Micro e pequenas empresas do Simples",
-   "result": "A atualização do regime, em discussão no PLP 108/2021, volta à pauta no ano que vem e depende de compensação fiscal.",
-   "metric": "Teto só em 2027",
+   "id": "cosit-198-sudene-adicional-irpj",
+   "org": "Receita Federal",
+   "what": "Adicional de 10% do IRPJ fica fora do cálculo do reinvestimento na área da Sudene",
+   "who": "Empresas com incentivo de reinvestimento na Sudene",
+   "result": "O incentivo de 30% é calculado sobre o imposto devido com base no lucro da exploração, sem o adicional.",
+   "metric": "Sem o adicional",
    "when": "22/12/2026",
    "kind": "imprensa",
-   "story": "Hugo Motta disse que não levará proposta ao Plenário sem garantia fiscal. O que fazer: não conte com novos limites do Simples no planejamento de 2027. Revise o enquadramento dos clientes pelas regras em vigor.",
-   "source": { "name": "Fenacon", "url": "https://fenacon.org.br/noticias/discussao-sobre-mudancas-no-simples-nacional-ficara-para-2027-afirma-presidente-da-camara/" }
+   "story": "A Solução de Consulta Cosit 198/2026 confirma o entendimento já adotado em 2015. O que fazer: confira a memória de cálculo do incentivo e os valores informados na Dirbi antes do fechamento do ano.",
+   "source": { "name": "Fenacon", "url": "https://fenacon.org.br/noticias/receita-federal-esclarece-que-adicional-do-irpj-nao-entra-na-base-de-calculo-de-incentivo-para-reinvestimento-na-area-da-sudene/" }
   }
  ],
  "agenda": [
-  { "date": "2026-12-23", "what": "IOF e IRRF do 2º decêndio de dezembro", "who": "Bancos e fontes pagadoras" },
   { "date": "2026-12-24", "what": "PIS, Cofins e IPI de novembro", "who": "Pessoas jurídicas e indústria" },
-  { "date": "2026-12-30", "what": "DCTFWeb de novembro", "who": "Empregadores e PJ" },
-  { "date": "2026-12-30", "what": "IRPJ, CSLL e carnê-leão de novembro", "who": "PJ por estimativa e pessoas físicas" },
+  { "date": "2026-12-30", "what": "DCTFWeb de novembro", "who": "Pessoas jurídicas e físicas" },
+  { "date": "2026-12-30", "what": "IRPJ, CSLL e carnê-leão", "who": "PJ e pessoas físicas" },
   { "date": "2026-12-30", "what": "DeCripto e DME de novembro", "who": "Quem opera cripto ou espécie" },
-  { "date": "2026-12-31", "what": "DOI de novembro", "who": "Cartórios" }
+  { "date": "2026-12-30", "what": "Parcelamentos federais e do Simples", "who": "Quem tem parcelamento ativo" },
+  { "date": "2026-12-31", "what": "DOI de novembro", "who": "Obrigados à DOI" }
  ],
  "agenda_source": { "name": "Receita Federal", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro" }
 }
