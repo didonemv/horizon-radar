@@ -1,89 +1,104 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "cases": [
   {
-   "id": "nordpolgruss-papai-noel",
-   "who": "Jette (Nordpolgruß, Alemanha)",
-   "what": "Vídeo do Papai Noel feito com IA, que chama a criança pelo nome e elogia o que ela conquistou no ano",
-   "ai": "OpenAI",
-   "result": "US$ 21,8 mil em 30 dias, com pagamentos conferidos na Stripe. O total desde novembro é de US$ 26,4 mil",
-   "metric": "US$ 21,8 mil/30 dias",
-   "when": "dez. 2026",
-   "verified": "verificado",
-   "story": "Os pais preenchem um formulário e recebem o vídeo por e-mail em minutos, por € 19,90. Uma ligação do Papai Noel custa mais € 4,99. É uma pessoa só, sem assinatura, com anúncios nas redes sociais. O valor é receita: o gasto com anúncios não foi divulgado. A lição: um momento especial, com prazo certo, vende sem mensalidade.",
-   "source": {
-    "name": "TrustMRR",
-    "url": "https://trustmrr.com/startup/nordpolgruss"
-   }
-  },
-  {
-   "id": "wikimile-festival-cartas",
-   "who": "Eric Khun (Wikimile, Taiwan)",
-   "what": "Jogo que transforma artigos da Wikipédia em cartas secretas no mapa: para ganhar uma, é preciso ir até o lugar",
-   "ai": "Claude",
-   "result": "535 pessoas usaram o app em um fim de semana de festival e pegaram mais de 1.400 cartas de artistas",
-   "metric": "535 jogadores na festa",
+   "id": "muro-de-berlim-3d",
+   "who": "Mack Grenfell (blog pessoal)",
+   "what": "Trecho do Muro de Berlim refeito em 3D na internet, a partir de fotos tiradas em junho de 1984",
+   "ai": "GPT-6.3 Astra",
+   "result": "A IA achou as sobreposições em 906 fotos de arquivo. Elas formam 131 panoramas, que somam 5,3 km de muro",
+   "metric": "5,3 km de muro em 3D",
    "when": "dez. 2026",
    "verified": "fundador",
-   "story": "Ele lançou o app na semana em que ia a um festival de música na Tailândia e criou um modo secreto com os artistas do evento. O Claude cruzou imagens de satélite e mapas de anos anteriores para achar os palcos, e corrigiu erros durante a festa. Ele ainda não sabe que rumo o app vai tomar. A lição: leve o produto aonde o público já está reunido.",
+   "story": "As fotos são de Philipp J. Bösel e Burkhard Maus e estão no Arquivo Federal da Alemanha. O autor conferiu os encaixes seguindo a tinta e as emendas do concreto. Ele avisa que há dúvidas: sem as junções incertas, o total cai para 2,95 km. A lição: a IA faz a busca cansativa, mas a pessoa confere e mostra o que não é certo.",
    "source": {
-    "name": "Hacker News",
-    "url": "https://news.ycombinator.com/item?id=51034656"
+    "name": "Blog de Mack Grenfell",
+    "url": "https://mackgrenfell.com/writing/berlin-wall"
    }
   },
   {
-   "id": "bookwitch-romancistas",
-   "who": "Fabien Boco (BookWitch, França)",
-   "what": "Estúdio de escrita para romancistas que guarda personagens e enredo e mostra cada mudança sugerida pela IA",
-   "ai": "IA de escrita no produto",
-   "result": "US$ 7,7 mil em 30 dias e 275 assinaturas ativas, com pagamentos conferidos na Stripe",
-   "metric": "US$ 7,7 mil/30 dias",
-   "when": "dez. 2026",
-   "verified": "verificado",
-   "story": "Uma pessoa só cuida do produto, criado em 2023 e sem investidores. A receita mensal recorrente é de US$ 3,8 mil; o resto do mês pode vir de planos anuais ou vitalícios. O site atrai escritores com ferramentas grátis e textos no blog. A lição: a IA que lembra da história toda resolve o que um chat comum esquece.",
+   "id": "pastacraft-molho-massa",
+   "who": "Christine Messier (Pastacraft, EUA)",
+   "what": "Marca de misturas para molho de massa, criada como renda extra em janeiro de 2026",
+   "ai": "Claude e ChatGPT",
+   "result": "Mais de US$ 20 mil de receita em 30 dias, segundo a fundadora, com investimento inicial de cerca de US$ 1.600",
+   "metric": "US$ 20 mil/30 dias",
+   "when": "nov. 2026",
+   "verified": "imprensa",
+   "story": "A primeira venda veio 32 dias depois da ideia. A IA ajuda a montar a loja virtual, criar conteúdo e organizar informações. A extensão do Claude no navegador cuida do contato com possíveis compradores e dos retornos. O valor é receita, não lucro. A lição: teste cedo com clientes que pagam e procure a imprensa local antes de gastar com anúncios.",
    "source": {
-    "name": "TrustMRR",
-    "url": "https://trustmrr.com/startup/bookwitch"
+    "name": "Entrepreneur",
+    "url": "https://www.entrepreneur.com/side-hustle/she-started-a-side-hustle-to-save-time-in-the-kitchen-it-made-over-20k-in-30-days"
    }
   },
   {
-   "id": "amplificador-2014-firmware",
-   "who": "Ju (blog pessoal)",
-   "what": "Programa interno novo para um amplificador de 2014, que passou a obedecer à automação da casa",
-   "ai": "Claude Code",
-   "result": "O aparelho ganhou volume exato, Bluetooth direto e aviso de estado, após cerca de 30 regravações em uma semana",
-   "metric": "30 testes em 1 semana",
+   "id": "scissortail-preco-certo",
+   "who": "Lucas Richert (Scissortail, EUA)",
+   "what": "Bombeiro que toca sozinho uma empresa de controle de pragas e usou IA para rever seus preços",
+   "ai": "Claude",
+   "result": "O serviço avulso em casa grande subiu de até US$ 159 para US$ 225. O primeiro cliente aceitou na hora",
+   "metric": "De US$ 159 a US$ 225",
    "when": "nov. 2026",
    "verified": "fundador",
-   "story": "A última atualização oficial era de 2015. O Claude analisou o programa original, que não tinha proteção, e escreveu as mudanças. O dono levava o pendrive até o aparelho, e cada teste durava uns 10 minutos. Um dos ajustes chegou a tirar o amplificador da rede. Ele avisa que só testou no dele. A lição: antes de mexer, prove que dá para voltar ao original.",
+   "story": "Ele colocou os custos fixos no Claude e viu que cobrava pouco. A empresa fatura cerca de US$ 200 mil por ano, quase tudo por indicação. Na conversa, ele também percebeu que nunca tinha voltado a falar com uns 600 clientes antigos. A lição: antes de buscar cliente novo, confira o preço e a lista que você já tem.",
    "source": {
-    "name": "Blog do Ju",
-    "url": "https://blog.ju.wtf/2026/11/taking-back-control-of-my-amp/"
+    "name": "Pest Control Millionaires",
+    "url": "https://pestcontrolmillionaires.com/lucas-richert-on-the-600-past-customers-he-never-called-back/"
    }
   },
   {
-   "id": "14-apps-8-dias-zero",
-   "who": "balgyeon (criador independente)",
-   "what": "Catorze apps pequenos em oito dias, de enfeites de Natal com fotos a lista de desejos para o Papai Noel",
+   "id": "immo1-corretores-franca",
+   "who": "Matthieu Dureuil (Immo1, França)",
+   "what": "Site de notícias locais para corretores de imóveis, com artigos prontos e um assistente de IA próprio",
+   "ai": "OpenAI",
+   "result": "US$ 12 mil em 30 dias, com pagamentos conferidos na Stripe. O total já recebido é de US$ 26,5 mil",
+   "metric": "US$ 12 mil/30 dias",
+   "when": "dez. 2026",
+   "verified": "verificado",
+   "story": "O corretor recebe um site com 25 artigos no lançamento e mais dois por mês. A equipe tem de duas a cinco pessoas e não tem investidores. A receita recorrente é bem menor, de US$ 1,3 mil por mês com 23 assinaturas, e a página não explica a diferença. A lição: escolha uma profissão só e entregue o serviço pronto, não mais uma ferramenta.",
+   "source": {
+    "name": "TrustMRR",
+    "url": "https://trustmrr.com/startup/immo1"
+   }
+  },
+  {
+   "id": "hyundai-2011-tela-nova",
+   "who": "Suoliman (projeto aberto no GitHub)",
+   "what": "Tela original de um Hyundai 2011 com novo menu, tocador de música, mapa sem internet e carro em 3D",
    "ai": "Assistente de código com IA",
-   "result": "Receita zero. Foram 84 visitantes em sete dias, somando os 11 apps com medição. O melhor teve 15",
-   "metric": "14 apps, US$ 0",
+   "result": "Quem fez não programa. O projeto virou um guia aberto em oito partes, com 86 estrelas no GitHub",
+   "metric": "86 estrelas no GitHub",
+   "when": "2026",
+   "verified": "fundador",
+   "story": "O aparelho roda Windows CE 6, e o sistema de fábrica continua lá: os programas novos ficam por cima. Com o Wi-Fi ligado, a IA vê a tela, toca nos botões e lê os erros sozinha. Só um carro foi testado, e o autor avisa que o risco é de quem tenta. A lição: dê à IA um jeito de ver o resultado, e ela testa quase sozinha.",
+   "source": {
+    "name": "GitHub",
+    "url": "https://github.com/Suoliman/WindowsCE-car-mod"
+   }
+  },
+  {
+   "id": "54-empresas-zero-vendas",
+   "who": "Ben Thirlby (Explore AI Together, EUA)",
+   "what": "Teste real de uma renda extra famosa em vídeos: oferecer sites e imagens feitas com IA a pequenas empresas",
+   "ai": "Claude",
+   "result": "54 empresas contatadas em 16 dias, 6 respostas e nenhuma venda. Ganhou zero e gastou zero",
+   "metric": "54 contatos, US$ 0",
    "when": "dez. 2026",
    "verified": "fundador",
-   "story": "Construir foi rápido; ser visto, não. Vários sites barraram a divulgação porque as contas dele eram novas. Os apps também não pediam e-mail, então ninguém tinha motivo para voltar. As sete vendas registradas eram testes dele mesmo. A lição: abra as contas e junte público antes de lançar, e aposte em um app que as pessoas já procuram.",
+   "story": "Ele mandou 44 sites de exemplo e 10 pacotes de imagens de graça. Cada site podia levar uma noite inteira. O único que chegou a entregar veio de um grupo de esporte do qual ele já participa, em troca de uma inscrição. Ele lembra que é uma pessoa, em uma cidade, em dezembro. A lição: quem já conhece você responde melhor que uma lista fria.",
    "source": {
-    "name": "Indie Hackers",
-    "url": "https://www.indiehackers.com/post/fourteen-small-web-apps-in-eight-days-0-revenue-the-numbers-so-far-ZvHM4ueSeIYuRve2glLz"
+    "name": "Explore AI Together",
+    "url": "https://exploreaitogether.com/ai-side-hustle-real-results/"
    }
   }
  ],
  "idea": {
-  "title": "Vídeo de aniversário personalizado",
-  "from": "nordpolgruss-papai-noel",
-  "pitch": "Venda um vídeo em que um personagem criado por você chama a criança pelo nome e conta uma conquista dela. O pedido, o pagamento e a entrega são automáticos, com preço único e sem mensalidade.",
-  "effort": "médio",
-  "cost": "R$ 200 a R$ 500 por mês",
-  "first_step": "Crie um personagem original, faça três vídeos de exemplo e ofereça a dez famílias conhecidas por R$ 29, com prévia do nome falado.",
-  "why_now": "O Natal mostrou que pais pagam por isso, e aniversário acontece o ano inteiro."
+  "title": "Calculadora de preço para autônomos",
+  "from": "scissortail-preco-certo",
+  "pitch": "Crie uma página para uma só profissão, como dedetizador ou eletricista. A pessoa informa custos e horas e vê o preço mínimo de cada serviço. O cálculo é grátis; a tabela de preços pronta em PDF é paga.",
+  "effort": "baixo",
+  "cost": "R$ 50 a R$ 150 por mês",
+  "first_step": "Escolha uma profissão, monte a conta em uma planilha e teste com cinco autônomos. Pergunte se pagariam R$ 29 pela tabela pronta.",
+  "why_now": "Começo de ano é hora de reajustar preços, e muita gente ainda cobra no chute."
  }
 }
