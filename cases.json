@@ -1,104 +1,89 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-29",
  "cases": [
   {
-   "id": "muro-de-berlim-3d",
-   "who": "Mack Grenfell (blog pessoal)",
-   "what": "Trecho do Muro de Berlim refeito em 3D na internet, a partir de fotos tiradas em junho de 1984",
-   "ai": "GPT-6.3 Astra",
-   "result": "A IA achou as sobreposições em 906 fotos de arquivo. Elas formam 131 panoramas, que somam 5,3 km de muro",
-   "metric": "5,3 km de muro em 3D",
+   "id": "retro-knights-fliperama",
+   "who": "John Shea (Retro Knights Arcade, EUA)",
+   "what": "Fliperama retrô em uma antiga igreja, com sistema de gestão próprio feito por quem não programa",
+   "ai": "Lovable",
+   "result": "Mais de US$ 268 mil em vendas líquidas nos 11 primeiros meses de 2026, segundo o dono",
+   "metric": "US$ 268 mil/11 meses",
    "when": "dez. 2026",
-   "verified": "fundador",
-   "story": "As fotos são de Philipp J. Bösel e Burkhard Maus e estão no Arquivo Federal da Alemanha. O autor conferiu os encaixes seguindo a tinta e as emendas do concreto. Ele avisa que há dúvidas: sem as junções incertas, o total cai para 2,95 km. A lição: a IA faz a busca cansativa, mas a pessoa confere e mostra o que não é certo.",
+   "verified": "imprensa",
+   "story": "Ele mandou mais de 5.300 pedidos à IA, em cerca de 500 horas, sem largar o emprego de 40 horas por semana. O sistema liga os tablets de entrada, os pagamentos e o cadastro de clientes. A receita vem do fliperama, que tem 10 funcionários, não do programa. A lição: a IA não criou o negócio, mas deu a uma empresa pequena um sistema sob medida.",
    "source": {
-    "name": "Blog de Mack Grenfell",
-    "url": "https://mackgrenfell.com/writing/berlin-wall"
+    "name": "Inc.",
+    "url": "https://www.inc.com/brian-contreras/video-game-arcade-side-hustle-revenue-first-year-ai-infrastructure/91458561"
    }
   },
   {
-   "id": "pastacraft-molho-massa",
-   "who": "Christine Messier (Pastacraft, EUA)",
-   "what": "Marca de misturas para molho de massa, criada como renda extra em janeiro de 2026",
-   "ai": "Claude e ChatGPT",
-   "result": "Mais de US$ 20 mil de receita em 30 dias, segundo a fundadora, com investimento inicial de cerca de US$ 1.600",
-   "metric": "US$ 20 mil/30 dias",
+   "id": "caderno-1808-autor",
+   "who": "Mark Humphries (historiador, Canadá)",
+   "what": "Descoberta do autor de um caderno de desenhos anônimo de 1808, guardado na Universidade Yale",
+   "ai": "GPT-6.2 Astra",
+   "result": "A IA chegou a um nome em 22 minutos, depois de anos de busca do historiador sem sucesso",
+   "metric": "22 minutos",
    "when": "nov. 2026",
    "verified": "imprensa",
-   "story": "A primeira venda veio 32 dias depois da ideia. A IA ajuda a montar a loja virtual, criar conteúdo e organizar informações. A extensão do Claude no navegador cuida do contato com possíveis compradores e dos retornos. O valor é receita, não lucro. A lição: teste cedo com clientes que pagam e procure a imprensa local antes de gastar com anúncios.",
+   "story": "O modelo descartou os dois suspeitos do historiador e apontou um nobre francês exilado, Rohan-Chabot. Também indicou um diário de viagem dele, guardado em microfilme. Humphries conseguiu o diário e conferiu letra, rota e datas. A lição: a IA dá a pista, e a prova vem do documento original.",
    "source": {
-    "name": "Entrepreneur",
-    "url": "https://www.entrepreneur.com/side-hustle/she-started-a-side-hustle-to-save-time-in-the-kitchen-it-made-over-20k-in-30-days"
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
    }
   },
   {
-   "id": "scissortail-preco-certo",
-   "who": "Lucas Richert (Scissortail, EUA)",
-   "what": "Bombeiro que toca sozinho uma empresa de controle de pragas e usou IA para rever seus preços",
-   "ai": "Claude",
-   "result": "O serviço avulso em casa grande subiu de até US$ 159 para US$ 225. O primeiro cliente aceitou na hora",
-   "metric": "De US$ 159 a US$ 225",
+   "id": "zigzag-bordado-livre",
+   "who": "simpsoka (projeto aberto ZigZag)",
+   "what": "Editor grátis de bordado, criado porque uma máquina de US$ 300 pedia assinatura para usar o programa",
+   "ai": "Claude, Codex e Devin",
+   "result": "Cerca de 1.500 estrelas no GitHub em sete semanas, com versões para computador, tablet e celular",
+   "metric": "1.500 estrelas",
    "when": "nov. 2026",
    "verified": "fundador",
-   "story": "Ele colocou os custos fixos no Claude e viu que cobrava pouco. A empresa fatura cerca de US$ 200 mil por ano, quase tudo por indicação. Na conversa, ele também percebeu que nunca tinha voltado a falar com uns 600 clientes antigos. A lição: antes de buscar cliente novo, confira o preço e a lista que você já tem.",
-   "source": {
-    "name": "Pest Control Millionaires",
-    "url": "https://pestcontrolmillionaires.com/lucas-richert-on-the-600-past-customers-he-never-called-back/"
-   }
-  },
-  {
-   "id": "immo1-corretores-franca",
-   "who": "Matthieu Dureuil (Immo1, França)",
-   "what": "Site de notícias locais para corretores de imóveis, com artigos prontos e um assistente de IA próprio",
-   "ai": "OpenAI",
-   "result": "US$ 12 mil em 30 dias, com pagamentos conferidos na Stripe. O total já recebido é de US$ 26,5 mil",
-   "metric": "US$ 12 mil/30 dias",
-   "when": "dez. 2026",
-   "verified": "verificado",
-   "story": "O corretor recebe um site com 25 artigos no lançamento e mais dois por mês. A equipe tem de duas a cinco pessoas e não tem investidores. A receita recorrente é bem menor, de US$ 1,3 mil por mês com 23 assinaturas, e a página não explica a diferença. A lição: escolha uma profissão só e entregue o serviço pronto, não mais uma ferramenta.",
-   "source": {
-    "name": "TrustMRR",
-    "url": "https://trustmrr.com/startup/immo1"
-   }
-  },
-  {
-   "id": "hyundai-2011-tela-nova",
-   "who": "Suoliman (projeto aberto no GitHub)",
-   "what": "Tela original de um Hyundai 2011 com novo menu, tocador de música, mapa sem internet e carro em 3D",
-   "ai": "Assistente de código com IA",
-   "result": "Quem fez não programa. O projeto virou um guia aberto em oito partes, com 86 estrelas no GitHub",
-   "metric": "86 estrelas no GitHub",
-   "when": "2026",
-   "verified": "fundador",
-   "story": "O aparelho roda Windows CE 6, e o sistema de fábrica continua lá: os programas novos ficam por cima. Com o Wi-Fi ligado, a IA vê a tela, toca nos botões e lê os erros sozinha. Só um carro foi testado, e o autor avisa que o risco é de quem tenta. A lição: dê à IA um jeito de ver o resultado, e ela testa quase sozinha.",
+   "story": "O programa transforma desenhos em pontos e envia o arquivo por Bluetooth para a máquina. O histórico do código mostra a participação de assistentes de IA. O envio foi testado em uma máquina real; por Wi-Fi e cabo, ainda não. A lição: uma assinatura que irrita você deve irritar muita gente.",
    "source": {
     "name": "GitHub",
-    "url": "https://github.com/Suoliman/WindowsCE-car-mod"
+    "url": "https://github.com/simpsoka/zigzag"
    }
   },
   {
-   "id": "54-empresas-zero-vendas",
-   "who": "Ben Thirlby (Explore AI Together, EUA)",
-   "what": "Teste real de uma renda extra famosa em vídeos: oferecer sites e imagens feitas com IA a pequenas empresas",
+   "id": "brioche-quarto-primo",
+   "who": "Brioche & Company (Filipinas)",
+   "what": "Padaria de três primos com sistema próprio de pedidos, entregas, produção, custos e estoque",
    "ai": "Claude",
-   "result": "54 empresas contatadas em 16 dias, 6 respostas e nenhuma venda. Ganhou zero e gastou zero",
-   "metric": "54 contatos, US$ 0",
+   "result": "O sistema está na 19ª versão e já permite conferir a conta do fornecedor com o que a receita gasta",
+   "metric": "19 versões do sistema",
    "when": "dez. 2026",
    "verified": "fundador",
-   "story": "Ele mandou 44 sites de exemplo e 10 pacotes de imagens de graça. Cada site podia levar uma noite inteira. O único que chegou a entregar veio de um grupo de esporte do qual ele já participa, em troca de uma inscrição. Ele lembra que é uma pessoa, em uma cidade, em dezembro. A lição: quem já conhece você responde melhor que uma lista fria.",
+   "story": "Uma das pessoas da sociedade descreveu o que precisava, usou com pedidos reais e relatou cada defeito. As regras de custo ficam travadas: a IA só mexe nelas com permissão. Ainda há erros, como um tempo de forno errado na tela de produção. A lição: escreva as regras do negócio antes de pedir funções novas.",
    "source": {
-    "name": "Explore AI Together",
-    "url": "https://exploreaitogether.com/ai-side-hustle-real-results/"
+    "name": "The Diarist.ph",
+    "url": "https://www.thediarist.ph/claude-the-fourth-cousin/"
+   }
+  },
+  {
+   "id": "cory-zue-fim-de-era",
+   "who": "Cory Zue (SaaS Pegasus)",
+   "what": "Dez anos vendendo programas sozinho, até a IA derrubar o mercado de código pronto",
+   "ai": "Agentes de IA",
+   "result": "A renda dos projetos próprios caiu de mais de US$ 300 mil por ano no auge para cerca de US$ 65 mil em 2026",
+   "metric": "-80% no principal",
+   "when": "dez. 2026",
+   "verified": "fundador",
+   "story": "O produto principal era um pacote de código para começar sites, e a receita dele caiu 80% em dois anos. Hoje ele passa mais da metade do tempo criando agentes de IA para uma startup, pago por hora. Em dez anos, vendeu mais de US$ 1 milhão. A lição: vender só código ficou frágil; vale mais resolver um problema difícil de copiar.",
+   "source": {
+    "name": "Blog de Cory Zue",
+    "url": "https://www.coryzue.com/writing/the-end-of-an-era/"
    }
   }
  ],
  "idea": {
-  "title": "Calculadora de preço para autônomos",
-  "from": "scissortail-preco-certo",
-  "pitch": "Crie uma página para uma só profissão, como dedetizador ou eletricista. A pessoa informa custos e horas e vê o preço mínimo de cada serviço. O cálculo é grátis; a tabela de preços pronta em PDF é paga.",
-  "effort": "baixo",
-  "cost": "R$ 50 a R$ 150 por mês",
-  "first_step": "Escolha uma profissão, monte a conta em uma planilha e teste com cinco autônomos. Pergunte se pagariam R$ 29 pela tabela pronta.",
-  "why_now": "Começo de ano é hora de reajustar preços, e muita gente ainda cobra no chute."
+  "title": "Entrada e mensalistas para espaço infantil",
+  "from": "retro-knights-fliperama",
+  "pitch": "Monte um sistema simples para brinquedotecas e parquinhos: cadastro no tablet, controle do tempo e plano mensal. Faça uma vez, cobre assinatura e repita em outros espaços iguais.",
+  "effort": "médio",
+  "cost": "R$ 100 a R$ 250 por mês",
+  "first_step": "Visite três espaços infantis e veja como anotam entrada e tempo. Monte a tela de entrada e ofereça 30 dias grátis a um deles.",
+  "why_now": "As férias de janeiro enchem esses espaços, e a fila na entrada mostra o problema na hora."
  }
 }
