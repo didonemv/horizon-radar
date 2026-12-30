@@ -1,89 +1,89 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "cases": [
   {
-   "id": "retro-knights-fliperama",
-   "who": "John Shea (Retro Knights Arcade, EUA)",
-   "what": "Fliperama retrô em uma antiga igreja, com sistema de gestão próprio feito por quem não programa",
-   "ai": "Lovable",
-   "result": "Mais de US$ 268 mil em vendas líquidas nos 11 primeiros meses de 2026, segundo o dono",
-   "metric": "US$ 268 mil/11 meses",
+   "id": "bignell-fazenda-conta-de-luz",
+   "who": "Will Bignell (fazendeiro, Tasmânia, Austrália)",
+   "what": "Painel próprio que junta os dados da fazenda e conversa sobre tarefas, contas e estoque",
+   "ai": "Claude",
+   "result": "Economia de 16 mil dólares australianos na conta de luz, segundo o fazendeiro",
+   "metric": "A$ 16 mil poupados",
    "when": "dez. 2026",
    "verified": "imprensa",
-   "story": "Ele mandou mais de 5.300 pedidos à IA, em cerca de 500 horas, sem largar o emprego de 40 horas por semana. O sistema liga os tablets de entrada, os pagamentos e o cadastro de clientes. A receita vem do fliperama, que tem 10 funcionários, não do programa. A lição: a IA não criou o negócio, mas deu a uma empresa pequena um sistema sob medida.",
+   "story": "Ele cria ovelhas e planta em 3 mil hectares. Desde setembro, já fez 171 versões do painel. Ao perguntar por que a conta de luz era tão alta, ouviu que devia estar na tarifa errada. Também ditou o estoque do galpão e, em 30 minutos, listou A$ 24 mil em produtos. No começo a IA inventava suposições. A lição: junte seus dados, crie regras e pergunte o óbvio.",
    "source": {
-    "name": "Inc.",
-    "url": "https://www.inc.com/brian-contreras/video-game-arcade-side-hustle-revenue-first-year-ai-infrastructure/91458561"
+    "name": "ABC News (Austrália)",
+    "url": "https://www.abc.net.au/news/2026-12-30/tasmanian-farmers-using-ai-to-save-money-time/107543648"
    }
   },
   {
-   "id": "caderno-1808-autor",
-   "who": "Mark Humphries (historiador, Canadá)",
-   "what": "Descoberta do autor de um caderno de desenhos anônimo de 1808, guardado na Universidade Yale",
-   "ai": "GPT-6.2 Astra",
-   "result": "A IA chegou a um nome em 22 minutos, depois de anos de busca do historiador sem sucesso",
-   "metric": "22 minutos",
-   "when": "nov. 2026",
-   "verified": "imprensa",
-   "story": "O modelo descartou os dois suspeitos do historiador e apontou um nobre francês exilado, Rohan-Chabot. Também indicou um diário de viagem dele, guardado em microfilme. Humphries conseguiu o diário e conferiu letra, rota e datas. A lição: a IA dá a pista, e a prova vem do documento original.",
+   "id": "tabstory-quadrinhos-creditos",
+   "who": "AiPluse (TabStory)",
+   "what": "Site que transforma um texto ou capítulo de livro em história em quadrinhos",
+   "ai": "IA geradora de imagens",
+   "result": "US$ 17.215 em 30 dias e US$ 55.177 no total, com receita conferida pela Stripe em 18 de dezembro",
+   "metric": "US$ 17 mil/30 dias",
+   "when": "dez. 2026",
+   "verified": "verificado",
+   "story": "O site não tem assinatura. A pessoa compra um pacote de créditos, a partir de US$ 9,99, e gasta conforme cria. A receita do mês cresceu 56% sobre o anterior. O valor é receita, não lucro, e gerar imagens tem custo. A lição: para uso de vez em quando, vender créditos pode funcionar melhor que mensalidade.",
    "source": {
-    "name": "The Decoder",
-    "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+    "name": "TrustMRR",
+    "url": "https://trustmrr.com/startup/tabstory"
    }
   },
   {
-   "id": "zigzag-bordado-livre",
-   "who": "simpsoka (projeto aberto ZigZag)",
-   "what": "Editor grátis de bordado, criado porque uma máquina de US$ 300 pedia assinatura para usar o programa",
-   "ai": "Claude, Codex e Devin",
-   "result": "Cerca de 1.500 estrelas no GitHub em sete semanas, com versões para computador, tablet e celular",
-   "metric": "1.500 estrelas",
+   "id": "offload-venda-de-usados",
+   "who": "Willy Conzelman e Sid Sadel (Offload)",
+   "what": "App que fotografa um objeto usado e cria o anúncio com título, descrição e preço",
+   "ai": "Agente de IA Ollie",
+   "result": "Receita anualizada de US$ 150 mil quatro meses após o lançamento, sem investidor, segundo o fundador",
+   "metric": "US$ 150 mil/ano",
+   "when": "dez. 2026",
+   "verified": "fundador",
+   "story": "A pessoa tira a foto, revisa o texto e publica no eBay e no Poshmark. Criar o rascunho é livre, mas publicar exige assinatura. Os usuários já escanearam mais de US$ 3 milhões em objetos, valor que não é venda. A lição: muita gente paga para se livrar de uma tarefa chata, mesmo quando existe ajuda grátis.",
+   "source": {
+    "name": "ARR Club",
+    "url": "https://www.arr.club/signal/offload-hit-150k-arr-four-months-after-launch"
+   }
+  },
+  {
+   "id": "amiga-500-modelo-de-ia",
+   "who": "azha2005 (projeto aberto tiny68k)",
+   "what": "Um pequeno modelo de linguagem rodando em um computador Amiga 500, dos anos 1980",
+   "ai": "Claude Code",
+   "result": "As 44 respostas de teste saíram iguais às do programa original, em um processador de 7 MHz",
+   "metric": "44 de 44 respostas",
    "when": "nov. 2026",
    "verified": "fundador",
-   "story": "O programa transforma desenhos em pontos e envia o arquivo por Bluetooth para a máquina. O histórico do código mostra a participação de assistentes de IA. O envio foi testado em uma máquina real; por Wi-Fi e cabo, ainda não. A lição: uma assinatura que irrita você deve irritar muita gente.",
+   "story": "O modelo TINY 2.1 já existia e cabe em um disquete. O trabalho foi levar as contas para um processador que só lida com números inteiros. Uma pergunta caiu de 130 para 77 segundos, medidos em emulador. Há vídeo em uma máquina real. A lição: um teste exato a cada passo permite confiar no código que a IA escreve.",
    "source": {
     "name": "GitHub",
-    "url": "https://github.com/simpsoka/zigzag"
+    "url": "https://github.com/azha2005/tiny68k"
    }
   },
   {
-   "id": "brioche-quarto-primo",
-   "who": "Brioche & Company (Filipinas)",
-   "what": "Padaria de três primos com sistema próprio de pedidos, entregas, produção, custos e estoque",
-   "ai": "Claude",
-   "result": "O sistema está na 19ª versão e já permite conferir a conta do fornecedor com o que a receita gasta",
-   "metric": "19 versões do sistema",
+   "id": "studify-anuncios-zero-vendas",
+   "who": "Pavel Slapovski (Studify Today)",
+   "what": "Professor de inglês por voz com IA, divulgado com anúncios no YouTube e na busca do Google",
+   "ai": "Professor de voz com IA",
+   "result": "US$ 1.093 gastos em anúncios, 63 aulas de teste e nenhuma venda",
+   "metric": "0 vendas em 63 testes",
    "when": "dez. 2026",
    "verified": "fundador",
-   "story": "Uma das pessoas da sociedade descreveu o que precisava, usou com pedidos reais e relatou cada defeito. As regras de custo ficam travadas: a IA só mexe nelas com permissão. Ainda há erros, como um tempo de forno errado na tela de produção. A lição: escreva as regras do negócio antes de pedir funções novas.",
+   "story": "Na busca, cada aula de teste custou US$ 6,55, contra US$ 33 no YouTube. Mesmo assim, ninguém comprou o curso. De 60 pessoas que entraram na conta pela busca, só 39 começaram a aula: no meio havia telas de permissão de voz e microfone. Ele parou os anúncios. A lição: clique barato não conserta um produto que não mostra o próximo passo.",
    "source": {
-    "name": "The Diarist.ph",
-    "url": "https://www.thediarist.ph/claude-the-fourth-cousin/"
-   }
-  },
-  {
-   "id": "cory-zue-fim-de-era",
-   "who": "Cory Zue (SaaS Pegasus)",
-   "what": "Dez anos vendendo programas sozinho, até a IA derrubar o mercado de código pronto",
-   "ai": "Agentes de IA",
-   "result": "A renda dos projetos próprios caiu de mais de US$ 300 mil por ano no auge para cerca de US$ 65 mil em 2026",
-   "metric": "-80% no principal",
-   "when": "dez. 2026",
-   "verified": "fundador",
-   "story": "O produto principal era um pacote de código para começar sites, e a receita dele caiu 80% em dois anos. Hoje ele passa mais da metade do tempo criando agentes de IA para uma startup, pago por hora. Em dez anos, vendeu mais de US$ 1 milhão. A lição: vender só código ficou frágil; vale mais resolver um problema difícil de copiar.",
-   "source": {
-    "name": "Blog de Cory Zue",
-    "url": "https://www.coryzue.com/writing/the-end-of-an-era/"
+    "name": "Indie Hackers",
+    "url": "https://www.indiehackers.com/post/255-on-search-ads-39-trials-0-sales-nAwhCM7qrpLFGeV84OSz"
    }
   }
  ],
  "idea": {
-  "title": "Entrada e mensalistas para espaço infantil",
-  "from": "retro-knights-fliperama",
-  "pitch": "Monte um sistema simples para brinquedotecas e parquinhos: cadastro no tablet, controle do tempo e plano mensal. Faça uma vez, cobre assinatura e repita em outros espaços iguais.",
+  "title": "Revisor de conta de luz para pequeno negócio",
+  "from": "bignell-fazenda-conta-de-luz",
+  "pitch": "Padarias, mercadinhos e sítios enviam a conta em PDF todo mês. A IA compara tarifa, multas e consumo, e você confere o alerta. Cobre uma mensalidade pequena por imóvel.",
   "effort": "médio",
-  "cost": "R$ 100 a R$ 250 por mês",
-  "first_step": "Visite três espaços infantis e veja como anotam entrada e tempo. Monte a tela de entrada e ofereça 30 dias grátis a um deles.",
-  "why_now": "As férias de janeiro enchem esses espaços, e a fila na entrada mostra o problema na hora."
+  "cost": "R$ 100 a R$ 200 por mês",
+  "first_step": "Peça 12 meses de contas a três comércios conhecidos, analise com IA e confira cada achado nas regras da distribuidora.",
+  "why_now": "Desde a Lei 15.269, comércios de baixa tensão poderão escolher o fornecedor de energia a partir de novembro de 2027. Vão precisar comparar."
  }
 }
