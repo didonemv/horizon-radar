@@ -1,62 +1,62 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "cases": [
   {
-   "id": "notas-janeiro-cbs-104-ibs-01",
-   "org": "Receita Federal e CGIBS",
-   "what": "Notas de sexta em diante precisam mostrar CBS de 10,4% e IBS de 0,1%",
-   "who": "Emissores de documento fiscal fora do Simples puro",
-   "result": "De 1/1 a 28/2 o destaque é teste, sem cobrança. PIS, Cofins, IPI e IOF-Seguros seguem valendo. A cobrança de CBS, IBS e Imposto Seletivo começa em 1/3.",
-   "metric": "Destaque em 1/1",
-   "when": "23/12/2026",
+   "id": "pgfn-boletos-ultimo-dia-30-12",
+   "org": "PGFN",
+   "what": "Hoje é o último dia do ano para pagar guias; dia 31 a PGFN não emite nem parcela",
+   "who": "Quem paga DARF, DAS, DAE ou GPS e devedores da União",
+   "result": "As guias devem ser pagas até 30/12. Em 31/12 não há adesão a editais, formalização de parcelamento nem emissão de novas guias na PGFN.",
+   "metric": "Pagar até hoje",
+   "when": "28/12/2026",
    "kind": "oficial",
-   "story": "O comunicado conjunto prorroga o Programa de Conformidade até 28/2, sem responsabilização por erros de quem cumprir os requisitos. Empresas do Simples que não optaram pelo regime regular não precisam mudar nada por enquanto. O que fazer: antes de sexta, revise as alíquotas e os redutores no emissor de cada cliente e emita uma nota de teste.",
-   "source": { "name": "Ministério da Fazenda", "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria" }
+   "story": "O alerta considera o feriado de fim de ano e o horário especial dos bancos. O que fazer: emita e pague hoje as guias pendentes dos clientes, conclua as adesões em andamento e guarde os comprovantes. Confira também se não restou guia com vencimento em 31/12.",
+   "source": { "name": "PGFN", "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/atencao-ao-vencimento-dos-boletos-na-ultima-semana-do-ano" }
   },
   {
-   "id": "lc-239-lucro-presumido-2027",
-   "org": "Presidência da República",
-   "what": "Lucro presumido: acréscimo acima de R$ 5 milhões dobra para 20% em 2027",
-   "who": "Empresas do lucro presumido com receita acima de R$ 5 mi",
-   "result": "O percentual de presunção sobe 20% sobre a receita anual que passar de R$ 5 milhões. Vale para o IRPJ desde 1/1 e para a CSLL a partir de 1/3.",
-   "metric": "IRPJ em 1/1/2027",
-   "when": "24/11/2026",
-   "kind": "oficial",
-   "story": "A Lei Complementar 239 elevou de 10% para 20% o acréscimo criado pela LC 224. O limite é aplicado de forma proporcional em cada trimestre, com ajuste nos seguintes, e dividido conforme a receita de cada atividade. O que fazer: projete a receita de 2027 dos clientes perto do limite e compare presumido e real antes do primeiro pagamento do ano.",
-   "source": { "name": "Planalto", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm" }
-  },
-  {
-   "id": "in-2356-retencao-ir-csll-janeiro",
+   "id": "agenda-janeiro-2027-ade-corat-185",
    "org": "Receita Federal",
-   "what": "Nova regra de retenção de IR e CSLL começa a valer em 1º de janeiro",
-   "who": "Quem paga ou recebe serviços com retenção na fonte",
-   "result": "A IN 2.356 reúne as regras e revoga 20 instruções. Entre empresas privadas, o IRRF fica em 1% ou 1,5% e a CSLL em 1%.",
-   "metric": "Vale em 1/1/2027",
-   "when": "16/12/2026",
-   "kind": "imprensa",
-   "story": "A norma não traz retenção de PIS e Cofins, mas o comunicado oficial mantém esses tributos até 28/2. O que fazer: atualize a parametrização de IR e CSLL nos sistemas e confirme o tratamento de PIS e Cofins nos pagamentos de janeiro e fevereiro antes de retirar a retenção.",
-   "source": { "name": "Portal Contábeis", "url": "https://www.contabeis.com.br/noticias/81924/retencao-na-fonte-mudancas-em-irrf-e-csll-comecam-em-2027/" }
+   "what": "Sai a agenda tributária de janeiro, com DCTFWeb de dezembro em 29/1",
+   "who": "Escritórios contábeis e empresas",
+   "result": "EFD-Reinf e DeRE vencem em 15/1. PGDAS-D e Dirbi, em 20/1. DCTFWeb, DOI, DeCripto e opção pelo Simei, em 29/1.",
+   "metric": "DCTFWeb em 29/1",
+   "when": "24/12/2026",
+   "kind": "oficial",
+   "story": "O ADE Corat 185 fixa os vencimentos federais de janeiro de 2027. A EFD-Contribuições de novembro também vence em 15/1. O que fazer: carregue as datas no calendário do escritório, distribua os responsáveis e peça já aos clientes os documentos de dezembro.",
+   "source": { "name": "Receita Federal", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro" }
   },
   {
-   "id": "esocial-jornada-6x1-15-janeiro",
-   "org": "eSocial",
-   "what": "Fim da escala 6x1: novas jornadas devem ser informadas no eSocial até 15/1",
-   "who": "Todos os empregadores",
-   "result": "Todos os vínculos ativos precisam ter a jornada atualizada no evento S-2206, com os novos códigos, mesmo quem já estava dentro dos novos limites.",
-   "metric": "Prazo 15/1",
-   "when": "27/11/2026",
+   "id": "exportadoras-suspensao-ibs-cbs",
+   "org": "Receita Federal",
+   "what": "Exportadoras: habilitação automática à suspensão de IBS e CBS exige OEA até 31/12",
+   "who": "Comerciais exportadoras e agroindústrias exportadoras",
+   "result": "Exportadora com OEA até 31/12 fica habilitada de 1/1 a 31/3 sem pedido. A partir de 1/4 o benefício depende de habilitação específica.",
+   "metric": "OEA até 31/12",
+   "when": "29/12/2026",
    "kind": "oficial",
-   "story": "As regras da Emenda Constitucional 141 valem desde 16/12, e 15/1 é o prazo para o envio da informação. O que fazer: revise a jornada contratual de cada empregado, confira se o sistema de folha já aceita os novos códigos e envie os eventos antes do fechamento da folha.",
-   "source": { "name": "eSocial", "url": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro" }
+   "story": "A comercial exportadora também precisa de patrimônio líquido de R$ 1 milhão ou mais. Quem compra produto agropecuário in natura para industrializar e exportar não tem habilitação automática. O que fazer: identifique os clientes nessa situação e prepare o requerimento, possível a partir de 1/1.",
+   "source": { "name": "Receita Federal", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs" }
+  },
+  {
+   "id": "fenacon-cfc-ajustes-normas-marco",
+   "org": "Fenacon e CFC",
+   "what": "Fenacon e CFC pedem ajustes em retenções, notas e Simples após adiamento da CBS",
+   "who": "Contadores e empresas em transição para CBS e IBS",
+   "result": "Pedem retenções só a partir de 1/3, inventário do crédito presumido em 28/2 e reabertura de prazos do Simples. São pedidos, ainda sem resposta.",
+   "metric": "Pedidos em análise",
+   "when": "29/12/2026",
+   "kind": "imprensa",
+   "story": "Os ofícios foram enviados à Receita e ao Comitê Gestor porque parte das normas não bate com o início da cobrança em 1/3. O que fazer: siga as regras em vigor, inclusive a retenção de IR e CSLL em 1/1, e acompanhe as respostas antes de mudar rotinas ou a data do inventário.",
+   "source": { "name": "Fenacon", "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ajustes-em-normas-apos-adiamento-da-reforma-tributaria/" }
   }
  ],
  "agenda": [
-  { "date": "2026-12-30", "what": "DCTFWeb, IRPJ, CSLL e carnê-leão", "who": "Pessoas jurídicas e físicas" },
-  { "date": "2026-12-30", "what": "Adesão aos editais de transação 9 e 10", "who": "Quem tem débito em discussão" },
+  { "date": "2026-12-30", "what": "IRPJ, CSLL, carnê-leão e quota do IRPF", "who": "Pessoas jurídicas e físicas" },
   { "date": "2026-12-31", "what": "DOI de novembro", "who": "Obrigados à DOI" },
-  { "date": "2026-12-31", "what": "Confirmação anual do e-BEF", "who": "Entidades já obrigadas em 2026" },
+  { "date": "2027-01-15", "what": "EFD-Reinf, DeRE e EFD-Contribuições", "who": "Pessoas jurídicas e físicas obrigadas" },
   { "date": "2027-01-15", "what": "Novas jornadas no eSocial", "who": "Empregadores" },
-  { "date": "2027-01-20", "what": "Receitas de dezembro no PGDAS-D", "who": "Novos no Simples em 2027" }
+  { "date": "2027-01-20", "what": "PGDAS-D, DAS, Dirbi e IRRF", "who": "Simples, incentivadas e retentores" },
+  { "date": "2027-01-29", "what": "DCTFWeb, IRPJ, CSLL e opção pelo Simei", "who": "Pessoas jurídicas e MEI" }
  ],
- "agenda_source": { "name": "Receita Federal", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro" }
+ "agenda_source": { "name": "Receita Federal", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro" }
 }
