@@ -1,89 +1,89 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "cases": [
   {
-   "id": "bignell-fazenda-conta-de-luz",
-   "who": "Will Bignell (fazendeiro, Tasmânia, Austrália)",
-   "what": "Painel próprio que junta os dados da fazenda e conversa sobre tarefas, contas e estoque",
-   "ai": "Claude",
-   "result": "Economia de 16 mil dólares australianos na conta de luz, segundo o fazendeiro",
-   "metric": "A$ 16 mil poupados",
+   "id": "joshua-filme-de-natal",
+   "who": "Joshua (Unser Weihnachtsfilm, Alemanha)",
+   "what": "Site que transforma a foto e a história da família em um filme de Natal personalizado",
+   "ai": "IA geradora de vídeo",
+   "result": "US$ 560 mil em vendas brutas no placar de um concurso de um mês, com mais de 12 mil filmes entregues",
+   "metric": "US$ 560 mil em vendas",
    "when": "dez. 2026",
    "verified": "imprensa",
-   "story": "Ele cria ovelhas e planta em 3 mil hectares. Desde setembro, já fez 171 versões do painel. Ao perguntar por que a conta de luz era tão alta, ouviu que devia estar na tarifa errada. Também ditou o estoque do galpão e, em 30 minutos, listou A$ 24 mil em produtos. No começo a IA inventava suposições. A lição: junte seus dados, crie regras e pergunte o óbvio.",
+   "story": "Ele tinha 86 seguidores e vendeu com mais de 600 anúncios. No primeiro dia, gastou US$ 194 e fez US$ 83. No terceiro, já dava lucro. Ao passar de US$ 100 mil, disse ficar com cerca de 55% após anúncios, taxas e reembolsos. O resultado final ainda está em conferência. É um caso raro: a maioria dos participantes não vendeu nada. A lição: um presente com data certa, para um público claro, vende mais que um app genérico.",
    "source": {
-    "name": "ABC News (Austrália)",
-    "url": "https://www.abc.net.au/news/2026-12-30/tasmanian-farmers-using-ai-to-save-money-time/107543648"
+    "name": "Edward Ryan (Substack)",
+    "url": "https://edwardryandev.substack.com/p/hack-the-planet"
    }
   },
   {
-   "id": "tabstory-quadrinhos-creditos",
-   "who": "AiPluse (TabStory)",
-   "what": "Site que transforma um texto ou capítulo de livro em história em quadrinhos",
-   "ai": "IA geradora de imagens",
-   "result": "US$ 17.215 em 30 dias e US$ 55.177 no total, com receita conferida pela Stripe em 18 de dezembro",
-   "metric": "US$ 17 mil/30 dias",
-   "when": "dez. 2026",
-   "verified": "verificado",
-   "story": "O site não tem assinatura. A pessoa compra um pacote de créditos, a partir de US$ 9,99, e gasta conforme cria. A receita do mês cresceu 56% sobre o anterior. O valor é receita, não lucro, e gerar imagens tem custo. A lição: para uso de vez em quando, vender créditos pode funcionar melhor que mensalidade.",
-   "source": {
-    "name": "TrustMRR",
-    "url": "https://trustmrr.com/startup/tabstory"
-   }
-  },
-  {
-   "id": "offload-venda-de-usados",
-   "who": "Willy Conzelman e Sid Sadel (Offload)",
-   "what": "App que fotografa um objeto usado e cria o anúncio com título, descrição e preço",
-   "ai": "Agente de IA Ollie",
-   "result": "Receita anualizada de US$ 150 mil quatro meses após o lançamento, sem investidor, segundo o fundador",
-   "metric": "US$ 150 mil/ano",
+   "id": "underpriced-preco-de-usados",
+   "who": "Frank Kratzer (Underpriced AI, EUA)",
+   "what": "App que reconhece um objeto usado pela foto e mostra por quanto ele foi vendido no eBay",
+   "ai": "Claude e Claude Code",
+   "result": "Cerca de US$ 4.500 por mês em assinaturas e 350 pagantes em 11 meses, sem largar o emprego",
+   "metric": "US$ 4,5 mil/mês",
    "when": "dez. 2026",
    "verified": "fundador",
-   "story": "A pessoa tira a foto, revisa o texto e publica no eBay e no Poshmark. Criar o rascunho é livre, mas publicar exige assinatura. Os usuários já escanearam mais de US$ 3 milhões em objetos, valor que não é venda. A lição: muita gente paga para se livrar de uma tarefa chata, mesmo quando existe ajuda grátis.",
-   "source": {
-    "name": "ARR Club",
-    "url": "https://www.arr.club/signal/offload-hit-150k-arr-four-months-after-launch"
-   }
-  },
-  {
-   "id": "amiga-500-modelo-de-ia",
-   "who": "azha2005 (projeto aberto tiny68k)",
-   "what": "Um pequeno modelo de linguagem rodando em um computador Amiga 500, dos anos 1980",
-   "ai": "Claude Code",
-   "result": "As 44 respostas de teste saíram iguais às do programa original, em um processador de 7 MHz",
-   "metric": "44 de 44 respostas",
-   "when": "nov. 2026",
-   "verified": "fundador",
-   "story": "O modelo TINY 2.1 já existia e cabe em um disquete. O trabalho foi levar as contas para um processador que só lida com números inteiros. Uma pergunta caiu de 130 para 77 segundos, medidos em emulador. Há vídeo em uma máquina real. A lição: um teste exato a cada passo permite confiar no código que a IA escreve.",
-   "source": {
-    "name": "GitHub",
-    "url": "https://github.com/azha2005/tiny68k"
-   }
-  },
-  {
-   "id": "studify-anuncios-zero-vendas",
-   "who": "Pavel Slapovski (Studify Today)",
-   "what": "Professor de inglês por voz com IA, divulgado com anúncios no YouTube e na busca do Google",
-   "ai": "Professor de voz com IA",
-   "result": "US$ 1.093 gastos em anúncios, 63 aulas de teste e nenhuma venda",
-   "metric": "0 vendas em 63 testes",
-   "when": "dez. 2026",
-   "verified": "fundador",
-   "story": "Na busca, cada aula de teste custou US$ 6,55, contra US$ 33 no YouTube. Mesmo assim, ninguém comprou o curso. De 60 pessoas que entraram na conta pela busca, só 39 começaram a aula: no meio havia telas de permissão de voz e microfone. Ele parou os anúncios. A lição: clique barato não conserta um produto que não mostra o próximo passo.",
+   "story": "Guias de valor sobre itens específicos, como carrinhos Hot Wheels, trazem cerca de 80% dos cliques vindos da busca. Mas nem tudo sobe: a receita parou de crescer desde julho e 43% saem no primeiro mês. Por um tempo, cada foto analisada dava prejuízo, porque ele media errado o gasto com IA. A lição: cobre desde o primeiro dia e saiba quanto custa cada uso.",
    "source": {
     "name": "Indie Hackers",
-    "url": "https://www.indiehackers.com/post/255-on-search-ads-39-trials-0-sales-nAwhCM7qrpLFGeV84OSz"
+    "url": "https://www.indiehackers.com/post/case-studies/reaching-4-500-mrr-by-running-an-ai-product-alone-alongside-a-day-job-UPu4T4Psz1m8E7nwdd6I"
+   }
+  },
+  {
+   "id": "nikon-z6ii-doom",
+   "who": "Arne Baeyens",
+   "what": "Emulador da câmera Nikon Z 6II no computador, usado para levar o jogo Doom à câmera",
+   "ai": "Claude",
+   "result": "O sistema da câmera liga no emulador e o Doom roda; o projeto somou 344.859 linhas em 723 arquivos",
+   "metric": "345 mil linhas",
+   "when": "nov. 2026",
+   "verified": "fundador",
+   "story": "Com as peças do sistema já mapeadas, adaptar o Doom levou cerca de uma tarde. A IA avançou porque tinha um alvo visível: fazer o emulador chegar um passo mais longe. O lado ruim foi a documentação, confusa e com afirmações enganosas, que ele quer refazer à mão. A lição: dê à IA um teste claro e revise tudo o que ela escreve.",
+   "source": {
+    "name": "Blog de Arne Baeyens",
+    "url": "https://arnebaeyens.com/blog/2026/reverse-engineering-with-llms"
+   }
+  },
+  {
+   "id": "motorhome-painel-novo",
+   "who": "danderik88 (projeto aberto)",
+   "what": "Tela de toque de 10 polegadas no lugar do painel original de um motorhome",
+   "ai": "Claude Code",
+   "result": "Luzes, bomba de água e sensores em uma só tela, com cerca de 90 controles e leituras, em uso diário",
+   "metric": "90 itens em uma tela",
+   "when": "out. a dez. 2026",
+   "verified": "fundador",
+   "story": "A IA buscou manuais e fóruns, planejou as medições e escreveu o programa e as peças para impressão 3D. O dono fez toda a parte elétrica e mediu cada fio à mão. Só foi testado em um veículo, e o corte automático de bateria fraca do painel antigo se perdeu. A lição: a IA pesquisa e programa, mas a segurança fica com quem mede.",
+   "source": {
+    "name": "GitHub",
+    "url": "https://github.com/danderik88/cbe-ds300-esphome-panel"
+   }
+  },
+  {
+   "id": "curso-sem-programar-23",
+   "who": "darkshadowgarage (Built, Not Coded)",
+   "what": "Site de curso com área de membros, feito por quem não sabe programar",
+   "ai": "Claude",
+   "result": "23 inscritos em duas semanas de teste sem cobrança: 20 por anúncios e 3 por grupos do Facebook",
+   "metric": "23 inscritos",
+   "when": "dez. 2026",
+   "verified": "fundador",
+   "story": "Cada link tinha uma marca de origem, e isso mostrou o que funcionava. Os grupos renderam conversa, mas quase nenhuma inscrição. Uma pessoa foi recusada sem aviso, porque o formulário exigia respostas mais longas do que se digita no celular. Todos os testes tinham passado. A lição: olhe os registros reais, não só o painel.",
+   "source": {
+    "name": "Indie Hackers",
+    "url": "https://www.indiehackers.com/post/i-cant-code-i-built-a-course-site-with-claude-and-opened-a-free-beta-23-sign-ups-and-where-they-came-from-V2rodAQ0fNyZeJVxCfBV"
    }
   }
  ],
  "idea": {
-  "title": "Revisor de conta de luz para pequeno negócio",
-  "from": "bignell-fazenda-conta-de-luz",
-  "pitch": "Padarias, mercadinhos e sítios enviam a conta em PDF todo mês. A IA compara tarifa, multas e consumo, e você confere o alerta. Cobre uma mensalidade pequena por imóvel.",
+  "title": "Guia de preços de colecionáveis usados",
+  "from": "underpriced-preco-de-usados",
+  "pitch": "Um site com páginas sobre quanto vale cada item de um nicho, como vinis ou miniaturas. A IA organiza vendas reais e você confere. Ganhe com anúncios, links de afiliado e alertas pagos.",
   "effort": "médio",
-  "cost": "R$ 100 a R$ 200 por mês",
-  "first_step": "Peça 12 meses de contas a três comércios conhecidos, analise com IA e confira cada achado nas regras da distribuidora.",
-  "why_now": "Desde a Lei 15.269, comércios de baixa tensão poderão escolher o fornecedor de energia a partir de novembro de 2027. Vão precisar comparar."
+  "cost": "R$ 50 a R$ 150 por mês",
+  "first_step": "Escolha um só nicho, anote 30 vendas concluídas com data e estado do item e publique 10 páginas de preço.",
+  "why_now": "No caso de hoje, guias assim trazem 80% dos cliques da busca. Buscas do tipo “melhor app” perderam cliques para os resumos de IA do Google."
  }
 }
