@@ -1,89 +1,89 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "cases": [
   {
-   "id": "joshua-filme-de-natal",
-   "who": "Joshua (Unser Weihnachtsfilm, Alemanha)",
-   "what": "Site que transforma a foto e a história da família em um filme de Natal personalizado",
-   "ai": "IA geradora de vídeo",
-   "result": "US$ 560 mil em vendas brutas no placar de um concurso de um mês, com mais de 12 mil filmes entregues",
-   "metric": "US$ 560 mil em vendas",
+   "id": "kdpbook-livros-amazon",
+   "who": "Arsène Huot (kdpbook.io, França)",
+   "what": "Estúdio que transforma uma ideia ou um texto pronto em livro nos padrões de publicação da Amazon",
+   "ai": "IA de texto e imagem",
+   "result": "US$ 19,6 mil por mês em assinaturas e 685 assinantes, três meses após a estreia, com uma só pessoa",
+   "metric": "US$ 19,6 mil/mês",
    "when": "dez. 2026",
-   "verified": "imprensa",
-   "story": "Ele tinha 86 seguidores e vendeu com mais de 600 anúncios. No primeiro dia, gastou US$ 194 e fez US$ 83. No terceiro, já dava lucro. Ao passar de US$ 100 mil, disse ficar com cerca de 55% após anúncios, taxas e reembolsos. O resultado final ainda está em conferência. É um caso raro: a maioria dos participantes não vendeu nada. A lição: um presente com data certa, para um público claro, vende mais que um app genérico.",
+   "verified": "verificado",
+   "story": "A IA escreve e ilustra, mas o valor está no trabalho chato: margens, lombada, capa e arquivos dentro das regras da loja. O site também oferece calculadoras grátis de lombada, custo e direitos autorais. Ele avisa que não promete aprovação nem vendas dos livros. O negócio está à venda por US$ 1 milhão, mas isso é só o preço pedido. A lição: resolva a parte cheia de regras que a IA comum deixa pela metade.",
    "source": {
-    "name": "Edward Ryan (Substack)",
-    "url": "https://edwardryandev.substack.com/p/hack-the-planet"
+    "name": "TrustMRR",
+    "url": "https://trustmrr.com/startup/kdpbook"
    }
   },
   {
-   "id": "underpriced-preco-de-usados",
-   "who": "Frank Kratzer (Underpriced AI, EUA)",
-   "what": "App que reconhece um objeto usado pela foto e mostra por quanto ele foi vendido no eBay",
-   "ai": "Claude e Claude Code",
-   "result": "Cerca de US$ 4.500 por mês em assinaturas e 350 pagantes em 11 meses, sem largar o emprego",
-   "metric": "US$ 4,5 mil/mês",
-   "when": "dez. 2026",
-   "verified": "fundador",
-   "story": "Guias de valor sobre itens específicos, como carrinhos Hot Wheels, trazem cerca de 80% dos cliques vindos da busca. Mas nem tudo sobe: a receita parou de crescer desde julho e 43% saem no primeiro mês. Por um tempo, cada foto analisada dava prejuízo, porque ele media errado o gasto com IA. A lição: cobre desde o primeiro dia e saiba quanto custa cada uso.",
-   "source": {
-    "name": "Indie Hackers",
-    "url": "https://www.indiehackers.com/post/case-studies/reaching-4-500-mrr-by-running-an-ai-product-alone-alongside-a-day-job-UPu4T4Psz1m8E7nwdd6I"
-   }
-  },
-  {
-   "id": "nikon-z6ii-doom",
-   "who": "Arne Baeyens",
-   "what": "Emulador da câmera Nikon Z 6II no computador, usado para levar o jogo Doom à câmera",
-   "ai": "Claude",
-   "result": "O sistema da câmera liga no emulador e o Doom roda; o projeto somou 344.859 linhas em 723 arquivos",
-   "metric": "345 mil linhas",
+   "id": "datatalks-seis-assinaturas",
+   "who": "Fundador do DataTalks.Club",
+   "what": "Ferramentas próprias no lugar de seis assinaturas, como MailChimp, Zapier, Calendly e DocuSign",
+   "ai": "Claude e agentes de código",
+   "result": "O custo anual caiu de cerca de € 9,8 mil para € 1,6 mil, sem contar o que ele paga pelas IAs",
+   "metric": "€ 8,2 mil/ano a menos",
    "when": "nov. 2026",
    "verified": "fundador",
-   "story": "Com as peças do sistema já mapeadas, adaptar o Doom levou cerca de uma tarde. A IA avançou porque tinha um alvo visível: fazer o emulador chegar um passo mais longe. O lado ruim foi a documentação, confusa e com afirmações enganosas, que ele quer refazer à mão. A lição: dê à IA um teste claro e revise tudo o que ela escreve.",
+   "story": "A troca mais fácil levou uma hora: uma página de perguntas para eventos. A maior economia veio do envio de e-mails para 130 mil inscritos. O preço é cuidar de tudo sozinho: um teste com 60 mil e-mails disparou 60 mil automações. E ele brinca que o dinheiro poupado vai para as assinaturas de IA. A lição: comece pela ferramenta cara da qual você usa só um pedaço.",
    "source": {
-    "name": "Blog de Arne Baeyens",
-    "url": "https://arnebaeyens.com/blog/2026/reverse-engineering-with-llms"
+    "name": "AI Shipping Blog",
+    "url": "https://aishippingblog.com/p/i-replaced-6-saas-subscriptions-with"
    }
   },
   {
-   "id": "motorhome-painel-novo",
-   "who": "danderik88 (projeto aberto)",
-   "what": "Tela de toque de 10 polegadas no lugar do painel original de um motorhome",
+   "id": "bulkr-calorias-alemanha",
+   "who": "Malte (BULKR, Alemanha)",
+   "what": "App em alemão que conta calorias para quem quer ganhar peso e músculo, não emagrecer",
+   "ai": "Claude e Gemini",
+   "result": "468 assinantes e mais de 30 mil instalações em sete meses, mas só US$ 661 de receita em 28 dias",
+   "metric": "468 assinantes",
+   "when": "dez. 2026",
+   "verified": "verificado",
+   "story": "Ele fez o oposto dos rivais, que focam em perder peso, e cresceu com vídeos curtos: 5,6 milhões de visualizações. Só que visualização não é venda. No Instagram, 325 mil delas viraram 183 toques no link em um mês. A receita de novembro foi menos da metade da de setembro, e o app está à venda. A lição: o nicho atrai, mas o caminho do vídeo até a compra precisa funcionar.",
+   "source": {
+    "name": "AppAcquire",
+    "url": "https://appacquire.com/apps/health/bulkr-calorie-tracker-for-muscle-gain-ios-and-android"
+   }
+  },
+  {
+   "id": "elv1-filme-em-chip-barato",
+   "who": "emresurucu (projeto aberto)",
+   "what": "Formato de vídeo criado do zero para passar filmes em um chip de poucos dólares",
    "ai": "Claude Code",
-   "result": "Luzes, bomba de água e sensores em uma só tela, com cerca de 90 controles e leituras, em uso diário",
-   "metric": "90 itens em uma tela",
-   "when": "out. a dez. 2026",
-   "verified": "fundador",
-   "story": "A IA buscou manuais e fóruns, planejou as medições e escreveu o programa e as peças para impressão 3D. O dono fez toda a parte elétrica e mediu cada fio à mão. Só foi testado em um veículo, e o corte automático de bateria fraca do painel antigo se perdeu. A lição: a IA pesquisa e programa, mas a segurança fica com quem mede.",
-   "source": {
-    "name": "GitHub",
-    "url": "https://github.com/danderik88/cbe-ds300-esphome-panel"
-   }
-  },
-  {
-   "id": "curso-sem-programar-23",
-   "who": "darkshadowgarage (Built, Not Coded)",
-   "what": "Site de curso com área de membros, feito por quem não sabe programar",
-   "ai": "Claude",
-   "result": "23 inscritos em duas semanas de teste sem cobrança: 20 por anúncios e 3 por grupos do Facebook",
-   "metric": "23 inscritos",
+   "result": "Vídeo de 800x448 a 24 quadros por segundo, sem nenhum atraso na demonstração de 60 segundos",
+   "metric": "24 quadros/s",
    "when": "dez. 2026",
    "verified": "fundador",
-   "story": "Cada link tinha uma marca de origem, e isso mostrou o que funcionava. Os grupos renderam conversa, mas quase nenhuma inscrição. Uma pessoa foi recusada sem aviso, porque o formulário exigia respostas mais longas do que se digita no celular. Todos os testes tinham passado. A lição: olhe os registros reais, não só o painel.",
+   "story": "O chip ESP32-S3 não tem peça própria para vídeo. O programa mediu quanto custa decodificar cada pedaço da imagem e ajusta a qualidade para nunca atrasar. Uma hora de filme ocupa cerca de 195 MB. Há limites: o vídeo precisa ser convertido antes, só uma placa foi testada e falta ligar o som. A lição: medir no aparelho real mostra onde está o gargalo, que aqui era a memória.",
    "source": {
-    "name": "Indie Hackers",
-    "url": "https://www.indiehackers.com/post/i-cant-code-i-built-a-course-site-with-claude-and-opened-a-free-beta-23-sign-ups-and-where-they-came-from-V2rodAQ0fNyZeJVxCfBV"
+    "name": "GitHub",
+    "url": "https://github.com/emresurucu/ELV1"
+   }
+  },
+  {
+   "id": "nokia-n810-controle-musica",
+   "who": "mitoyarzun (projeto Tocata)",
+   "what": "Controle remoto do Spotify em um tablet Nokia N810, de 2007",
+   "ai": "Claude",
+   "result": "O app abre em cerca de 3 segundos e usa de 10 a 15 MB, em um aparelho com 128 MB de memória",
+   "metric": "Tablet de 2007 revive",
+   "when": "dez. 2026",
+   "verified": "fundador",
+   "story": "O tablet não abria mais conexões seguras atuais. O autor levou para ele versões novas das peças de internet e só depois fez o app. A música toca em outro aparelho: o Nokia busca, mostra a capa e controla. Ele diz que o Claude escreveu a maior parte do código. A lição: muito aparelho velho só precisa de programas novos e de uma única função útil.",
+   "source": {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51121699"
    }
   }
  ],
  "idea": {
-  "title": "Guia de preços de colecionáveis usados",
-  "from": "underpriced-preco-de-usados",
-  "pitch": "Um site com páginas sobre quanto vale cada item de um nicho, como vinis ou miniaturas. A IA organiza vendas reais e você confere. Ganhe com anúncios, links de afiliado e alertas pagos.",
-  "effort": "médio",
-  "cost": "R$ 50 a R$ 150 por mês",
-  "first_step": "Escolha um só nicho, anote 30 vendas concluídas com data e estado do item e publique 10 páginas de preço.",
-  "why_now": "No caso de hoje, guias assim trazem 80% dos cliques da busca. Buscas do tipo “melhor app” perderam cliques para os resumos de IA do Google."
+  "title": "Cadernos de atividades para um público só",
+  "from": "kdpbook-livros-amazon",
+  "pitch": "Crie cadernos impressos sob demanda para um público bem específico, como caligrafia ou jogos de memória para idosos. A IA ajuda, você revisa cada página. Cada venda paga direitos autorais, sem estoque.",
+  "effort": "baixo",
+  "cost": "Zero a R$ 150 por mês",
+  "first_step": "Escolha um público, leia 30 avaliações ruins de cadernos parecidos e monte 10 páginas de teste que corrijam essas queixas.",
+  "why_now": "Ferramentas como a do caso de hoje já cuidam de margem e capa. A Amazon aceita livro feito com IA, desde que você declare isso."
  }
 }
