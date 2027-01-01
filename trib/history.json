@@ -1,6 +1,31 @@
 {
  "shown": [
   {
+   "date": "2027-01-01",
+   "id": "faq-rtc-transicao-estoque-28-02",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "in-2349-obras-fim-fator-ajuste",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-extingue-fator-de-ajuste-para-regularizacao-de-obras-de-construcao-civil"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "ato-conjunto-30-datas-marco",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "lei-15588-lci-lca-ir-5-vigencia",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "chat-harmonizacao-ibs-cbs",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais"
+  },
+  {
    "date": "2026-12-31",
    "id": "cgsn-200-simples-ibs-cbs-marco",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027"
@@ -164,11 +189,6 @@
    "date": "2026-12-22",
    "id": "lc-242-cultura-passagens",
    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais"
-  },
-  {
-   "date": "2026-12-22",
-   "id": "lei-15588-lci-lca-csll-bancos",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
   },
   {
    "date": "2026-12-22",
