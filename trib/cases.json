@@ -1,79 +1,79 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "cases": [
   {
-   "id": "faq-rtc-transicao-estoque-28-02",
-   "org": "Receita Federal",
-   "what": "Novo FAQ da reforma: estoque de abertura da CBS passa para 28 de fevereiro",
-   "who": "Contadores, Lucro Presumido, Real e Simples",
-   "result": "Crédito presumido sobre o estoque deve ser apropriado até 31/8/2027. No Lucro Presumido, a CBS não entra na receita bruta de IRPJ e CSLL.",
-   "metric": "Estoque em 28/2",
-   "when": "31/12/2026",
-   "kind": "oficial",
-   "story": "O crédito do estoque será usado em 12 parcelas mensais. O FAQ também diz que valores a receber do regime de caixa do Simples entram na base de fevereiro. Isso diverge da notícia da Receita de 30/12, que manteve o fim do caixa em janeiro. O que fazer: planeje o inventário de 28/2 e confira as Resoluções CGSN 190 e 200 antes de apurar janeiro.",
+   "id": "simples-caixa-acabou-tabelas-2026",
+   "org": "Comitê Gestor do Simples",
+   "what": "Simples: regime de caixa acabou em 1º de janeiro e tabelas de 2026 seguem até fevereiro",
+   "who": "Empresas do Simples e seus contadores",
+   "result": "A receita passa a ser tributada mesmo sem recebimento. Janeiro e fevereiro usam as tabelas de 2026. As regras de IBS e CBS ficam para 1º de março.",
+   "metric": "Só competência",
+   "when": "Desde 1/1",
+   "kind": "imprensa",
+   "story": "A Resolução CGSN 200 adiou para março as mudanças ligadas à reforma, mas manteve o fim do caixa. O que fazer: revise os clientes que usavam caixa, ajuste o sistema para competência antes de apurar janeiro e confira a norma sobre os valores ainda a receber.",
    "source": {
-    "name": "Receita Federal",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria"
+    "name": "Portal Contábeis",
+    "url": "https://www.contabeis.com.br/noticias/82031/resolucao-cgsn-no-200-mantem-tabelas-do-simples-ate-fevereiro-e-confirma-fim-do-regime-de-caixa-em-janeiro/"
    }
   },
   {
-   "id": "in-2349-obras-fim-fator-ajuste",
-   "org": "Receita Federal",
-   "what": "Receita acaba com o fator de ajuste na regularização de obras de pessoa física",
-   "who": "Pessoas físicas com obra e seus contadores",
-   "result": "A IN 2.349 elimina a dispensa de contribuição previdenciária residual pelo fator de ajuste. A regra vale desde 1º de janeiro de 2027.",
-   "metric": "Vale desde 1/1",
-   "when": "31/12/2026",
-   "kind": "oficial",
-   "story": "A Receita viu uso do benefício sem a formalização de vínculos de trabalho. A isenção para obra de pessoa física com área total de até 70 m² não muda. O que fazer: refaça o cálculo das aferições em andamento, avise o cliente sobre o custo e confira os vínculos da mão de obra.",
+   "id": "mei-2027-teto-110-mil-simei",
+   "org": "Lei do MEI",
+   "what": "MEI começa 2027 com teto de R$ 110 mil e até dois empregados",
+   "who": "MEI e escritórios que atendem MEI",
+   "result": "O teto anual sobe de R$ 81 mil para R$ 110 mil. Dívidas previdenciárias vencidas até 13/10/2026 começam a ser canceladas, sob condições.",
+   "metric": "Teto R$ 110 mil",
+   "when": "Desde 1/1",
+   "kind": "imprensa",
+   "story": "Quem faturou acima de R$ 97,2 mil e até R$ 110 mil em 2026 pode pedir nova opção pelo Simei em janeiro. O perdão exige pagar em dia as contribuições de janeiro a junho de 2027. O que fazer: confira o faturamento de 2026 de cada MEI e faça a opção até 29/1 quando couber.",
    "source": {
-    "name": "Receita Federal",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-extingue-fator-de-ajuste-para-regularizacao-de-obras-de-construcao-civil"
+    "name": "Portal Contábeis",
+    "url": "https://www.contabeis.com.br/noticias/81551/mei-em-2027-confira-as-mudancas-antes-de-comecar-o-ano/"
    }
   },
   {
-   "id": "ato-conjunto-30-datas-marco",
-   "org": "Receita e CGIBS",
-   "what": "Ato Conjunto 30 ajusta datas e leva o CNPJ obrigatório de pessoa física para 1º de março",
-   "who": "Pessoas físicas contribuintes de IBS e CBS",
-   "result": "A inscrição no CNPJ começa em 1/3/2027. Datas de atos sobre imóveis, automóveis para PCD e seguros também passam para 28/2 e 1/3.",
-   "metric": "CNPJ em 1/3",
-   "when": "30/12/2026",
+   "id": "salario-minimo-1743-folha-janeiro",
+   "org": "Presidência da República",
+   "what": "Salário mínimo de R$ 1.743 já vale para a folha de janeiro",
+   "who": "Empregadores, DP e contadores",
+   "result": "Desde 1º de janeiro, o mínimo é de R$ 1.743 por mês, R$ 58,10 por dia e R$ 8,30 por hora.",
+   "metric": "R$ 1.743",
+   "when": "Desde 1/1",
    "kind": "oficial",
-   "story": "O ato cumpre o acordo homologado no STF. Os marcos das obrigações acessórias continuam os da legislação específica. O que fazer: mapeie os clientes pessoa física que serão contribuintes, como produtores rurais, e não confunda o novo prazo do CNPJ com o das demais obrigações.",
+   "story": "O valor foi fixado pelo Decreto 13.219, de 23 de dezembro. O que fazer: atualize o cadastro da folha, confira salários e pró-labores atrelados ao mínimo e ajuste a contribuição do MEI e do empregado dele.",
    "source": {
-    "name": "CGIBS",
-    "url": "https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf"
+    "name": "Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"
    }
   },
   {
-   "id": "lei-15588-lci-lca-ir-5-vigencia",
-   "org": "Congresso e Presidência",
-   "what": "LCI, LCA, CRI e CRA passam a ter IR de 5% para investimentos feitos a partir de 2027",
-   "who": "Pessoas físicas investidoras e bancos",
-   "result": "O IR é retido na fonte sobre o rendimento. A CSLL dos bancos sobe de 20% para 25% e a Cide-Digital de 5% começa em abril de 2027.",
-   "metric": "IR de 5% em 2027",
-   "when": "15/12/2026",
-   "kind": "oficial",
-   "story": "A Lei 15.588 faz parte do ajuste fiscal e foi publicada em 16/12. Rendimentos de FIIs e Fiagros também entram na nova tributação. O que fazer: avise os clientes pessoa física, separe as aplicações por data de compra e guarde os informes para a declaração.",
+   "id": "licenca-paternidade-10-dias-vigor",
+   "org": "Lei 15.371/2026",
+   "what": "Licença-paternidade de 10 dias está em vigor e cria o salário-paternidade",
+   "who": "Empregadores e trabalhadores",
+   "result": "A licença sobe de 5 para 10 dias. Para empregados, a empresa paga o salário-paternidade e é reembolsada pela Previdência.",
+   "metric": "10 dias",
+   "when": "Desde 1/1",
+   "kind": "imprensa",
+   "story": "A licença vai a 15 dias em 2028 e pode chegar a 20 em 2029. Há estabilidade até um mês depois do fim da licença. O que fazer: ajuste a folha e o controle de afastamentos, e oriente as empresas a pedir o aviso com 30 dias de antecedência.",
    "source": {
-    "name": "Senado Notícias",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
+    "name": "Fenacon",
+    "url": "https://fenacon.org.br/noticias/licenca-paternidade-sera-ampliada-para-10-dias-a-partir-de-janeiro-de-2027/"
    }
   },
   {
-   "id": "chat-harmonizacao-ibs-cbs",
-   "org": "Receita e CGIBS",
-   "what": "Instalado o comitê que vai unificar a interpretação de IBS e CBS",
-   "who": "Empresas e profissionais da contabilidade",
-   "result": "O CHAT uniformiza normas comuns e respostas a consultas. Suas resoluções vinculam os fiscos da União, dos estados e dos municípios.",
-   "metric": "Decisão vinculante",
-   "when": "31/12/2026",
+   "id": "cvm-cpc-51-vigencia-2027",
+   "org": "CVM",
+   "what": "CPC 51 passa a valer e muda a apresentação das demonstrações das companhias abertas",
+   "who": "Companhias abertas, contadores e auditores",
+   "result": "O CPC 51, alinhado à IFRS 18, é obrigatório nos exercícios iniciados a partir de 1º de janeiro de 2027.",
+   "metric": "CPC 51 em 2027",
+   "when": "Desde 1/1",
    "kind": "oficial",
-   "story": "O comitê tem oito titulares, quatro da Receita e quatro de estados e municípios. A Resolução CHAT 1 aprovou o regimento. O que fazer: acompanhe as resoluções do CHAT antes de fechar tese sobre regra comum dos dois tributos.",
+   "story": "A regra vem da Resolução CVM 237, que revogou as Resoluções CVM 106 e 156. O que fazer: revise o plano de contas e o modelo de demonstração do resultado antes do primeiro balanço trimestral de 2027.",
    "source": {
-    "name": "Receita Federal",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais"
+    "name": "CVM",
+    "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2025/cvm-edita-normas-sobre-novas-regras-contabeis-provenientes-do-pronunciamento-tecnico-cpc-51"
    }
   }
  ],
@@ -85,8 +85,8 @@
   },
   {
    "date": "2027-01-20",
-   "what": "PGDAS-D, DAS, Dirbi e IRRF",
-   "who": "Simples, incentivadas e retentores"
+   "what": "PGDAS-D, DAS, Dirbi, IRRF e INSS",
+   "who": "Simples, empregadores e retentores"
   },
   {
    "date": "2027-01-25",

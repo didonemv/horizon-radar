@@ -1,6 +1,31 @@
 {
  "shown": [
   {
+   "date": "2027-01-02",
+   "id": "simples-caixa-acabou-tabelas-2026",
+   "url": "https://www.contabeis.com.br/noticias/82031/resolucao-cgsn-no-200-mantem-tabelas-do-simples-ate-fevereiro-e-confirma-fim-do-regime-de-caixa-em-janeiro/"
+  },
+  {
+   "date": "2027-01-02",
+   "id": "mei-2027-teto-110-mil-simei",
+   "url": "https://www.contabeis.com.br/noticias/81551/mei-em-2027-confira-as-mudancas-antes-de-comecar-o-ano/"
+  },
+  {
+   "date": "2027-01-02",
+   "id": "salario-minimo-1743-folha-janeiro",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"
+  },
+  {
+   "date": "2027-01-02",
+   "id": "licenca-paternidade-10-dias-vigor",
+   "url": "https://fenacon.org.br/noticias/licenca-paternidade-sera-ampliada-para-10-dias-a-partir-de-janeiro-de-2027/"
+  },
+  {
+   "date": "2027-01-02",
+   "id": "cvm-cpc-51-vigencia-2027",
+   "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2025/cvm-edita-normas-sobre-novas-regras-contabeis-provenientes-do-pronunciamento-tecnico-cpc-51"
+  },
+  {
    "date": "2027-01-01",
    "id": "faq-rtc-transicao-estoque-28-02",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria"
@@ -127,11 +152,6 @@
   },
   {
    "date": "2026-12-24",
-   "id": "salario-minimo-1743-decreto-13219",
-   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"
-  },
-  {
-   "date": "2026-12-24",
    "id": "transacao-editais-9-10-prazo-30-12",
    "url": "https://fenacon.org.br/noticias/receita-federal-prorroga-prazo-para-adesao-a-editais-de-transacao-tributaria-ate-30-de-dezembro/"
   },
@@ -164,11 +184,6 @@
    "date": "2026-12-23",
    "id": "mei-teto-110-mil-excesso-2026",
    "url": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/"
-  },
-  {
-   "date": "2026-12-23",
-   "id": "licenca-paternidade-10-dias-2027",
-   "url": "https://fenacon.org.br/noticias/licenca-paternidade-sera-ampliada-para-10-dias-a-partir-de-janeiro-de-2027/"
   },
   {
    "date": "2026-12-23",
